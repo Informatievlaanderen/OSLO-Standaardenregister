@@ -1,7 +1,7 @@
 {
   "title": {
     "nl": "Vocabularium zwangerschapsregistratie",
-    "en": "Vocabularium pregnancy registration"
+    "en": "Vocabulary pregnancy registration"
   },
   "category": {
     "nl": "https://data.vlaanderen.be/id/concept/StandaardType/Vocabularium",
@@ -12,8 +12,8 @@
     "en": "https://data.vlaanderen.be/id/concept/StandaardGebruik/Aanbevolen"
   },
   "status": {
-    "nl": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-    "en": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard"
+    "nl": "https://data.vlaanderen.be/id/concept/StandaardStatus/ZonderStatus",
+    "en": "https://data.vlaanderen.be/id/concept/StandaardStatus/ZonderStatus"
   },
   "descriptionFileName": "voc-vitalink-zwangerschapsregistratie.md",
   "responsibleOrganisation": [
@@ -25,12 +25,12 @@
       "resourceReference": "https://data.vlaanderen.be/id/organisatie/OVO002949"
     }
   ],
-  "publicationDate": "2026-10-23",
+  "publicationDate": "2026-11-27",
   "specificationDocuments": [
     {
       "name": {
         "nl": "Vocabularium zwangerschapsregistratie",
-        "en": "Vocabularium pregnancy registration"
+        "en": "Vocabulary pregnancy registration"
       },
       "resourceReference": "https://implementatie.data.vlaanderen.be/ns/vitalink/zwangerschapsregistratie"
     }
@@ -44,49 +44,49 @@
     {
       "name": {
         "nl": "Implementatiemodel zwangerschapsregistratie",
-        "en": "Pregnancy registration implementation model"
+        "en": "Implementation model pregnancy registration"
       },
       "resourceReference": "https://implementatie.data.vlaanderen.be/doc/implementatiemodel/vitalink/zwangerschapsregistratie"
     },
     {
       "name": {
         "nl": "Applicatieprofiel OSLO Persoon",
-        "en": "Application profile OSLO Person"
+        "en": "OSLO Application Profile Person"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/persoon-basis"
     },
     {
       "name": {
         "nl": "Vocabularium OSLO Persoon",
-        "en": "Vocabulary OSLO Person"
+        "en": "OSLO Vocabulary Person"
       },
       "resourceReference": "https://data.vlaanderen.be/ns/persoon"
     },
     {
       "name": {
         "nl": "Applicatieprofiel OSLO Organisatie",
-        "en": "Application profile OSLO Organization"
+        "en": "OSLO Organization Application Profile"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/organisatie-basis"
     },
     {
       "name": {
         "nl": "Vocabularium OSLO Organisatie",
-        "en": "Vocabulary OSLO Organization"
+        "en": "OSLO Organization Vocabulary"
       },
       "resourceReference": "https://data.vlaanderen.be/ns/organisatie"
     },
     {
       "name": {
         "nl": "Vocabularium OSLO Generiek",
-        "en": "Vocabulary OSLO Generic"
+        "en": "OSLO Vocabulary Generic"
       },
       "resourceReference": "https://data.vlaanderen.be/ns/generiek"
     },
     {
       "name": {
         "nl": "Vocabularium OSLO Gezondheidstoestand",
-        "en": "Vocabulary OSLO Health Status"
+        "en": "OSLO Vocabulary Health Status"
       },
       "resourceReference": "https://data.vlaanderen.be/ns/gezondheidstoestand"
     }

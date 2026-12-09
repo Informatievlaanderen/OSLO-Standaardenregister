@@ -1,8 +1,8 @@
 {
-  "title": "Vocabularium pregnancy registration",
+  "title": "Vocabulary pregnancy registration",
   "category": "https://data.vlaanderen.be/id/concept/StandaardType/Vocabularium",
   "usage": "https://data.vlaanderen.be/id/concept/StandaardGebruik/Aanbevolen",
-  "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+  "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/ZonderStatus",
   "descriptionFileName": "voc-vitalink-zwangerschapsregistratie.md",
   "responsibleOrganisation": [
     {
@@ -10,10 +10,10 @@
       "resourceReference": "https://data.vlaanderen.be/id/organisatie/OVO002949"
     }
   ],
-  "publicationDate": "2026-10-23",
+  "publicationDate": "2026-11-27",
   "specificationDocuments": [
     {
-      "name": "Vocabularium pregnancy registration",
+      "name": "Vocabulary pregnancy registration",
       "resourceReference": "https://implementatie.data.vlaanderen.be/ns/vitalink/zwangerschapsregistratie"
     }
   ],
@@ -24,31 +24,31 @@
   "implementations": [],
   "relevantStandards": [
     {
-      "name": "Pregnancy registration implementation model",
+      "name": "Implementation model pregnancy registration",
       "resourceReference": "https://implementatie.data.vlaanderen.be/doc/implementatiemodel/vitalink/zwangerschapsregistratie"
     },
     {
-      "name": "Application profile OSLO Person",
+      "name": "OSLO Application Profile Person",
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/persoon-basis"
     },
     {
-      "name": "Vocabulary OSLO Person",
+      "name": "OSLO Vocabulary Person",
       "resourceReference": "https://data.vlaanderen.be/ns/persoon"
     },
     {
-      "name": "Application profile OSLO Organization",
+      "name": "OSLO Organization Application Profile",
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/organisatie-basis"
     },
     {
-      "name": "Vocabulary OSLO Organization",
+      "name": "OSLO Organization Vocabulary",
       "resourceReference": "https://data.vlaanderen.be/ns/organisatie"
     },
     {
-      "name": "Vocabulary OSLO Generic",
+      "name": "OSLO Vocabulary Generic",
       "resourceReference": "https://data.vlaanderen.be/ns/generiek"
     },
     {
-      "name": "Vocabulary OSLO Health Status",
+      "name": "OSLO Vocabulary Health Status",
       "resourceReference": "https://data.vlaanderen.be/ns/gezondheidstoestand"
     }
   ],

@@ -2,7 +2,7 @@
   "title": "Implementatiemodel zwangerschapsregistratie",
   "category": "https://data.vlaanderen.be/id/concept/StandaardType/Implementatiemodel",
   "usage": "https://data.vlaanderen.be/id/concept/StandaardGebruik/Aanbevolen",
-  "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+  "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/ZonderStatus",
   "descriptionFileName": "impl-vitalink-zwangerschapsregistratie.md",
   "responsibleOrganisation": [
     {
@@ -10,7 +10,7 @@
       "resourceReference": "https://data.vlaanderen.be/id/organisatie/OVO002949"
     }
   ],
-  "publicationDate": "2026-10-23",
+  "publicationDate": "2026-11-27",
   "specificationDocuments": [
     {
       "name": "Implementatiemodel zwangerschapsregistratie",
