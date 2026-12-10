@@ -1,2 +1,2 @@
-The vocabulary VKBO - Enterprise contains specific terms that are applied in the context of the Implementation Model VKBO - Enterprise.
-Only terms that are specific to the VKBO and relate to public data about companies are included, for example: Deletions from the CBE.
+The vocabulary VKBO - Enterprise contains specific terms applied in the context of the VKBO - Enterprise Implementation Model. 
+Only terms specific to the VKBO and relating to public data about companies are included, for example: Deletions from the KBO.

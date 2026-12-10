@@ -1,4 +1,4 @@
-The Implementation Model VKBO - Enterprise applies OSLO Organization to the Enhanced Crossroads Bank for Enterprises (VKBO) dataset of Digital Flanders
-an interoperable and standardised approach. Specific terms specific to the VKBO have been included in a separate vocabulary,
-all other terms are taken from vocabularies of OSLO Organization and the Organization Ontology (W3C). OSLO Organization is aligned with the SEMIC
-Core Public Organisation Vocabulary and the Core Business Vocabulary. Only public information about companies is currently included in the implementation model.
+The VKBO - Enterprise Implementation Model applies OSLO Organization to the Enriched Crossroads Bank of Enterprises (VKBO) dataset of Digital Flanders
+to be opened up to an interoperable and standardized approach. Specific terms specific to the VKBO were included in a separate vocabulary, 
+all other terms come from vocabularies of OSLO Organization and Organization Ontology (W3C). OSLO Organization, on the other hand, is aligned with SEMIC
+Core Public Organisation Vocabulary and the Core Business Vocabulary. Currently, only public information about companies is included in the implementation model.

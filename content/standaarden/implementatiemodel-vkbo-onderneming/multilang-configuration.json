@@ -1,7 +1,7 @@
 {
   "title": {
     "nl": "Implementatiemodel VKBO - Onderneming",
-    "en": "Implementation model VKBO - Enterprise"
+    "en": "VKBO Implementation Model - Enterprise"
   },
   "category": {
     "nl": "https://data.vlaanderen.be/id/concept/StandaardType/Implementatiemodel",
@@ -30,7 +30,7 @@
     {
       "name": {
         "nl": "Implementatiemodel VKBO - Onderneming",
-        "en": "Implementation model VKBO - Enterprise"
+        "en": "VKBO Implementation Model - Enterprise"
       },
       "resourceReference": "https://implementatie.data.vlaanderen.be/doc/implementatiemodel/vkbo/onderneming"
     }
@@ -50,7 +50,7 @@
     {
       "name": {
         "nl": "Subjectpages Vestiging",
-        "en": "Subjectpages Establishment"
+        "en": "Subjectpages Location"
       },
       "resourceReference": "https://data.vlaanderen.be/id/vestiging/"
     }
@@ -59,21 +59,21 @@
     {
       "name": {
         "nl": "Vocabularium VKBO-Onderneming",
-        "en": "Vocabulary VKBO Company"
+        "en": "Vocabulary VKBO Enterprise"
       },
       "resourceReference": "https://implementatie.data.vlaanderen.be/ns/vkbo/onderneming#"
     },
     {
       "name": {
         "nl": "Applicatieprofiel OSLO Organisatie",
-        "en": "Application profile OSLO Organization"
+        "en": "OSLO Organization Application Profile"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/organisatie-basis"
     },
     {
       "name": {
         "nl": "Vocabularium OSLO Organisatie",
-        "en": "Vocabulary OSLO Organization"
+        "en": "OSLO Organization Vocabulary"
       },
       "resourceReference": "https://data.vlaanderen.be/ns/organisatie#"
     },
@@ -99,7 +99,15 @@
       "resourceReference": "https://semiceu.github.io/Core-Business-Vocabulary/releases/2.3.0/"
     }
   ],
-  "dataExamples": [],
+  "dataExamples": [
+    {
+      "name": {
+        "nl": "Datavoorbeelden",
+        "en": "Data examples"
+      },
+      "resourceReference": "https://github.com/Informatievlaanderen/OSLOthema-organisatie/tree/master/resources/OSLO-Organisatie-VKBO-IMPL/artefacts/datavoorbeelden"
+    }
+  ],
   "dateOfRegistration": "2026-04-21",
   "dateOfAcknowledgementByWorkingGroup": "n.v.t.",
   "dateOfAcknowledgementBySteeringCommittee": "n.v.t.",
