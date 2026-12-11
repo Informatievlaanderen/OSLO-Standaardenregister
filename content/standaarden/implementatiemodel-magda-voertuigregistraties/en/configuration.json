@@ -1,5 +1,5 @@
 {
-  "title": "MAGDA Deployment Model - Vehicle Registrations",
+  "title": "Implementation model MAGDA - Vehicle registrations",
   "category": "https://data.vlaanderen.be/id/concept/StandaardType/Implementatiemodel",
   "usage": "https://data.vlaanderen.be/id/concept/StandaardGebruik/Aanbevolen",
   "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/ZonderStatus",
@@ -13,7 +13,7 @@
   "publicationDate": "2026-09-14",
   "specificationDocuments": [
     {
-      "name": "MAGDA Deployment Model - Vehicle Registrations",
+      "name": "Implementation model MAGDA - Vehicle registrations",
       "resourceReference": "https://implementatie.data.vlaanderen.be/doc/implementatiemodel/magda/voertuigregistratie"
     }
   ],
@@ -32,15 +32,15 @@
       "resourceReference": "https://data.vlaanderen.be/ns/voertuigregistratie"
     },
     {
-      "name": "Application profile OSLO Person",
+      "name": "OSLO Application Profile Person",
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/persoon-basis"
     },
     {
-      "name": "Implementation model OSLO Person",
+      "name": "OSLO implementation model Person",
       "resourceReference": "https://data.vlaanderen.be/ns/persoon#"
     },
     {
-      "name": "Application profile OSLO Organization",
+      "name": "OSLO Organization Application Profile",
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/organisatie-basis"
     },
     {

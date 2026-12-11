@@ -1,7 +1,7 @@
 {
   "title": {
     "nl": "Vocabularium MAGDA - Voertuigregistraties",
-    "en": "Vocabularium MAGDA - Vehicle registrations"
+    "en": "Vocabulary MAGDA - Vehicle Registrations"
   },
   "category": {
     "nl": "https://data.vlaanderen.be/id/concept/StandaardType/Vocabularium",
@@ -30,7 +30,7 @@
     {
       "name": {
         "nl": "Vocabularium MAGDA - Voertuigregistraties",
-        "en": "Vocabularium MAGDA - Vehicle registrations"
+        "en": "Vocabulary MAGDA - Vehicle Registrations"
       },
       "resourceReference": "https://implementatie.data.vlaanderen.be/ns/magda/voertuigregistratie"
     }
@@ -58,28 +58,28 @@
     {
       "name": {
         "nl": "Applicatieprofiel OSLO Persoon",
-        "en": "Application profile OSLO Person"
+        "en": "OSLO Application Profile Person"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/persoon-basis"
     },
     {
       "name": {
         "nl": "Vocabularium OSLO Persoon",
-        "en": "Vocabulary OSLO Person"
+        "en": "OSLO Vocabulary Person"
       },
       "resourceReference": "https://data.vlaanderen.be/ns/persoon#"
     },
     {
       "name": {
         "nl": "Applicatieprofiel OSLO Organisatie",
-        "en": "Application profile OSLO Organization"
+        "en": "OSLO Organization Application Profile"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/organisatie-basis"
     },
     {
       "name": {
         "nl": "Vocabularium OSLO Organisatie",
-        "en": "Vocabulary OSLO Organization"
+        "en": "OSLO Organization Vocabulary"
       },
       "resourceReference": "https://data.vlaanderen.be/ns/organisatie#"
     },

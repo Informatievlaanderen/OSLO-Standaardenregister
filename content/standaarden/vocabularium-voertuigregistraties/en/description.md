@@ -1,3 +1,3 @@
-The vocabulary Vehicle Registrations contains generic terms that can be applied in the context of the
-registration of vehicles. This vocabulary allows the registration and associated artefacts to be
+The vocabulary Vehicle Registrations contains generic terms that can be applied in context
+of vehicle registration. This vocabulary allows for the registration and associated artifacts
 of vehicles, for example: Registration and License Plate.
