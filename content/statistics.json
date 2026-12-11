@@ -1,6 +1,6 @@
 {
   "numberOfTerms": 0,
-  "numberOfStandardsConfigured": 260,
+  "numberOfStandardsConfigured": 262,
   "reportErrors": 0,
   "reportsMissing": 269,
   "uniqueContributors": 3594,
@@ -434,9 +434,16 @@
       "contributors": []
     },
     {
-      "standard": "",
-      "publicationDate": "",
-      "status": "",
+      "standard": "Implementatiemodel MAGDA-Persoon",
+      "publicationDate": "2026-07-30",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/ZonderStatus",
+      "totalPeople": 0,
+      "contributors": []
+    },
+    {
+      "standard": "Vocabularium MAGDA-Persoon",
+      "publicationDate": "2026-11-23",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/ZonderStatus",
       "totalPeople": 0,
       "contributors": []
     },
@@ -500,6 +507,13 @@
       "standard": "Applicatieprofiel Organisatie Basis",
       "publicationDate": "2018-07-03",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/KandidaatStandaard",
+      "totalPeople": 0,
+      "contributors": []
+    },
+    {
+      "standard": "",
+      "publicationDate": "",
+      "status": "",
       "totalPeople": 0,
       "contributors": []
     },

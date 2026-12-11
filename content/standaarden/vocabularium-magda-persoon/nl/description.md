@@ -1,0 +1,1 @@
+Het vocabularium MAGDA-Persoon bevat specifieke termen die toegepast worden in de context van het Implementatiemodel MAGDA-Persoon. Enkel termen die specifiek zijn voor de ontsluiting van het Rijksregister en KSZ door de MAGDA persoonsdiensten worden hierin opgenomen.

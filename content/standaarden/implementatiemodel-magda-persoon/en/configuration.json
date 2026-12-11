@@ -1,0 +1,75 @@
+{
+  "title": "MAGDA-Person Implementation Model",
+  "category": "https://data.vlaanderen.be/id/concept/StandaardType/Implementatiemodel",
+  "usage": "https://data.vlaanderen.be/id/concept/StandaardGebruik/Aanbevolen",
+  "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/ZonderStatus",
+  "descriptionFileName": "impl-magda-persoon.md",
+  "responsibleOrganisation": [
+    {
+      "name": "Digital Flanders Agency",
+      "resourceReference": "https://data.vlaanderen.be/id/organisatie/OVO002949"
+    }
+  ],
+  "publicationDate": "2026-07-30",
+  "specificationDocuments": [
+    {
+      "name": "MAGDA-Person Implementation Model",
+      "resourceReference": "https://implementatie.data.vlaanderen.be/doc/implementatiemodel/magda/persoon"
+    }
+  ],
+  "documentation": [
+    {
+      "name": "MAGDA person.persons REST API",
+      "resourceReference": "https://vlaamseoverheid.atlassian.net/wiki/spaces/MG/pages/9056387121/persoon.personen+-+v1"
+    }
+  ],
+  "reports": [],
+  "charter": {},
+  "presentations": [
+    {
+      "name": "MAGDA person.persons technical session 23/11/2026",
+      "resourceReference": "https://github.com/Informatievlaanderen/OSLOthema-persoon/blob/master/resources/OSLO-Persoon-MAGDA-IM/20261123-MAGDA-OSLO-Persoon-technische-sessie.pdf?raw=true"
+    }
+  ],
+  "implementations": [
+    {
+      "name": "MAGDA person.persons REST API",
+      "resourceReference": "https://vlaamseoverheid.atlassian.net/wiki/spaces/MG/pages/9056387121/persoon.personen+-+v1"
+    }
+  ],
+  "relevantStandards": [
+    {
+      "name": "Vocabulary MAGDA-Person",
+      "resourceReference": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#"
+    },
+    {
+      "name": "OSLO Application Profile Person",
+      "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/persoon-basis"
+    },
+    {
+      "name": "OSLO Vocabulary Person",
+      "resourceReference": "https://data.vlaanderen.be/ns/persoon#"
+    },
+    {
+      "name": "ICEG Person Vocabulary",
+      "resourceReference": "https://semiceu.github.io/Core-Person-Vocabulary/releases/2.1.2/"
+    },
+    {
+      "name": "SEMIC Core Person Vocabulary",
+      "resourceReference": "https://vocab.belgif.be/ns/person#"
+    }
+  ],
+  "dataExamples": [
+    {
+      "name": "Data examples",
+      "resourceReference": "https://github.com/Informatievlaanderen/OSLOthema-persoon/tree/master/resources/OSLO-Persoon-MAGDA-IM/artefacts/datavoorbeelden"
+    }
+  ],
+  "dateOfRegistration": "2026-01-01",
+  "dateOfAcknowledgementByWorkingGroup": "n.v.t.",
+  "dateOfAcknowledgementBySteeringCommittee": "n.v.t.",
+  "repository": "OSLOthema-persoon",
+  "datePublicReviewStart": "n.v.t.",
+  "endOfPublicationDate": "n.v.t.",
+  "domain": "https://data.vlaanderen.be/id/concept/Domein/Generiek"
+}

@@ -1,0 +1,123 @@
+{
+  "title": {
+    "nl": "Implementatiemodel MAGDA-Persoon",
+    "en": "MAGDA-Person Implementation Model"
+  },
+  "category": {
+    "nl": "https://data.vlaanderen.be/id/concept/StandaardType/Implementatiemodel",
+    "en": "https://data.vlaanderen.be/id/concept/StandaardType/Implementatiemodel"
+  },
+  "usage": {
+    "nl": "https://data.vlaanderen.be/id/concept/StandaardGebruik/Aanbevolen",
+    "en": "https://data.vlaanderen.be/id/concept/StandaardGebruik/Aanbevolen"
+  },
+  "status": {
+    "nl": "https://data.vlaanderen.be/id/concept/StandaardStatus/ZonderStatus",
+    "en": "https://data.vlaanderen.be/id/concept/StandaardStatus/ZonderStatus"
+  },
+  "descriptionFileName": "impl-magda-persoon.md",
+  "responsibleOrganisation": [
+    {
+      "name": {
+        "nl": "Agentschap Digitaal Vlaanderen",
+        "en": "Digital Flanders Agency"
+      },
+      "resourceReference": "https://data.vlaanderen.be/id/organisatie/OVO002949"
+    }
+  ],
+  "publicationDate": "2026-07-30",
+  "specificationDocuments": [
+    {
+      "name": {
+        "nl": "Implementatiemodel MAGDA-Persoon",
+        "en": "MAGDA-Person Implementation Model"
+      },
+      "resourceReference": "https://implementatie.data.vlaanderen.be/doc/implementatiemodel/magda/persoon"
+    }
+  ],
+  "documentation": [
+    {
+      "name": {
+        "nl": "MAGDA persoon.personen REST API",
+        "en": "MAGDA person.persons REST API"
+      },
+      "resourceReference": "https://vlaamseoverheid.atlassian.net/wiki/spaces/MG/pages/9056387121/persoon.personen+-+v1"
+    }
+  ],
+  "reports": [],
+  "charter": {},
+  "presentations": [
+    {
+      "name": {
+        "nl": "MAGDA persoon.personen technische sessie 23/11/2026",
+        "en": "MAGDA person.persons technical session 23/11/2026"
+      },
+      "resourceReference": "https://github.com/Informatievlaanderen/OSLOthema-persoon/blob/master/resources/OSLO-Persoon-MAGDA-IM/20261123-MAGDA-OSLO-Persoon-technische-sessie.pdf?raw=true"
+    }
+  ],
+  "implementations": [
+    {
+      "name": {
+        "nl": "MAGDA persoon.personen REST API",
+        "en": "MAGDA person.persons REST API"
+      },
+      "resourceReference": "https://vlaamseoverheid.atlassian.net/wiki/spaces/MG/pages/9056387121/persoon.personen+-+v1"
+    }
+  ],
+  "relevantStandards": [
+    {
+      "name": {
+        "nl": "Vocabularium MAGDA-Persoon",
+        "en": "Vocabulary MAGDA-Person"
+      },
+      "resourceReference": "https://implementatie.data.vlaanderen.be/ns/magda/persoon#"
+    },
+    {
+      "name": {
+        "nl": "Applicatieprofiel OSLO Persoon",
+        "en": "OSLO Application Profile Person"
+      },
+      "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/persoon-basis"
+    },
+    {
+      "name": {
+        "nl": "Vocabularium OSLO Persoon",
+        "en": "OSLO Vocabulary Person"
+      },
+      "resourceReference": "https://data.vlaanderen.be/ns/persoon#"
+    },
+    {
+      "name": {
+        "nl": "ICEG Person Vocabulary",
+        "en": "ICEG Person Vocabulary"
+      },
+      "resourceReference": "https://semiceu.github.io/Core-Person-Vocabulary/releases/2.1.2/"
+    },
+    {
+      "name": {
+        "nl": "SEMIC Core Person Vocabulary",
+        "en": "SEMIC Core Person Vocabulary"
+      },
+      "resourceReference": "https://vocab.belgif.be/ns/person#"
+    }
+  ],
+  "dataExamples": [
+    {
+      "name": {
+        "nl": "Datavoorbeelden",
+        "en": "Data examples"
+      },
+      "resourceReference": "https://github.com/Informatievlaanderen/OSLOthema-persoon/tree/master/resources/OSLO-Persoon-MAGDA-IM/artefacts/datavoorbeelden"
+    }
+  ],
+  "dateOfRegistration": "2026-01-01",
+  "dateOfAcknowledgementByWorkingGroup": "n.v.t.",
+  "dateOfAcknowledgementBySteeringCommittee": "n.v.t.",
+  "repository": "OSLOthema-persoon",
+  "datePublicReviewStart": "n.v.t.",
+  "endOfPublicationDate": "n.v.t.",
+  "domain": {
+    "nl": "https://data.vlaanderen.be/id/concept/Domein/Generiek",
+    "en": "https://data.vlaanderen.be/id/concept/Domein/Generiek"
+  }
+}

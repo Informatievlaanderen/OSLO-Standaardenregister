@@ -1,0 +1,1 @@
+The vocabulary MAGDA-Person contains specific terms applied in the context of the MAGDA-Person Implementation Model. Only terms specific to the accessibility of the National Register and KSZ by the MAGDA personal services are included.
