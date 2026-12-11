@@ -1,1 +1,1 @@
-Gives an overview of the objects that belong to points where passing cyclists are counted.
+Provides an overview of the objects associated with points where passing cyclists are counted.

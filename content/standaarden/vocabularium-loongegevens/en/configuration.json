@@ -1,38 +1,38 @@
 {
-  "title": "Vocabulary Wage Data",
+  "title": "Vocabulary salary data",
   "category": "https://data.vlaanderen.be/id/concept/StandaardType/Vocabularium",
   "usage": "https://data.vlaanderen.be/id/concept/StandaardGebruik/Aanbevolen",
   "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/KandidaatStandaard",
   "descriptionFileName": "voc-loongegevens.md",
   "responsibleOrganisation": [
     {
-      "name": "Growth Package Payment Agency",
+      "name": "Agency Payment Growth Package",
       "resourceReference": "https://data.vlaanderen.be/doc/organisatie/OVO008643"
     }
   ],
   "publicationDate": "2021-09-16",
   "specificationDocuments": [
     {
-      "name": "Wage data Vocabularium",
+      "name": "Vocabulary Payroll Data",
       "resourceReference": "https://data.vlaanderen.be/ns/loongegevens"
     }
   ],
   "documentation": [],
   "reports": [
     {
-      "name": "Report thematic working group 1 - 30 September 2021",
+      "name": "Report of thematic working group 1 - 30 September 2021",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-loongegevens/standaardenregister/reports/OSLO Loongegevens - Thematische werkgroep 1 (30-09-2021).docx"
     },
     {
-      "name": "Report thematic working group 2 - 26 October 2021",
+      "name": "Report of thematic working group 2 - 26 October 2021",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-loongegevens/standaardenregister/reports/OSLO Loongegevens - Thematische werkgroep 2 (v26-10-2021) (1).docx"
     },
     {
-      "name": "Report thematic working group 3 - 23 November 2021",
+      "name": "Report of thematic working group 3 - 23 November 2021",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-loongegevens/standaardenregister/reports/OSLO Loon - Thematische werkgroep 3 23_11 (2).docx"
     },
     {
-      "name": "Report thematic working group 4 - 21 December 2021",
+      "name": "Report of thematic working group 4 - 21 December 2021",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-loongegevens/standaardenregister/reports/OSLO Loongegevens - Thematische Werkgroep 4 (211221).docx"
     }
   ],
@@ -42,19 +42,19 @@
   },
   "presentations": [
     {
-      "name": "Presentation thematic working group 1 - 30 September 2021",
+      "name": "Presentation of thematic working group 1 - September 30, 2021",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-loongegevens/standaardenregister/presentations/OSLO Loon - Thematische werkgroep 1 (v28-09-2021).pptx"
     },
     {
-      "name": "Presentation thematic working group 2 - 26 October 2021",
+      "name": "Presentation of thematic working group 2 - October 26, 2021",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-loongegevens/standaardenregister/presentations/OSLO Loon - Thematische werkgroep 2 (v26-10-2021).pptx"
     },
     {
-      "name": "Presentation thematic working group 3 - 23 November 2021",
+      "name": "Presentation of thematic working group 3 - November 23, 2021",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-loongegevens/standaardenregister/presentations/OSLO Loongegevens - Thematische werkgroep 3 (231121).pptx"
     },
     {
-      "name": "Presentation thematic Working Group 4 - 21 December 2021",
+      "name": "Presentation of the thematic Working Group 4 - December 21, 2021",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-loongegevens/standaardenregister/presentations/OSLO Loongegevens - Thematische werkgroep 4 (211221).pptx"
     }
   ],

@@ -1,1 +1,1 @@
-Provides an overview of the objects that belong to the optical transport network (OTN).
+Provides an overview of the objects belonging to the optical transport network (OTN).

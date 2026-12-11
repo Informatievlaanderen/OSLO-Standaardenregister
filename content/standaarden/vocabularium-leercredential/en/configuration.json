@@ -19,11 +19,11 @@
   ],
   "documentation": [
     {
-      "name": "Application Profile Learning Performance Credential",
+      "name": "Application profile Learning achievement credential",
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/leerprestatiecredential/"
     },
     {
-      "name": "Application Profile Learning Enrollment Credential",
+      "name": "Application profile Learning enrollment credential",
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/leerinschrijfcredential/"
     },
     {
@@ -31,13 +31,13 @@
       "resourceReference": "https://solid.data.vlaanderen.be/doc/implementatiemodel/leerinschrijfcredential/"
     },
     {
-      "name": "Learning Credential Application Profile (Archive)",
+      "name": "Application Profile Learning Credential (Archive)",
       "resourceReference": "https://data.test-vlaanderen.be/doc/applicatieprofiel/leercredential/ontwerpstandaard/2023-02-21/"
     }
   ],
   "reports": [
     {
-      "name": "Report Business Working Group on Learning Credentials - 16/02/2023",
+      "name": "Report Business Working Group Learning Credentials - 16/02/2023",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-Leercredential/standaardenregister/reports/20230309_ThematicWorkshop1_Report_OSLOLeercredentials.docx"
     },
     {
@@ -45,7 +45,7 @@
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-Leercredential/standaardenregister/reports/20230216_BusinessWorkshop_Report_OSLOLeercredentials.docx"
     },
     {
-      "name": "Report Thematic Working Group on Learning Credentials 2 - 20/04/2023",
+      "name": "Report of the Thematic Working Group on Learning Credentials 2 - 20/04/2023",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-Leercredential/standaardenregister/reports/20230420_ThematicWorkshop2_Report_OSLOStudentenattesten.docx"
     },
     {
@@ -53,11 +53,11 @@
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-Leercredential/standaardenregister/reports/20240226_BusinessWorkshop_Report_OSLOStudentenattesten.pdf"
     },
     {
-      "name": "Report Thematic Working Group on Student Certificates 1 - 18/03/2024",
+      "name": "Report of the Thematic Working Group on Student Certificates 1 - 18/03/2024",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-Leercredential/standaardenregister/reports/20240318_ThematicWorkshop1_Report_OSLOStudentenattesten.pdf"
     },
     {
-      "name": "Report Thematic Working Group on Student Certificates 2 - 16/04/2024",
+      "name": "Report of the Thematic Working Group on Student Certificates 2 - 16/04/2024",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-Leercredential/standaardenregister/reports/20240416_ThematicWorkshop2_Report_OSLOStudentenattesten.pdf"
     }
   ],
@@ -77,11 +77,11 @@
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-Leercredential/standaardenregister/presentations/20230216_BusinessWorkshop_Powerpoint_OSLOLeercredentials.pptx"
     },
     {
-      "name": "Presentation Thematic Working Group on Learning Credentials 1",
+      "name": "Presentation of the Thematic Working Group on Learning Credentials 1",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-Leercredential/standaardenregister/presentations/20230309_ThematicWorkshop1_Powerpoint_OSLOLeercredentials.pptx"
     },
     {
-      "name": "Presentation Thematic Working Group on Learning Credentials 2",
+      "name": "Presentation of the Thematic Working Group on Learning Credentials 2",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-Leercredential/standaardenregister/presentations/20230420_ThematicWorkshop2_Powerpoint_OSLOLeercredentials.pptx"
     },
     {

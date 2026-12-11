@@ -25,7 +25,7 @@
       "resourceReference": "https://data.vlaanderen.be/id/organisatie/OVO002949"
     }
   ],
-  "publicationDate": "2026-10-09",
+  "publicationDate": "2026-12-01",
   "specificationDocuments": [
     {
       "name": {
@@ -44,28 +44,28 @@
     {
       "name": {
         "nl": "Vocabularium wegenvignetregistratie",
-        "en": "Vocabulary road vignette registration"
+        "en": "Road vignette registration vocabulary"
       },
       "resourceReference": "https://implementatie.data.vlaanderen.be/ns/magda/wegenvignetregistratie"
     },
     {
       "name": {
         "nl": "Implementatiemodel MAGDA-Voertuigregistratie",
-        "en": "Implementation model MAGDA vehicle registration"
+        "en": "Implementation model MAGDA Vehicle Registration"
       },
       "resourceReference": "https://implementatie.data.vlaanderen.be/doc/implementatiemodel/magda/voertuigregistratie"
     },
     {
       "name": {
         "nl": "Vocabularium OSLO Voertuigregistratie",
-        "en": "Vocabulary OSLO Vehicle Registration"
+        "en": "OSLO Vehicle Registration Vocabulary"
       },
       "resourceReference": "https://data.vlaanderen.be/ns/voertuigregistratie"
     },
     {
       "name": {
         "nl": "Vocabularium OSLO Generiek",
-        "en": "Vocabulary OSLO Generic"
+        "en": "OSLO Vocabulary Generic"
       },
       "resourceReference": "https://data.vlaanderen.be/ns/generiek"
     },
@@ -91,7 +91,15 @@
       "resourceReference": "https://www.w3.org/TR/skos-reference/"
     }
   ],
-  "dataExamples": [],
+  "dataExamples": [
+    {
+      "name": {
+        "nl": "Voorbeeldantwoord MAGDA REST-dienst wegenvignetregistraties",
+        "en": "Sample answer MAGDA REST service road vignette registrations"
+      },
+      "resourceReference": "https://github.com/Informatievlaanderen/OSLOthema-wegenvignetregistratie/blob/v0.2.0/resources/OSLO-wegenvignetregistratie-IM/artefacts/datavoorbeelden/wegenvignetregistratie_envelope_1.jsonld"
+    }
+  ],
   "dateOfRegistration": "2026-11-03",
   "dateOfAcknowledgementByWorkingGroup": "",
   "dateOfAcknowledgementBySteeringCommittee": "",

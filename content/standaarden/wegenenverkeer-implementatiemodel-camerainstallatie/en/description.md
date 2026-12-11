@@ -1,1 +1,1 @@
-Gives an overview of the objects that belong to the different setups of camera installations.
+Provides an overview of the objects associated with the different setups of camera installations.

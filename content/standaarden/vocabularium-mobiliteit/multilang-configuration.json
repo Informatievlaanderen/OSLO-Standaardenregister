@@ -1,7 +1,7 @@
 {
   "title": {
     "nl": "Vocabularium Mobiliteit",
-    "en": "Vocabulary Mobility"
+    "en": "Vocabulary: Mobility"
   },
   "category": {
     "nl": "https://data.vlaanderen.be/id/concept/StandaardType/Vocabularium",
@@ -37,7 +37,7 @@
     {
       "name": {
         "nl": "Vocabularium Mobiliteit",
-        "en": "Vocabulary Mobility"
+        "en": "Vocabulary: Mobility"
       },
       "resourceReference": "https://data.vlaanderen.be/ns/mobiliteit"
     }
@@ -47,7 +47,7 @@
   "charter": {
     "name": {
       "nl": "Werkgroep Charter OSLO Mobiliteit",
-      "en": "Working Group Charter OSLO Mobility"
+      "en": "OSLO Mobility Charter Working Group"
     },
     "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-mobiliteit/standaardenregister/charter/Werkgroep charter OSLO Mobiliteit.pdf"
   },

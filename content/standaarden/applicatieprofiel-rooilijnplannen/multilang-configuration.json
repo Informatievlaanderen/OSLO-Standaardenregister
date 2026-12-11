@@ -1,7 +1,7 @@
 {
   "title": {
     "nl": "Applicatieprofiel Rooilijnplannen",
-    "en": "Application profile Building line plans"
+    "en": "Application Profile Building Line Plans"
   },
   "category": {
     "nl": "https://data.vlaanderen.be/id/concept/StandaardType/Applicatieprofiel",
@@ -30,7 +30,7 @@
     {
       "name": {
         "nl": "Applicatieprofiel Rooilijnplannen",
-        "en": "Application profile Building line plans"
+        "en": "Application Profile Building Line Plans"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/rooilijnplannen/"
     }
@@ -55,28 +55,28 @@
     {
       "name": {
         "nl": "Verslag Business Werkgroep - 12 december 2024",
-        "en": "Report Business Working Group - 12 December 2024"
+        "en": "Report Business Working Group - December 12, 2024"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-rooilijnplannen/standaardenregister/reports/Verslag%20Business%20werkgroep%20OSLO%20Rooilijnplannen.pdf"
     },
     {
       "name": {
         "nl": "Verslag Thematische Werkgroep 1 - 23 januari 2025",
-        "en": "Report Thematic Working Group 1 - 23 January 2025"
+        "en": "Report of Thematic Working Group 1 - 23 January 2025"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-rooilijnplannen/standaardenregister/reports/Verslag%20Thematische%20werkgroep%201%20Rooilijnen.pdf"
     },
     {
       "name": {
         "nl": "Verslag Thematische Werkgroep 2 - 20 februari 2025",
-        "en": "Report Thematic Working Group 2 - 20 February 2025"
+        "en": "Report of Thematic Working Group 2 - 20 February 2025"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-rooilijnplannen/standaardenregister/reports/Verslag%20TW2%20OSLO%20Rooilijnen.pdf"
     },
     {
       "name": {
         "nl": "Verslag Thematische Werkgroep 3 - 3 april 2025",
-        "en": "Report Thematic Working Group 3 - 3 April 2025"
+        "en": "Report of Thematic Working Group 3 - 3 April 2025"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-rooilijnplannen/standaardenregister/reports/Verslag%20TW3%20OSLO%20Rooilijnen.pdf"
     },
@@ -92,35 +92,35 @@
     {
       "name": {
         "nl": "Presentatie Business Werkgroep -  12 december 2024",
-        "en": "Presentation Business Working Group - 12 December 2024"
+        "en": "Business Working Group Presentation - December 12, 2024"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-rooilijnplannen/standaardenregister/presentations/Business%20Werkgroep%20presentatie%20Rooilijnplannen.pdf"
     },
     {
       "name": {
         "nl": "Presentatie Thematische Werkgroep 1 - 23 januari 2025",
-        "en": "Presentation Thematic Working Group 1 - 23 January 2025"
+        "en": "Presentation Thematic Working Group 1 - January 23, 2025"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-rooilijnplannen/standaardenregister/presentations/Presentatie%20thematische%20werkgroep%201%20-%20Rooilijnen.pdf"
     },
     {
       "name": {
         "nl": "Presentatie Thematische Werkgroep 2 - 20 februari 2025",
-        "en": "Presentation Thematic Working Group 2 - 20 February 2025"
+        "en": "Presentation Thematic Working Group 2 - February 20, 2025"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-rooilijnplannen/standaardenregister/presentations/Presentatie%20thematische%20werkgroep%202%20-%20Rooilijnen.pdf"
     },
     {
       "name": {
         "nl": "Presentatie Thematische Werkgroep 3 - 3 april 2025",
-        "en": "Presentation Thematic Working Group 3 - 3 April 2025"
+        "en": "Presentation Thematic Working Group 3 - April 3, 2025"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-rooilijnplannen/standaardenregister/presentations/Presentatie%20thematische%20werkgroep%203%20-%20Rooilijnen.pdf"
     },
     {
       "name": {
         "nl": "Presentatie Thematische Werkgroep 4 - 18 juni 2025",
-        "en": "Presentation Thematic Working Group 4 - 18 June 2025"
+        "en": "Presentation Thematic Working Group 4 - June 18, 2025"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-rooilijnplannen/standaardenregister/presentations/Presentatie%20thematische%20werkgroep%204%20-%20Rooilijnen.pdf"
     }
@@ -137,7 +137,7 @@
   },
   "functionalScope": {
     "nl": "Uniform beschrijven en uitwisselen van Rooilijnplannen en bijbehorende gegevens, met de Rooilijn als centrale grens tussen OpenbareWeg en AangelandeEigendommen.",
-    "en": "Uniform description and exchange of Building Line plans and associated data, with the Building Line as the central boundary between Public Road and Landed Properties."
+    "en": "Uniform description and exchange of Building Line Plans and associated data, with the Building Line as the central boundary between Public Road and Landed Properties."
   },
   "repository": "OSLOthema-rooilijnplannen"
 }

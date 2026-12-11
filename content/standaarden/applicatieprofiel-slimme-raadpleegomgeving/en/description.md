@@ -1,1 +1,1 @@
-The purpose of this process is to add substantive annotations to the decisions. This involves looking at adding geo-information (streets, neighbourhoods, etc.), theme information and linking regulations so that a coordinated version is always centrally available.
+The purpose of this process is to add substantive annotations to the decisions. This involves adding geo-information (streets, neighborhoods, ...), thematic information, and linking regulations so that a coordinated version is always centrally available.

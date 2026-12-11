@@ -1,7 +1,7 @@
 {
   "title": {
     "nl": "Applicatieprofiel Energiemanagementsysteem",
-    "en": "Application profile Energy Management System"
+    "en": "Application profile Energy management system"
   },
   "category": {
     "nl": "https://data.vlaanderen.be/id/concept/StandaardType/Applicatieprofiel",
@@ -30,7 +30,7 @@
     {
       "name": {
         "nl": "Applicatieprofiel Energiemanagementsysteem",
-        "en": "Application profile Energy Management System"
+        "en": "Application profile Energy management system"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/energiemanagementsysteem/"
     }
@@ -39,7 +39,7 @@
   "charter": {
     "name": {
       "nl": "Werkgroep charter OSLO Energiemanagementsysteem (EMS)",
-      "en": "Working group charter OSLO Energy Management System (EMS)"
+      "en": "Working Group Charter OSLO Energy Management System (EMS)"
     },
     "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-EnergieManagementSystem/standaardenregister/charter/Werkgroep charter OSLO Energiemanagementsysteem (EMS).pdf"
   },
@@ -47,28 +47,28 @@
     {
       "name": {
         "nl": "Verslag Business Werkgroep - 24 februari 2025",
-        "en": "Report Business Working Group - 24 February 2025"
+        "en": "Report Business Working Group - February 24, 2025"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-EnergieManagementSystem/standaardenregister/reports/Verslag Business werkgroep EMS.pdf"
     },
     {
       "name": {
         "nl": "Verslag Thematische Werkgroep I - 24 maart 2025",
-        "en": "Report Thematic Working Group I - 24 March 2025"
+        "en": "Report of Thematic Working Group I - 24 March 2025"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-EnergieManagementSystem/standaardenregister/reports/Verslag Thematische werkgroep 1 EMS.pdf"
     },
     {
       "name": {
         "nl": "Verslag Thematische Werkgroep II - 28 april 2025",
-        "en": "Report Thematic Working Group II - 28 April 2025"
+        "en": "Report Thematic Working Group II - April 28, 2025"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-EnergieManagementSystem/standaardenregister/reports/Thematische werkgroep 2 - EMS.pdf"
     },
     {
       "name": {
         "nl": "Verslag Thematische Werkgroep III - 23 juni 2025",
-        "en": "Report Thematic Working Group III - 23 June 2025"
+        "en": "Report of Thematic Working Group III - 23 June 2025"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-EnergieManagementSystem/standaardenregister/reports/Verslag thematische werkgroep 3 - EMS.pdf"
     }
@@ -77,28 +77,28 @@
     {
       "name": {
         "nl": "Presentatie Business Werkgroep - 24 februari 2025",
-        "en": "Presentation Business Working Group - 24 February 2025"
+        "en": "Business Working Group Presentation - February 24, 2025"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-EnergieManagementSystem/standaardenregister/presentations/Business Werkgroep presentatie EMS.pdf"
     },
     {
       "name": {
         "nl": "Presentatie Thematische Werkgroep I - 24 maart 2025",
-        "en": "Presentation Thematic Working Group I - 24 March 2025"
+        "en": "Presentation of Thematic Working Group I - March 24, 2025"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-EnergieManagementSystem/standaardenregister/presentations/Thematische werkgroep 1 presentatie EMS.pdf"
     },
     {
       "name": {
         "nl": "Presentatie Thematische Werkgroep II - 28 april 2025",
-        "en": "Presentation Thematic Working Group II - 28 April 2025"
+        "en": "Presentation of Thematic Working Group II - April 28, 2025"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-EnergieManagementSystem/standaardenregister/presentations/Thematische werkgroep 2 presentatie EMS.pdf"
     },
     {
       "name": {
         "nl": "Presentatie Thematische Werkgroep III - 23 juni 2025",
-        "en": "Presentation Thematic Working Group III - 23 June 2025"
+        "en": "Presentation Thematic Working Group III - June 23, 2025"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-EnergieManagementSystem/standaardenregister/presentations/Thematische werkgroep 3 presentatie EMS.pdf"
     }

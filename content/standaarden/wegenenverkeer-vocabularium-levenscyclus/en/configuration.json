@@ -1,5 +1,5 @@
 {
-  "title": "road and traffic vocabulary life cycle",
+  "title": "road traffic vocabulary life cycle",
   "category": "https://data.vlaanderen.be/id/concept/StandaardType/Vocabularium",
   "usage": "https://data.vlaanderen.be/id/concept/StandaardGebruik/Aanbevolen",
   "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/ErkendeStandaard",
@@ -13,17 +13,17 @@
   "publicationDate": "2020-12-02",
   "specificationDocuments": [
     {
-      "name": "Life cycle",
+      "name": "life cycle",
       "resourceReference": "https://wegenenverkeer.data.vlaanderen.be/ns/levenscyclus/"
     }
   ],
   "documentation": [
     {
-      "name": "Master implementation model",
+      "name": "Master Implementation Model",
       "resourceReference": "https://wegenenverkeer.data.vlaanderen.be/doc/implementatiemodel/master/"
     },
     {
-      "name": "List of all deployment models",
+      "name": "List of all implementation models",
       "resourceReference": "https://wegenenverkeer.data.vlaanderen.be"
     }
   ],

@@ -13,7 +13,7 @@
   "publicationDate": "2023-12-01",
   "specificationDocuments": [
     {
-      "name": "Traffic measurements Vocabularium",
+      "name": "Traffic Measurements Vocabulary",
       "resourceReference": "https://data.vlaanderen.be/ns/verkeersmetingen"
     }
   ],
@@ -25,23 +25,23 @@
   ],
   "reports": [
     {
-      "name": "Report Business Working Group - OSLO Traffic Measurements 28 February 2023",
+      "name": "Report Business Working Group - OSLO Traffic Measurements February 28, 2023",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-verkeersmetingen/standaardenregister/reports/Verslag Business Werkgroep - OSLO Verkeersmetingen.pdf"
     },
     {
-      "name": "Report thematic working group 1 - OSLO Traffic measurements 4 April 2023",
+      "name": "Report of thematic working group 1 - OSLO Traffic Measurements April 4, 2023",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-verkeersmetingen/standaardenregister/reports/230404 - OSLO Verkeersmetingen - Thematische werkgroep 1 - Verslag.pdf"
     },
     {
-      "name": "Report thematic working group 2 - OSLO Traffic measurements 2 May 2023",
+      "name": "Report of thematic working group 2 - OSLO Traffic Measurements May 2, 2023",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-verkeersmetingen/standaardenregister/reports/Verslag thematische werkgroep 2 - OSLO Verkeersmetingen.pdf"
     },
     {
-      "name": "Report thematic working group 3 - OSLO Traffic Measurements 30 May 2023",
+      "name": "Report of thematic working group 3 - OSLO Traffic Measurements May 30, 2023",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-verkeersmetingen/standaardenregister/reports/Verslag thematische werkgroep 3 - OSLO Verkeersmetingen (1).pdf"
     },
     {
-      "name": "Report thematic working group 4 - OSLO Traffic measurements 27 June 2023",
+      "name": "Report of thematic working group 4 - OSLO Traffic Measurements June 27, 2023",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-verkeersmetingen/standaardenregister/reports/Verslag thematische werkgroep 4 - OSLO Verkeersmetingen.pdf"
     }
   ],
@@ -51,23 +51,23 @@
   },
   "presentations": [
     {
-      "name": "Presentation Business Working Group presentation Traffic Measurements 28 February 2023",
+      "name": "Presentation Business Working Group presentation Traffic Measurements February 28, 2023",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-verkeersmetingen/standaardenregister/presentations/Business Werkgroep presentatie Verkeersmetingen.pdf"
     },
     {
-      "name": "Presentation thematic working group 1 - 4 April 2023",
+      "name": "Presentation of thematic working group 1 - April 4, 2023",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-verkeersmetingen/standaardenregister/presentations/Presentatie thematische werkgroep 1 - Verkeersmetingen.pdf"
     },
     {
-      "name": "Presentation thematic working group 2 - 2 May 2023",
+      "name": "Presentation of thematic working group 2 - May 2, 2023",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-verkeersmetingen/standaardenregister/presentations/Presentatie tweede thematische werkgroep-Verkeersmetingen-2mei2023.pdf"
     },
     {
-      "name": "Presentation thematic working group 3 - 30 May 2023",
+      "name": "Presentation of thematic working group 3 - May 30, 2023",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-verkeersmetingen/standaardenregister/presentations/Presentatie derde thematische werkgroep -Verkeersmetingen - 30 mei 2023.pdf"
     },
     {
-      "name": "Presentation thematic working group 4 - 27 June 2023",
+      "name": "Presentation of thematic working group 4 - June 27, 2023",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-verkeersmetingen/standaardenregister/presentations/Presentatie vierde thematische werkgroep -Verkeersmetingen - 27 juni 2023 (1).pdf"
     }
   ],

@@ -1,7 +1,7 @@
 {
   "title": {
     "nl": "Implementatiemodel IPDC - LPDC",
-    "en": "IPDC Deployment Model - LPDC"
+    "en": "Implementation Model IPDC - LPDC"
   },
   "category": {
     "nl": "https://data.vlaanderen.be/id/concept/StandaardType/Implementatiemodel",
@@ -30,7 +30,7 @@
     {
       "name": {
         "nl": "Implementatiemodel IPDC - LPDC",
-        "en": "IPDC Deployment Model - LPDC"
+        "en": "Implementation Model IPDC - LPDC"
       },
       "resourceReference": "https://productencatalogus.data.vlaanderen.be/doc/implementatiemodel/ipdc-lpdc"
     }
@@ -39,7 +39,7 @@
     {
       "name": {
         "nl": "Vocabularium IPDC - LPDC",
-        "en": "IPDC Vocabulary - LPDC"
+        "en": "Vocabulary IPDC - LPDC"
       },
       "resourceReference": "https://productencatalogus.data.vlaanderen.be/ns/ipdc-lpdc"
     }

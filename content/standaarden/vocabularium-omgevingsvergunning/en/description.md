@@ -1,1 +1,1 @@
-The OSLO track "Environmental permit" should help to collaborate with different stakeholders to semantically model the data flows of environmental permits and standardize the structure of the data.
+The OSLO process "Environmental Permit" aims to help collaborate with various stakeholders to semantically model the data flows of environmental permits and standardize the structure of the data.

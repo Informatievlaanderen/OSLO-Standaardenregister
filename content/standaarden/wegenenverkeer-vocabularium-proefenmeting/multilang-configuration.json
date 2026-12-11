@@ -1,7 +1,7 @@
 {
   "title": {
     "nl": "wegenenverkeer vocabularium proefenmeting",
-    "en": "Road and traffic vocabulary test measurement"
+    "en": "road traffic vocabulary test measurement"
   },
   "category": {
     "nl": "https://data.vlaanderen.be/id/concept/StandaardType/Vocabularium",
@@ -30,7 +30,7 @@
     {
       "name": {
         "nl": "proefenmeting",
-        "en": "Trial measurement"
+        "en": "sample measurement"
       },
       "resourceReference": "https://wegenenverkeer.data.vlaanderen.be/ns/proefenmeting/"
     }

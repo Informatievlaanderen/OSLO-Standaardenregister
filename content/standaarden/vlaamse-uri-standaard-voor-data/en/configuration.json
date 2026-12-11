@@ -19,13 +19,13 @@
   ],
   "documentation": [
     {
-      "name": "data.vlaanderen.be URI Guidelines (PDF)",
+      "name": "URI guidelines for data.vlaanderen.be (PDF)",
       "resourceReference": "https://data.vlaanderen.be/cms/URI_RichtlijnenDataVlaanderenBe_V1.pdf"
     }
   ],
   "reports": [
     {
-      "name": "Report Public working group URI 16 January 2017",
+      "name": "Report of the Public Working Group URI January 16, 2017",
       "resourceReference": "https://drive.google.com/open?id=1do7wyu-EKPwDltIhHj_ocI14YLcwvqfO-5IsTn-jzOE"
     }
   ],
@@ -34,11 +34,11 @@
   },
   "presentations": [
     {
-      "name": "Presentation webcast URI-Standard 16 March 2018",
+      "name": "Presentation URI-Standard webcast March 16, 2018",
       "resourceReference": "https://drive.google.com/open?id=1C3a3uTqY-iP34YY32dBPhxnyPHdFwhTr"
     },
     {
-      "name": "Webcast (video) URI-Standard 16 March 2018",
+      "name": "Webcast (video) URI-Standard March 16, 2018",
       "resourceReference": "https://drive.google.com/open?id=1fS3GbJIRUXzNnVFTDPHlzhVgrltcRoEJ"
     }
   ],

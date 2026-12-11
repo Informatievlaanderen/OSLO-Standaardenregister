@@ -1,5 +1,5 @@
 {
-  "title": "Application profile Service catalogue",
+  "title": "Application Profile Service Catalog",
   "category": "https://data.vlaanderen.be/id/concept/StandaardType/Applicatieprofiel",
   "usage": "https://data.vlaanderen.be/id/concept/StandaardGebruik/Aanbevolen",
   "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/KandidaatStandaard",
@@ -13,26 +13,26 @@
   "publicationDate": "2019-12-10",
   "specificationDocuments": [
     {
-      "name": "Application profile Service catalogue",
+      "name": "Application Profile Service Catalog",
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/dienstencataloog/"
     }
   ],
   "documentation": [],
   "reports": [
     {
-      "name": "Thematic Working Group on Services 2016-06-27",
+      "name": "Thematic Working Group Services 2016-06-27",
       "resourceReference": "https://drive.google.com/open?id=1DG5vTplTgPkdhndVhF-4gEjtSsDRKmN-G6O-sPJSnNI"
     },
     {
-      "name": "Report Thematic Working Group Services 2016-06-27",
+      "name": "Report of the Thematic Working Group on Services 2016-06-27",
       "resourceReference": "https://drive.google.com/open?id=1a-zmKBB1CqhMD7695-03NkmdEyeM9IxBEyWc5uBhgJc"
     },
     {
-      "name": "Thematic Working Group on Services 2016-10-03",
+      "name": "Thematic Working Group Services 2016-10-03",
       "resourceReference": "https://drive.google.com/open?id=1MhxFNv56sdtzw83tePXqNg_Zb6w4jwVt8fcCjax8I2k"
     },
     {
-      "name": "Report Thematic Working Group Services 2016-10-03",
+      "name": "Report of the Thematic Working Group on Services 2016-10-03",
       "resourceReference": "https://drive.google.com/open?id=1GWzwHhUi00NFoYL-9h1mfmPdD5gsnuiwErggq_F4o8I"
     },
     {
@@ -45,7 +45,7 @@
     }
   ],
   "charter": {
-    "name": "Working Group Charter OSLO Service",
+    "name": "OSLO Service Charter Working Group",
     "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-dienst/standaardenregister/charter/Werkgroep Charter - OSLO Dienst.docx"
   },
   "presentations": [
@@ -54,7 +54,7 @@
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-dienst/standaardenregister/presentations/Webcast OSLO-Dienst - 09-05-2018 - finale versie.pptx"
     },
     {
-      "name": "Thematic Working Group on Services 2016-10-03 - Presentation",
+      "name": "Thematic Working Group Services 2016-10-03 - Presentation",
       "resourceReference": "https://drive.google.com/open?id=1yRjnrZYArbQMwQNb_QU0g4TO3WSukNJyseJFRcrv_ig"
     }
   ],

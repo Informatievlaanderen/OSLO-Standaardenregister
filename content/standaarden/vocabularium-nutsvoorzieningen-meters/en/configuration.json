@@ -25,15 +25,15 @@
   ],
   "reports": [
     {
-      "name": "Report Business Working Group - 11 March 2024",
+      "name": "Report Business Working Group - March 11, 2024",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-DigitaleWatermeter/standaardenregister/reports/20240311_BusinessWorkshop_Verslag_OSLODigitaleWatermeter.pdf"
     },
     {
-      "name": "Report Thematic Working Group I - 15 April 2024",
+      "name": "Report Thematic Working Group I - April 15, 2024",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-DigitaleWatermeter/standaardenregister/reports/20240415_ThematicWorkshop1_Verslag_OSLODigitaleWatermeter.pdf"
     },
     {
-      "name": "Report Thematic Working Group II - 6 May 2024",
+      "name": "Report Thematic Working Group II - May 6, 2024",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-DigitaleWatermeter/standaardenregister/reports/20240506_ThematicWorkshop2_Verslag_OSLODigitaleWatermeter.pdf"
     },
     {
@@ -51,23 +51,23 @@
   },
   "presentations": [
     {
-      "name": "Presentation Business Working Group - 11 March 2024",
+      "name": "Business Working Group Presentation - March 11, 2024",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-DigitaleWatermeter/standaardenregister/presentations/20240311_BusinessWorkshop_Powerpoint_OSLODigitaleWatermeter.pptx"
     },
     {
-      "name": "Presentation Thematic Working Group I - 15 April 2024",
+      "name": "Presentation Thematic Working Group I - April 15, 2024",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-DigitaleWatermeter/standaardenregister/presentations/20240415_ThematicWorkshop1_Powerpoint_OSLODigitaleWatermeter.pptx"
     },
     {
-      "name": "Presentation Thematic Working Group II - 6 May 2024",
+      "name": "Presentation Thematic Working Group II - May 6, 2024",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-DigitaleWatermeter/standaardenregister/presentations/20240506_ThematicWorkshop2_Powerpoint_OSLODigitaleWatermeter.pptx"
     },
     {
-      "name": "Presentation Thematic Working Group III - 21 May 2024",
+      "name": "Presentation Thematic Working Group III - May 21, 2024",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-DigitaleWatermeter/standaardenregister/presentations/20240521_ThematicWorkshop3_Powerpoint_OSLODigitaleWatermeter.pptx"
     },
     {
-      "name": "Presentation Thematic Working Group IIII - 17 Jun 2024",
+      "name": "Presentation of Thematic Working Group IIII - 17 Jun 2024",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-DigitaleWatermeter/standaardenregister/presentations/20240617_ThematicWorkshop4_Powerpoint_OSLODigitaleWatermeter.pptx"
     }
   ],

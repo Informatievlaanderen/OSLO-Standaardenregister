@@ -1,1 +1,1 @@
-Provides an overview of the objects that can serve as a supporting structure for electromechanical road appurtenances and traffic signs.
+Provides an overview of the objects that can serve as load-bearing structures for electromechanical road accessories and traffic signs.

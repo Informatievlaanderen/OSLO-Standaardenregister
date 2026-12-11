@@ -1,1 +1,1 @@
-Provides an overview of the objects associated with cabinets, cabins or enclosures as a "casing" for EM components.
+Provides an overview of the objects belonging to cabinets, cabins, or enclosures as "casings" for EM components.

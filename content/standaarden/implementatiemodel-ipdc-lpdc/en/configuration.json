@@ -1,5 +1,5 @@
 {
-  "title": "IPDC Deployment Model - LPDC",
+  "title": "Implementation Model IPDC - LPDC",
   "category": "https://data.vlaanderen.be/id/concept/StandaardType/Implementatiemodel",
   "usage": "https://data.vlaanderen.be/id/concept/StandaardGebruik/Aanbevolen",
   "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/NotaWerkgroep",
@@ -13,13 +13,13 @@
   "publicationDate": "2024-07-04",
   "specificationDocuments": [
     {
-      "name": "IPDC Deployment Model - LPDC",
+      "name": "Implementation Model IPDC - LPDC",
       "resourceReference": "https://productencatalogus.data.vlaanderen.be/doc/implementatiemodel/ipdc-lpdc"
     }
   ],
   "documentation": [
     {
-      "name": "IPDC Vocabulary - LPDC",
+      "name": "Vocabulary IPDC - LPDC",
       "resourceReference": "https://productencatalogus.data.vlaanderen.be/ns/ipdc-lpdc"
     }
   ],

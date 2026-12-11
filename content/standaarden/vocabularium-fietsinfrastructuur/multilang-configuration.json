@@ -39,7 +39,7 @@
     {
       "name": {
         "nl": "Applicatieprofiel Fietsinfrastructuur",
-        "en": "Application profile Cycling infrastructure"
+        "en": "Application profile Bicycle infrastructure"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/fietsinfrastructuur"
     }
@@ -48,35 +48,35 @@
     {
       "name": {
         "nl": "Verslag Business werkgroep - 25 maart 2021",
-        "en": "Report Business working group - 25 March 2021"
+        "en": "Report Business Working Group - March 25, 2021"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-fietsinfrastructuur/standaardenregister/reports/Verslag Business werkgroep - 25 maart 2021.docx"
     },
     {
       "name": {
         "nl": "Verslag Thematische werkgroep 1 - 20 april 2021",
-        "en": "Report Thematic Working Group 1 - 20 April 2021"
+        "en": "Report of Thematic Working Group 1 - April 20, 2021"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-fietsinfrastructuur/standaardenregister/reports/Verslag Thematische werkgroep 1 - 20 april 2021.docx"
     },
     {
       "name": {
         "nl": "Verslag Thematische werkgroep 2 - 18 mei 2021",
-        "en": "Report Thematic Working Group 2 - 18 May 2021"
+        "en": "Report of Thematic Working Group 2 - 18 May 2021"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-fietsinfrastructuur/standaardenregister/reports/Verslag Thematische werkgroep 2 - 18 mei 2021.docx"
     },
     {
       "name": {
         "nl": "Verslag thematische werkgroep 3 - 15 juni 2021",
-        "en": "Report thematic working group 3 - 15 June 2021"
+        "en": "Report of thematic working group 3 - June 15, 2021"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-fietsinfrastructuur/standaardenregister/reports/Verslag thematische werkgroep 3 - 15 juni 2021.docx"
     },
     {
       "name": {
         "nl": "Verslag thematische werkgroep 4 - 16 september 2021",
-        "en": "Report thematic working group 4 - 16 September 2021"
+        "en": "Report of thematic working group 4 - September 16, 2021"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-fietsinfrastructuur/standaardenregister/reports/Verslag thematische werkgroep 4 - 16 september 2021.docx"
     }
@@ -84,7 +84,7 @@
   "charter": {
     "name": {
       "nl": "Werkgroep Charter OSLO Fietsinfrastructuur",
-      "en": "Working Group Charter OSLO Cycling Infrastructure"
+      "en": "OSLO Cycling Infrastructure Charter Working Group"
     },
     "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-fietsinfrastructuur/standaardenregister/charter/Werkgroep charter OSLO Fietsinfrastructuur.docx"
   },
@@ -92,35 +92,35 @@
     {
       "name": {
         "nl": "Presentatie Business werkgroep - 25 maart 2021",
-        "en": "Presentation Business working group - 25 March 2021"
+        "en": "Business Working Group Presentation - March 25, 2021"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-fietsinfrastructuur/standaardenregister/presentations/Presentatie Business werkgroep - 25 maart 2021.pptx"
     },
     {
       "name": {
         "nl": "Presentatie Thematische werkgroep 1 - 20 april 2021",
-        "en": "Presentation Thematic Working Group 1 - 20 April 2021"
+        "en": "Presentation Thematic Working Group 1 - April 20, 2021"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-fietsinfrastructuur/standaardenregister/presentations/Presentatie Thematische werkgroep 1 - 20 april 2021.pptx"
     },
     {
       "name": {
         "nl": "Presentatie Thematische werkgroep 2 - 18 mei 2021",
-        "en": "Presentation Thematic Working Group 2 - 18 May 2021"
+        "en": "Presentation Thematic Working Group 2 - May 18, 2021"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-fietsinfrastructuur/standaardenregister/presentations/Presentatie Thematische werkgroep 2 - 18 mei 2021.pptx"
     },
     {
       "name": {
         "nl": "Presentatie Thematische werkgroep 3 - 15 juni 2021",
-        "en": "Presentation Thematic Working Group 3 - 15 June 2021"
+        "en": "Presentation Thematic Working Group 3 - June 15, 2021"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-fietsinfrastructuur/standaardenregister/presentations/Presentatie Thematische werkgroep 3 - 15 juni 2021.pdf"
     },
     {
       "name": {
         "nl": "Presentatie thematische werkgroep 4 - 16 september 2021",
-        "en": "Presentation thematic working group 4 - 16 September 2021"
+        "en": "Presentation of thematic working group 4 - September 16, 2021"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-fietsinfrastructuur/standaardenregister/presentations/Presentatie thematische werkgroep 4 - 16 september 2021.pdf"
     }

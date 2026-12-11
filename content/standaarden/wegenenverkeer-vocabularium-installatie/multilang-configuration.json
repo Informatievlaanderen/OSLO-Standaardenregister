@@ -1,7 +1,7 @@
 {
   "title": {
     "nl": "wegenenverkeer vocabularium installatie",
-    "en": "Road and traffic vocabulary installation"
+    "en": "road traffic vocabulary installation"
   },
   "category": {
     "nl": "https://data.vlaanderen.be/id/concept/StandaardType/Vocabularium",
@@ -30,7 +30,7 @@
     {
       "name": {
         "nl": "installatie",
-        "en": "Installation"
+        "en": "installation"
       },
       "resourceReference": "https://wegenenverkeer.data.vlaanderen.be/ns/installatie/"
     }
@@ -39,14 +39,14 @@
     {
       "name": {
         "nl": "master implementatiemodel",
-        "en": "Master implementation model"
+        "en": "Master Implementation Model"
       },
       "resourceReference": "https://wegenenverkeer.data.vlaanderen.be/doc/implementatiemodel/master/"
     },
     {
       "name": {
         "nl": "lijst van alle implementatiemodellen",
-        "en": "List of all deployment models"
+        "en": "List of all implementation models"
       },
       "resourceReference": "https://wegenenverkeer.data.vlaanderen.be"
     }

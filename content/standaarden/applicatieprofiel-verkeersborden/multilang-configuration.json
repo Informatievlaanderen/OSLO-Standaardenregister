@@ -1,7 +1,7 @@
 {
   "title": {
     "nl": "Applicatieprofiel Verkeersborden",
-    "en": "Application profile traffic signs"
+    "en": "Application profile Traffic signs"
   },
   "category": {
     "nl": "https://data.vlaanderen.be/id/concept/StandaardType/Applicatieprofiel",
@@ -30,7 +30,7 @@
     {
       "name": {
         "nl": "Applicatieprofiel Verkeersborden",
-        "en": "Application profile traffic signs"
+        "en": "Application profile Traffic signs"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/verkeersborden/"
     }
@@ -40,14 +40,14 @@
     {
       "name": {
         "nl": "Verslag semantische werkgroep 1 - 22 augustus 2018",
-        "en": "Report semantic working group 1 - 22 August 2018"
+        "en": "Report Semantic Working Group 1 - August 22, 2018"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-verkeersborden/standaardenregister/reports/LBLOD_MOB_Verkeersborden_Workshop1_20180822_v20180822.docx.pdf"
     },
     {
       "name": {
         "nl": "Verslag semantische werkgroep 2 - 21 september 2018",
-        "en": "Report semantic working group 2 - 21 September 2018"
+        "en": "Report Semantic Working Group 2 - September 21, 2018"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-verkeersborden/standaardenregister/reports/LBLOD_MOB_Verkeersborden_Workshop2_20180921_v20181004.docx.pdf"
     }
@@ -59,21 +59,21 @@
     {
       "name": {
         "nl": "Presentatie semantische werkgroep 1 - 22 augustus 2018",
-        "en": "Presentation semantic working group 1 - 22 August 2018"
+        "en": "Presentation Semantic Working Group 1 - August 22, 2018"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-verkeersborden/standaardenregister/presentations/LBLOD_WS1_Verkeersborden_20180823.pdf"
     },
     {
       "name": {
         "nl": "Presentatie semantische werkgroep 2 - 21 september 2018",
-        "en": "Presentation semantic working group 2 - 21 September 2018"
+        "en": "Presentation Semantic Working Group 2 - September 21, 2018"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-verkeersborden/standaardenregister/presentations/WS 2 verkeersborden.vlaanderen.pdf"
     },
     {
       "name": {
         "nl": "Webinar - 23 november 2018",
-        "en": "Webinar - 23 November 2018"
+        "en": "Webinar - November 23, 2018"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-verkeersborden/standaardenregister/presentations/Verkeersborden_Semantisch_Model_v3.pdf"
     }

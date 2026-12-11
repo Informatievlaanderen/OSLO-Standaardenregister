@@ -1,7 +1,7 @@
 {
   "title": {
     "nl": "Applicatieprofiel Dienstverlening Aan Personen",
-    "en": "Application profile for services to individuals"
+    "en": "Application profile Service to individuals"
   },
   "category": {
     "nl": "https://data.vlaanderen.be/id/concept/StandaardType/Applicatieprofiel",
@@ -30,7 +30,7 @@
     {
       "name": {
         "nl": "Applicatieprofiel Dienstverlening Aan Personen",
-        "en": "Application profile for services to individuals"
+        "en": "Application profile Service to individuals"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/dienstverlening-aan-personen/"
     }
@@ -39,7 +39,7 @@
     {
       "name": {
         "nl": "Vocabularium Kindfiche",
-        "en": "Vocabularium Kindfiche"
+        "en": "Vocabulary Child Sheet"
       },
       "resourceReference": "https://data.vlaanderen.be/ns/kindfiche/"
     }
@@ -48,28 +48,28 @@
     {
       "name": {
         "nl": "Verslag Business Werkgroep - 13 februari 2024",
-        "en": "Report Business Working Group - 13 February 2024"
+        "en": "Report Business Working Group - February 13, 2024"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-kindFiche/standaardenregister/reports/Verslag Business werkgroep Kindfiche 2023-02-13.pdf"
     },
     {
       "name": {
         "nl": "Verslag Thematische Werkgroep I - 12 maart 2024",
-        "en": "Report Thematic Working Group I - 12 March 2024"
+        "en": "Report Thematic Working Group I - March 12, 2024"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-kindFiche/standaardenregister/reports/Verslag Thematische Werkgroep 1 - OSLO Kindfiche (2).pdf"
     },
     {
       "name": {
         "nl": "Verslag Thematische Werkgroep II - 9 april 2024",
-        "en": "Report Thematic Working Group II - 9 April 2024"
+        "en": "Report of Thematic Working Group II - 9 April 2024"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-kindFiche/standaardenregister/reports/Verslag Thematische Werkgroep 2 - OSLO Kindfiche.docx.pdf"
     },
     {
       "name": {
         "nl": "Verslag Thematische Werkgroep III - 7 mei 2024",
-        "en": "Report Thematic Working Group III - 7 May 2024"
+        "en": "Report of Thematic Working Group III - May 7, 2024"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-kindFiche/standaardenregister/reports/Verslag Thematische Werkgroep 3 - OSLO Kindfiche.pdf"
     }
@@ -85,28 +85,28 @@
     {
       "name": {
         "nl": "Presentatie Business Werkgroep -  13 februari 2024",
-        "en": "Presentation Business Working Group - 13 February 2024"
+        "en": "Business Working Group Presentation - February 13, 2024"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-kindFiche/standaardenregister/presentations/2.0 Business Werkgroep presentatie Kindfiche (1).pdf"
     },
     {
       "name": {
         "nl": "Presentatie Thematische Werkgroep I - 12 maart 2024",
-        "en": "Presentation Thematic Working Group I - 12 March 2024"
+        "en": "Presentation Thematic Working Group I - March 12, 2024"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-kindFiche/standaardenregister/presentations/Thematische werkgroep 1 presentatie Kindfiche (1).pdf"
     },
     {
       "name": {
         "nl": "Presentatie Thematische Werkgroep II - 9 april 2024",
-        "en": "Presentation Thematic Working Group II - 9 April 2024"
+        "en": "Presentation Thematic Working Group II - April 9, 2024"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-kindFiche/standaardenregister/presentations/Thematische werkgroep 2 presentatie Kindfiche.pdf"
     },
     {
       "name": {
         "nl": "Presentatie Thematische Werkgroep III - 7 mei 2024",
-        "en": "Presentation Thematic Working Group III - 7 May 2024"
+        "en": "Presentation of Thematic Working Group III - May 7, 2024"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-kindFiche/standaardenregister/presentations/Thematische werkgroep 3 presentatie OSLO Kindfiche.pdf"
     }

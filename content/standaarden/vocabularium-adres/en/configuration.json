@@ -20,7 +20,7 @@
   "documentation": [],
   "reports": [
     {
-      "name": "Thematic working group Address & Building",
+      "name": "Thematic Working Group Address & Building",
       "resourceReference": "https://drive.google.com/open?id=1DqNqZhsDQTxdw0J-ngF54PEz-7mldvyVsRh9v6CYQJs"
     },
     {
@@ -29,16 +29,16 @@
     }
   ],
   "charter": {
-    "name": "Working Group Charter - Address",
+    "name": "Charter Working Group - Address",
     "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-gebouwEnAdres/standaardenregister/charter/Werkgroep Charter - OSLO Adres.docx"
   },
   "presentations": [
     {
-      "name": "OSLO Address Webcast: 2018-05-04 - Presentation (PDF)",
+      "name": "Webcast OSLO address 2018-05-04 - Presentation (PDF)",
       "resourceReference": "https://drive.google.com/open?id=17-McEa5pz73Tg2xyb-_GEmBcbLgDvx_L"
     },
     {
-      "name": "OSLO Webcast Address 2018-05-04",
+      "name": "Webcast OSLO address 2018-05-04",
       "resourceReference": "https://drive.google.com/open?id=1aLjUVsW_QoSR48CpRrwUOZ64wn4iOsac"
     }
   ],

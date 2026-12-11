@@ -1,7 +1,7 @@
 {
   "title": {
     "nl": "Applicatieprofiel Mobiliteit: Trips en Aanbod",
-    "en": "Application profile Mobility: Trips and Offerings"
+    "en": "Application Profile Mobility: Trips and Offerings"
   },
   "category": {
     "nl": "https://data.vlaanderen.be/id/concept/StandaardType/Applicatieprofiel",
@@ -30,7 +30,7 @@
     {
       "name": {
         "nl": "OSLO-Mobiliteit: Trips & Aanbod",
-        "en": "OSLO-Mobility: Trips & Activities"
+        "en": "OSLO Mobility: Trips & Offer"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/mobiliteit-trips-en-aanbod"
     }
@@ -39,7 +39,7 @@
     {
       "name": {
         "nl": "Mapping op General Bikeshare Feed Specification (GBFS)",
-        "en": "Mapping on General Bikeshare Feed Specification (GBFS)"
+        "en": "Mapping to General Bikeshare Feed Specification (GBFS)"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-mobiliteit-trips-en-aanbod/standaardenregister/documents/mappingGBFS.xlsx"
     },
@@ -55,42 +55,42 @@
     {
       "name": {
         "nl": "Verslag business werkgroep - 25 september 2019",
-        "en": "Report business working group - 25 September 2019"
+        "en": "Report of the business working group - September 25, 2019"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-mobiliteit-trips-en-aanbod/standaardenregister/reports/OSLO Mobiliteit - Business Workshop 25_09_19 verslag.pdf"
     },
     {
       "name": {
         "nl": "Verslag thematische werkgroep 1 - 9 oktober 2019",
-        "en": "Report thematic working group 1 - 9 October 2019"
+        "en": "Report of thematic working group 1 - October 9, 2019"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-mobiliteit-trips-en-aanbod/standaardenregister/reports/OSLO Mobiliteit - Thematische Workshop 1 09_10_19 - Verslag.pdf"
     },
     {
       "name": {
         "nl": "Verslag thematische werkgroep 2 - 23 oktober 2019",
-        "en": "Report thematic working group 2 - 23 October 2019"
+        "en": "Report of thematic working group 2 - 23 October 2019"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-mobiliteit-trips-en-aanbod/standaardenregister/reports/OSLO Mobiliteit - Thematische Workshop 2 23_10_19 - Verslag.pdf"
     },
     {
       "name": {
         "nl": "Verslag thematische werkgroep 3 - 6 november 2019",
-        "en": "Report thematic working group 3 - 6 November 2019"
+        "en": "Report of thematic working group 3 - 6 November 2019"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-mobiliteit-trips-en-aanbod/standaardenregister/reports/OSLO Mobiliteit - Thematische Workshop 3 06_11_19 - Verslag.pdf"
     },
     {
       "name": {
         "nl": "Verslag thematische werkgroep 4 - 20 november 2019",
-        "en": "Report thematic working group 4 - 20 November 2019"
+        "en": "Report of thematic working group 4 - 20 November 2019"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-mobiliteit-trips-en-aanbod/standaardenregister/reports/OSLO Mobiliteit - Thematische Workshop 4 20_11_19 - Verslag.pdf"
     },
     {
       "name": {
         "nl": "Verslag thematische werkgroep 5 - 4 december 2019",
-        "en": "Report thematic working group 5 - 4 December 2019"
+        "en": "Report of the thematic working group 5 - 4 December 2019"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-mobiliteit-trips-en-aanbod/standaardenregister/reports/OSLO Mobiliteit - Thematische Workshop 5 04_12_19 - Verslag.pdf"
     }
@@ -98,7 +98,7 @@
   "charter": {
     "name": {
       "nl": "Werkgroep Charter OSLO Mobiliteit Trips en Aanbod",
-      "en": "Working Group Charter OSLO Mobility Trips and Offers"
+      "en": "OSLO Mobility Trips Charter Working Group and Offer"
     },
     "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-mobiliteit-trips-en-aanbod/standaardenregister/charter/OSLO Mobiliteit - Charter.pdf"
   },
@@ -106,56 +106,56 @@
     {
       "name": {
         "nl": "Presentatie kick-off werkgroep - 17 september 2019",
-        "en": "Presentation kick-off working group - 17 September 2019"
+        "en": "Presentation of the kick-off working group - September 17, 2019"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-mobiliteit-trips-en-aanbod/standaardenregister/presentations/Kick-off werkgroep standaardisatie mobiliteitsinformatie 20190916.pptx"
     },
     {
       "name": {
         "nl": "Presentatie business werkgroep - 25 september 2019",
-        "en": "Presentation business working group - 25 September 2019"
+        "en": "Business working group presentation - September 25, 2019"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-mobiliteit-trips-en-aanbod/standaardenregister/presentations/Business werkgroep standaardisatie mobiliteitsinformatie 20190925.pptx"
     },
     {
       "name": {
         "nl": "Presentatie thematische werkgroep 1 - 9 oktober 2019",
-        "en": "Presentation thematic working group 1 - 9 October 2019"
+        "en": "Presentation of thematic working group 1 - October 9, 2019"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-mobiliteit-trips-en-aanbod/standaardenregister/presentations/OSLO Mobiliteit - Thematische Workshop 1 09_10_19 - Presentatie.pdf"
     },
     {
       "name": {
         "nl": "Presentatie thematische werkgroep 2 - 23 oktober 2019",
-        "en": "Presentation thematic working group 2 - 23 October 2019"
+        "en": "Presentation of thematic working group 2 - October 23, 2019"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-mobiliteit-trips-en-aanbod/standaardenregister/presentations/OSLO Mobiliteit - Thematische Workshop 2 23_10_19 - Presentatie.pdf"
     },
     {
       "name": {
         "nl": "Presentatie thematische werkgroep 3 - 6 november 2019",
-        "en": "Presentation thematic working group 3 - 6 November 2019"
+        "en": "Presentation of thematic working group 3 - November 6, 2019"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-mobiliteit-trips-en-aanbod/standaardenregister/presentations/OSLO Mobiliteit - Thematische Workshop 3 06_11_19 - Presentatie.pdf"
     },
     {
       "name": {
         "nl": "Presentatie thematische werkgroep 4 - 20 november 2019",
-        "en": "Presentation thematic working group 4 - 20 November 2019"
+        "en": "Presentation of thematic working group 4 - November 20, 2019"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-mobiliteit-trips-en-aanbod/standaardenregister/presentations/OSLO Mobiliteit - Thematische Workshop 4 20_11_19 - Presentatie.pdf"
     },
     {
       "name": {
         "nl": "Presentatie thematische werkgroep 5 - 4 december 2019",
-        "en": "Presentation thematic working group 5 - 4 December 2019"
+        "en": "Presentation of thematic working group 5 - December 4, 2019"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-mobiliteit-trips-en-aanbod/standaardenregister/presentations/OSLO Mobiliteit - Thematische Workshop 5 04_12_19 - Presentatie.pdf"
     },
     {
       "name": {
         "nl": "Webinar einde publieke review - 9 april 2020",
-        "en": "Webinar end of public review - 9 April 2020"
+        "en": "Webinar end of public review - April 9, 2020"
       },
       "resourceReference": "https://www.youtube.com/watch?v=DIiR8v9EnBs"
     },

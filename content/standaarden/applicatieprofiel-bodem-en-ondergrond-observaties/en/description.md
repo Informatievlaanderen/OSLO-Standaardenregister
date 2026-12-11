@@ -1,1 +1,1 @@
-This application profile allows to describe a number of specific observations in the geotechnical sub-domain. To this end, it builds on the application profile [sensors and Sampling](https://data.vlaanderen.be/doc/applicatieprofiel/sensoren-en-bemonstering/).
+This application profile allows for the description of a number of specific observations, including in the geotechnical subdomain. It builds on the application profile [sensors and sampling](https://data.vlaanderen.be/doc/applicatieprofiel/sensoren-en-bemonstering/).

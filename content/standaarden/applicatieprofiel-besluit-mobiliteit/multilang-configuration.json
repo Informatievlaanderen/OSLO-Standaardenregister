@@ -1,7 +1,7 @@
 {
   "title": {
     "nl": "Applicatieprofiel Besluit Mobiliteit",
-    "en": "Application profile Mobility Decree"
+    "en": "Application profile Mobility decision"
   },
   "category": {
     "nl": "https://data.vlaanderen.be/id/concept/StandaardType/Applicatieprofiel",
@@ -37,7 +37,7 @@
     {
       "name": {
         "nl": "Applicatieprofiel Besluit Mobiliteit",
-        "en": "Application profile Mobility Decree"
+        "en": "Application profile Mobility decision"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/besluit-mobiliteit/"
     }
@@ -47,21 +47,21 @@
     {
       "name": {
         "nl": "Verslag semantische werkgroep 1 - 25 april 2018",
-        "en": "Report semantic working group 1 - 25 April 2018"
+        "en": "Report Semantic Working Group 1 - April 25, 2018"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-mobiliteit/standaardenregister/reports/Verslag WS Semantiek I.pdf"
     },
     {
       "name": {
         "nl": "Verslag semantische werkgroep 2 - 5 juni 2018",
-        "en": "Report semantic working group 2 - 5 June 2018"
+        "en": "Report Semantic Working Group 2 - June 5, 2018"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-mobiliteit/standaardenregister/reports/LBLOD_MOB_Workshop2_Semantiek_20180605_v20180605.docx.pdf"
     },
     {
       "name": {
         "nl": "Verslag semantische werkgroep 3 - 19 juni 2018",
-        "en": "Report semantic working group 3 - 19 June 2018"
+        "en": "Report Semantic Working Group 3 - June 19, 2018"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-mobiliteit/standaardenregister/reports/LBLOD_MOB_Workshop3_Semantiek_20180619_v20180619.docx.pdf"
     }
@@ -69,7 +69,7 @@
   "charter": {
     "name": {
       "nl": "Werkgroep Charter OSLO Mobiliteit",
-      "en": "Working Group Charter OSLO Mobility"
+      "en": "OSLO Mobility Charter Working Group"
     },
     "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-mobiliteit/standaardenregister/charter/Werkgroep charter OSLO Mobiliteit.pdf"
   },
@@ -77,28 +77,28 @@
     {
       "name": {
         "nl": "Presentatie Business werkgroep - 25 april 2018",
-        "en": "Presentation Business working group - 25 April 2018"
+        "en": "Business Working Group Presentation - April 25, 2018"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-mobiliteit/standaardenregister/presentations/Toelichting business workshop 2504.pptx.pdf"
     },
     {
       "name": {
         "nl": "Presentatie Semantische werkgroep 1 - 25 april 2018",
-        "en": "Presentation Semantic Working Group 1 - 25 April 2018"
+        "en": "Presentation Semantic Working Group 1 - April 25, 2018"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-mobiliteit/standaardenregister/presentations/Semantiek WS1 2018-04-25.pdf"
     },
     {
       "name": {
         "nl": "Presentatie Semantische werkgroep 2 - 5 juni 2018",
-        "en": "Presentation Semantic Working Group 2 - 5 June 2018"
+        "en": "Presentation Semantic Working Group 2 - June 5, 2018"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-mobiliteit/standaardenregister/presentations/LBLOD MOB WS 2.pdf"
     },
     {
       "name": {
         "nl": "Presentatie Semantische werkgroep 3 - 19 juni 2018",
-        "en": "Presentation Semantic Working Group 3 - 19 June 2018"
+        "en": "Presentation Semantic Working Group 3 - June 19, 2018"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-mobiliteit/standaardenregister/presentations/LBLOD MOB WS 3.pdf"
     }

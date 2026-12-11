@@ -1,23 +1,23 @@
 {
-  "title": "Application profile Business Park",
+  "title": "Business Park Application Profile",
   "category": "https://data.vlaanderen.be/id/concept/StandaardType/Applicatieprofiel",
   "usage": "https://data.vlaanderen.be/id/concept/StandaardGebruik/Aanbevolen",
   "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/ErkendeStandaard",
   "descriptionFileName": "ap-bedrijventerrein.md",
   "responsibleOrganisation": [
     {
-      "name": "Flanders Innovation and Entrepreneurship",
+      "name": "Agency for Innovation and Entrepreneurship",
       "resourceReference": "https://data.vlaanderen.be/id/organisatie/OVO000039"
     }
   ],
   "publicationDate": "2020-06-18",
   "specificationDocuments": [
     {
-      "name": "Application profile Business Park",
+      "name": "Business Park Application Profile",
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/bedrijventerrein/"
     },
     {
-      "name": "Vocabularium Business Park",
+      "name": "Vocabulary Business Park",
       "resourceReference": "https://data.vlaanderen.be/ns/bedrijventerrein"
     }
   ],
@@ -32,7 +32,7 @@
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-perceel/standaardenregister/reports/Verslag-TW1-Bedrijventerreinen-20190522.docx"
     },
     {
-      "name": "Report Thematic Working Group 2 Business Parks 2019-06-05",
+      "name": "Report of Thematic Working Group 2 Business Parks 2019-06-05",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-perceel/standaardenregister/reports/Verslag-TW2-Bedrijventerreinen-20190605.docx"
     },
     {
@@ -46,7 +46,7 @@
   },
   "presentations": [
     {
-      "name": "Presentation Business working group Business Parks 2019-04-23",
+      "name": "Presentation Business Working Group Business Parks 2019-04-23",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-perceel/standaardenregister/presentations/Presentatie-BW-Bedrijventerreinen-20190423.pptx"
     },
     {
@@ -62,7 +62,7 @@
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-perceel/standaardenregister/presentations/Presentatie-TW3-Bedrijventerreinen-20190718.pptx"
     },
     {
-      "name": "Presentation Data Standards Working Group 2020-04-23",
+      "name": "Presentation of the Data Standards Working Group 2020-04-23",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-perceel/standaardenregister/presentations/wg-datastandaarden-23april2020.pptx"
     },
     {

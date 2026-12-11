@@ -1,7 +1,7 @@
 {
   "title": {
     "nl": "Applicatieprofiel Dienstencataloog",
-    "en": "Application profile Service catalogue"
+    "en": "Application Profile Service Catalog"
   },
   "category": {
     "nl": "https://data.vlaanderen.be/id/concept/StandaardType/Applicatieprofiel",
@@ -30,7 +30,7 @@
     {
       "name": {
         "nl": "Applicatieprofiel Dienstencataloog",
-        "en": "Application profile Service catalogue"
+        "en": "Application Profile Service Catalog"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/dienstencataloog/"
     }
@@ -40,28 +40,28 @@
     {
       "name": {
         "nl": "Thematische Werkgroep Dienstverlening 2016-06-27",
-        "en": "Thematic Working Group on Services 2016-06-27"
+        "en": "Thematic Working Group Services 2016-06-27"
       },
       "resourceReference": "https://drive.google.com/open?id=1DG5vTplTgPkdhndVhF-4gEjtSsDRKmN-G6O-sPJSnNI"
     },
     {
       "name": {
         "nl": "Verslag Thematische Werkgroep Dienstverlening 2016-06-27",
-        "en": "Report Thematic Working Group Services 2016-06-27"
+        "en": "Report of the Thematic Working Group on Services 2016-06-27"
       },
       "resourceReference": "https://drive.google.com/open?id=1a-zmKBB1CqhMD7695-03NkmdEyeM9IxBEyWc5uBhgJc"
     },
     {
       "name": {
         "nl": "Thematische Werkgroep Dienstverlening 2016-10-03",
-        "en": "Thematic Working Group on Services 2016-10-03"
+        "en": "Thematic Working Group Services 2016-10-03"
       },
       "resourceReference": "https://drive.google.com/open?id=1MhxFNv56sdtzw83tePXqNg_Zb6w4jwVt8fcCjax8I2k"
     },
     {
       "name": {
         "nl": "Verslag Thematische Werkgroep Dienstverlening 2016-10-03",
-        "en": "Report Thematic Working Group Services 2016-10-03"
+        "en": "Report of the Thematic Working Group on Services 2016-10-03"
       },
       "resourceReference": "https://drive.google.com/open?id=1GWzwHhUi00NFoYL-9h1mfmPdD5gsnuiwErggq_F4o8I"
     },
@@ -83,7 +83,7 @@
   "charter": {
     "name": {
       "nl": "Werkgroep Charter OSLO Dienst",
-      "en": "Working Group Charter OSLO Service"
+      "en": "OSLO Service Charter Working Group"
     },
     "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-dienst/standaardenregister/charter/Werkgroep Charter - OSLO Dienst.docx"
   },
@@ -98,7 +98,7 @@
     {
       "name": {
         "nl": "Thematische Werkgroep Dienstverlening 2016-10-03 - Presentatie",
-        "en": "Thematic Working Group on Services 2016-10-03 - Presentation"
+        "en": "Thematic Working Group Services 2016-10-03 - Presentation"
       },
       "resourceReference": "https://drive.google.com/open?id=1yRjnrZYArbQMwQNb_QU0g4TO3WSukNJyseJFRcrv_ig"
     }

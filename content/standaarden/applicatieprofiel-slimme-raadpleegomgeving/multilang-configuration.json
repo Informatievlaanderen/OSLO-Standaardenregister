@@ -1,7 +1,7 @@
 {
   "title": {
     "nl": "Applicatieprofiel Slimme Raadpleegomgeving",
-    "en": "Smart Consultation Environment Application Profile"
+    "en": "Application profile Smart Consulting Environment"
   },
   "category": {
     "nl": "https://data.vlaanderen.be/id/concept/StandaardType/Applicatieprofiel",
@@ -30,7 +30,7 @@
     {
       "name": {
         "nl": "Applicatieprofiel Slimme Raadpleegomgeving",
-        "en": "Smart Consultation Environment Application Profile"
+        "en": "Application profile Smart Consulting Environment"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/slimmeraadpleegomgeving"
     }
@@ -48,35 +48,35 @@
     {
       "name": {
         "nl": "Verslag Business Werkgroep - 17 oktober 2023",
-        "en": "Report Business Working Group - 17 October 2023"
+        "en": "Report Business Working Group - October 17, 2023"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-slimmeRaadpleegOmgeving/standaardenregister/reports/20231017_BusinessWorkshop_Verslag_OSLOSlimmeRaadpleegomgeving.pdf"
     },
     {
       "name": {
         "nl": "Verslag Thematische Werkgroep I - 7 November 2023",
-        "en": "Report Thematic Working Group I - 7 November 2023"
+        "en": "Report of Thematic Working Group I - 7 November 2023"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-slimmeRaadpleegOmgeving/standaardenregister/reports/20231107_ThematicWorkshop1_Verslag_OSLOSlimmeRaadpleegomgeving.pdf"
     },
     {
       "name": {
         "nl": "Verslag Thematische Werkgroep II - 28 November 2023",
-        "en": "Report Thematic Working Group II - 28 November 2023"
+        "en": "Report of Thematic Working Group II - 28 November 2023"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-slimmeRaadpleegOmgeving/standaardenregister/reports/20231128_ThematicWorkshop2_Verslag_OSLOSlimmeRaadpleegomgeving.pdf"
     },
     {
       "name": {
         "nl": "Verslag Thematische Werkgroep III - 9 Januari 2024",
-        "en": "Report Thematic Working Group III - 9 January 2024"
+        "en": "Report of Thematic Working Group III - 9 January 2024"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-slimmeRaadpleegOmgeving/standaardenregister/reports/20240109_ThematicWorkshop3_Verslag_OSLOSlimmeRaadpleegomgeving.pdf"
     },
     {
       "name": {
         "nl": "Verslag Thematische Werkgroep IV - 30 Januari 2024",
-        "en": "Report Thematic Working Group IV - 30 January 2024"
+        "en": "Report of Thematic Working Group IV - 30 January 2024"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-slimmeRaadpleegOmgeving/standaardenregister/reports/20240130_ThematicWorkshop4_Verslag_OSLOSlimmeRaadpleegomgeving.pdf"
     }
@@ -84,7 +84,7 @@
   "charter": {
     "name": {
       "nl": "Werkgroep Charter Slimme Raadpleegomgeving",
-      "en": "Working Group Charter Smart Consultation Environment"
+      "en": "Working Group Charter Smart Consulting Environment"
     },
     "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-slimmeRaadpleegOmgeving/standaardenregister/charter/Werkgroep charter OSLO Slimme Raadpleegomgeving.docx"
   },
@@ -92,35 +92,35 @@
     {
       "name": {
         "nl": "Presentatie Business Werkgroep - 17 oktober 2023",
-        "en": "Presentation Business Working Group - 17 October 2023"
+        "en": "Business Working Group Presentation - October 17, 2023"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-slimmeRaadpleegOmgeving/standaardenregister/presentations/20231017_BusinessWorkshop_Powerpoint_OSLOSlimmeRaadpleegomgeving.pptx"
     },
     {
       "name": {
         "nl": "Presentatie Thematische Werkgroep I - 7 november 2023",
-        "en": "Presentation Thematic Working Group I - 7 November 2023"
+        "en": "Presentation Thematic Working Group I - November 7, 2023"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-slimmeRaadpleegOmgeving/standaardenregister/presentations/20231107_ThematicWorkshop1_Powerpoint_OSLOSlimmeRaadpleegomgeving.pptx"
     },
     {
       "name": {
         "nl": "Presentatie Thematische Werkgroep II - 28 november 2023",
-        "en": "Presentation Thematic Working Group II - 28 November 2023"
+        "en": "Presentation Thematic Working Group II - November 28, 2023"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-slimmeRaadpleegOmgeving/standaardenregister/presentations/20231128_ThematicWorkshop2_Powerpoint_OSLOSlimmeRaadpleegomgeving.pptx"
     },
     {
       "name": {
         "nl": "Presentatie Thematische Werkgroep III - 9 Januari 2024",
-        "en": "Presentation Thematic Working Group III - 9 January 2024"
+        "en": "Presentation of Thematic Working Group III - January 9, 2024"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-slimmeRaadpleegOmgeving/standaardenregister/presentations/20240109_ThematicWorkshop3_Powerpoint_OSLOSlimmeRaadpleegomgeving.pptx"
     },
     {
       "name": {
         "nl": "Presentatie Thematische Werkgroep IV - 30 Januari 2024",
-        "en": "Presentation Thematic Working Group IV - 30 January 2024"
+        "en": "Presentation of Thematic Working Group IV - January 30, 2024"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-slimmeRaadpleegOmgeving/standaardenregister/presentations/20240130_ThematicWorkshop4_Powerpoint_OSLOSlimmeRaadpleegomgeving.pptx"
     }

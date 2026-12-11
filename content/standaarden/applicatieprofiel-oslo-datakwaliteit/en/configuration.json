@@ -1,5 +1,5 @@
 {
-  "title": "Application profile OSLO Data Quality",
+  "title": "OSLO Data Quality Application Profile",
   "category": "https://data.vlaanderen.be/id/concept/StandaardType/Applicatieprofiel",
   "usage": "https://data.vlaanderen.be/id/concept/StandaardGebruik/Aanbevolen",
   "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/KandidaatStandaard",
@@ -13,7 +13,7 @@
   "publicationDate": "2023-06-01",
   "specificationDocuments": [
     {
-      "name": "Application profile Data quality",
+      "name": "Application Profile Data Quality",
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/datakwaliteit"
     }
   ],

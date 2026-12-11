@@ -1,1 +1,1 @@
-Describes the objects associated with the loudspeaker and intercom system for use in Standard Specifications 270.
+Describes the objects belonging to the speaker and intercom system for use in Standard Specification 270.

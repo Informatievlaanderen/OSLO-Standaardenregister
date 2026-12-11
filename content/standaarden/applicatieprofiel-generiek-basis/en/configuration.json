@@ -1,5 +1,5 @@
 {
-  "title": "Application profile Generic basic",
+  "title": "Application profile Generic base",
   "category": "https://data.vlaanderen.be/id/concept/StandaardType/Applicatieprofiel",
   "usage": "https://data.vlaanderen.be/id/concept/StandaardGebruik/Aanbevolen",
   "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/ZonderStatus",
@@ -13,7 +13,7 @@
   "publicationDate": "2017-03-23",
   "specificationDocuments": [
     {
-      "name": "Application profile Generic basic",
+      "name": "Application profile Generic base",
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/generiek-basis/"
     }
   ],

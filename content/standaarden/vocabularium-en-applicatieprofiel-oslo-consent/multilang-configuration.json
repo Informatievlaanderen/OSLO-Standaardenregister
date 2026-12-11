@@ -37,7 +37,7 @@
     {
       "name": {
         "nl": "Vocabularium Consent",
-        "en": "Vocabulary Consent"
+        "en": "Vocabularium Consent"
       },
       "resourceReference": "https://purl.eu/ns/consent"
     }
@@ -47,7 +47,7 @@
     {
       "name": {
         "nl": "Verslag Business werkgroep - 20 augustus 2021",
-        "en": "Report Business working group - 20 August 2021"
+        "en": "Business Working Group Report - August 20, 2021"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-consent/standaardenregister/reports/20210820_BusinessWorkshop_MeetingMinutes__OSLOTrapeze.docx"
     },
@@ -83,7 +83,7 @@
   "charter": {
     "name": {
       "nl": "Werkgroep Charter Consent (TRAPEZE)",
-      "en": "Working Group Charter Consent (TRAPEZE)"
+      "en": "Charter Consent Working Group (TRAPEZE)"
     },
     "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-consent/standaardenregister/charter/Working Group Charter OSLO Consent (TRAPEZE).docx"
   },
@@ -91,35 +91,35 @@
     {
       "name": {
         "nl": "Presentatie Business werkgroep - 20 augustus 2021",
-        "en": "Presentation Business working group - 20 August 2021"
+        "en": "Business Working Group Presentation - August 20, 2021"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-consent/standaardenregister/presentations/20210819_BusinessWorkshop_PowerPoint_OSLOTrapeze.pptx"
     },
     {
       "name": {
         "nl": "Presentatie Thematische werkgroep 1 - 23 september 2021",
-        "en": "Presentation Thematic Working Group 1 - 23 September 2021"
+        "en": "Presentation Thematic Working Group 1 - September 23, 2021"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-consent/standaardenregister/presentations/20210923_ThematicWorkshop1_PowerPoint_OSLOTrapeze.pptx"
     },
     {
       "name": {
         "nl": "Presentatie Thematische werkgroep 2 - 21 oktober 2021",
-        "en": "Presentation Thematic Working Group 2 - 21 October 2021"
+        "en": "Presentation Thematic Working Group 2 - October 21, 2021"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-consent/standaardenregister/presentations/20211021_ThematicWorkshop2_PowerPoint_OSLOTrapeze.pptx"
     },
     {
       "name": {
         "nl": "Presentatie Thematische werkgroep 3 - 18 november 2021",
-        "en": "Presentation Thematic Working Group 3 - 18 November 2021"
+        "en": "Presentation Thematic Working Group 3 - November 18, 2021"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-consent/standaardenregister/presentations/20211118_ThematicWorkshop3_PowerPoint_OSLOTrapeze.pptx"
     },
     {
       "name": {
         "nl": "Presentatie Thematische werkgroep 4 - 16 december 2021",
-        "en": "Presentation Thematic Working Group 4 - 16 December 2021"
+        "en": "Presentation Thematic Working Group 4 - December 16, 2021"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-consent/standaardenregister/presentations/20211216_ThematicWorkshop4_PowerPoint_OSLOTrapeze.pptx"
     }

@@ -1,5 +1,5 @@
 {
-  "title": "Application profile Mandate database",
+  "title": "Application Profile Mandate Database",
   "category": "https://data.vlaanderen.be/id/concept/StandaardType/Applicatieprofiel",
   "usage": "https://data.vlaanderen.be/id/concept/StandaardGebruik/Verplicht",
   "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/ErkendeStandaard",
@@ -13,7 +13,7 @@
   "publicationDate": "2018-07-20",
   "specificationDocuments": [
     {
-      "name": "Mandate database AP",
+      "name": "AP Mandate Database",
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/mandatendatabank/"
     }
   ],
@@ -33,7 +33,7 @@
       "resourceReference": "https://lokaalbestuur.vlaanderen.be/sites/default/files/public/in_de_kijker/lblod/LBLOD_ProcesMandatenWS2_verslag.pdf"
     },
     {
-      "name": "Report Process Workshop 3 Generics and Mandates (PDF)",
+      "name": "Report of Process Workshop 3 Generic and Mandates (PDF)",
       "resourceReference": "https://lokaalbestuur.vlaanderen.be/sites/default/files/public/in_de_kijker/lblod/LBLOD_WS3_procesGeneriekMandaten_verslag.pdf"
     }
   ],

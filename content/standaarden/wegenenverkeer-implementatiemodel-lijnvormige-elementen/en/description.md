@@ -1,1 +1,1 @@
-Lists the objects associated with linear elements as specified in Chapter 8 of Standard Specifications 250.
+Provides an overview of the objects associated with linear elements as specified in chapter 8 of Standard Specification 250.

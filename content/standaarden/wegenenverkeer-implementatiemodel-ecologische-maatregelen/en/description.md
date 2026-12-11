@@ -1,1 +1,1 @@
-Describes parts and installations that belong to ecological measures.
+Describes components and installations that are part of ecological measures.

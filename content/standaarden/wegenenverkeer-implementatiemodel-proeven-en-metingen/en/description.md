@@ -1,1 +1,1 @@
-Provides an overview of the objects associated with tests and measurements carried out on objects from the Standard Specifications 250.
+Provides an overview of the objects associated with tests and measurements performed on objects from Standard Specification 250.

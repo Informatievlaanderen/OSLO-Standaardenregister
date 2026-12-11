@@ -1,1 +1,1 @@
-The purpose of this process is to standardize the information regarding the death of a person. This involves maximum reuse from international standards such as FHIR and OSLO Person.
+The purpose of this process is to standardize information regarding a person's death. Maximum reuse is made from international standards such as FHIR and OSLO Person.

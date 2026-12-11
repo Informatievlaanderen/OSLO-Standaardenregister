@@ -1,7 +1,7 @@
 {
   "title": {
     "nl": "Vocabularium Weg",
-    "en": "Vocabulary Away"
+    "en": "Vocabulary Path"
   },
   "category": {
     "nl": "https://data.vlaanderen.be/id/concept/StandaardType/Vocabularium",
@@ -30,7 +30,7 @@
     {
       "name": {
         "nl": "Vocabularium Weg",
-        "en": "Vocabulary Away"
+        "en": "Vocabulary Path"
       },
       "resourceReference": "https://data.vlaanderen.be/ns/weg"
     }
@@ -40,28 +40,28 @@
     {
       "name": {
         "nl": "Verslag eerste overleg Wegenregister 2017-09-26",
-        "en": "Report of the first consultation of the Road Register 2017-09-26"
+        "en": "Report of the first meeting Road Register 2017-09-26"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-weg/standaardenregister/reports/Verslag eerste overleg Wegenregister dd26092017.docx"
     },
     {
       "name": {
         "nl": "Verslag tweede overleg Wegenregister 2017-11-07",
-        "en": "Report of the second consultation of the Road Register 2017-11-07"
+        "en": "Report of the second meeting Road Register 2017-11-07"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-weg/standaardenregister/reports/Verslag tweede overleg Wegenregister dd07112017.docx"
     },
     {
       "name": {
         "nl": "Verslag derde overleg Wegenregister 2017-11-21",
-        "en": "Report third consultation Road Register 2017-11-21"
+        "en": "Report of the third meeting Road Register 2017-11-21"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-weg/standaardenregister/reports/Verslag derde overleg Wegenregister dd21112017.docx"
     },
     {
       "name": {
         "nl": "Verslag viede overleg Wegenregister 2017-12-15",
-        "en": "Report of the Wegenregister meeting 2017-12-15"
+        "en": "Report of the fourth meeting on the Road Register 2017-12-15"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-weg/standaardenregister/reports/Verslag vierde overleg Wegenregister dd15122017.docx"
     }
@@ -69,7 +69,7 @@
   "charter": {
     "name": {
       "nl": "Werkgroep Charter OSLO Weg",
-      "en": "Working Group Charter OSLO Road"
+      "en": "OSLO Road Charter Working Group"
     },
     "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-weg/standaardenregister/charter/WerkgroepcharterOSLOWegen.pdf"
   },
@@ -84,14 +84,14 @@
     {
       "name": {
         "nl": "Webcast OSLO Wegen - 2018-06-26",
-        "en": "Webcast OSLO Roads - 2018-06-26"
+        "en": "OSLO Roads webcast - 2018-06-26"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-weg/standaardenregister/presentations/20180626 webcast OSLO Wegen.pptx"
     },
     {
       "name": {
         "nl": "Infosessie OSLO Wegen - 2018-07-06",
-        "en": "Info session OSLO Roads - 2018-07-06"
+        "en": "OSLO Roads Information Session - 2018-07-06"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-weg/standaardenregister/presentations/AIV wegenregister - NL-DK-FI_v0.03.pptx"
     }

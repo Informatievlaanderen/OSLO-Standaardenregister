@@ -13,11 +13,11 @@
   "publicationDate": "TBD",
   "specificationDocuments": [
     {
-      "name": "Application profile Core",
+      "name": "Application Profile Core",
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/AirAndWater/Core/"
     },
     {
-      "name": "Application profile Air",
+      "name": "Air Application Profile",
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/AirAndWater/Air/"
     },
     {
@@ -28,7 +28,7 @@
   "documentation": [],
   "reports": [
     {
-      "name": "Report Business workshop - 17 December 2020",
+      "name": "Report Business workshop - December 17, 2020",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-airandwater/standaardenregister/reports/Meeting Minutes Business Workshop Air & Water_update.docx"
     },
     {
@@ -36,11 +36,11 @@
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-airandwater/standaardenregister/reports/Meeting Minutes - Thematic workshop 1 OSLO Air & Water 09022021_update.docx"
     },
     {
-      "name": "Report Thematic Working Group 2 - 04 March 2021",
+      "name": "Report Thematic Working Group 2 - March 4, 2021",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-airandwater/standaardenregister/reports/Meeting Minutes - Thematic workshop 2 OSLO Air & Water.docx"
     },
     {
-      "name": "Report Thematic Working Group 3 - 01 April 2021",
+      "name": "Report Thematic Working Group 3 - April 1, 2021",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-airandwater/standaardenregister/reports/Meeting Minutes - Thematic workshop 3 OSLO Air & Water.docx"
     },
     {
@@ -53,23 +53,23 @@
   },
   "presentations": [
     {
-      "name": "Presentation Business workshop - 17 December 2020",
+      "name": "Business workshop presentation - December 17, 2020",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-airandwater/standaardenregister/presentations/OSLO Air en Water Business Workshop.pptx"
     },
     {
-      "name": "Presentation Thematic Working Group 1 - 09 February 2021",
+      "name": "Presentation Thematic Working Group 1 - February 9, 2021",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-airandwater/standaardenregister/presentations/OSLO Air & Water - Workshop 1.pptx"
     },
     {
-      "name": "Presentation Thematic Working Group 2 - 04 March 2021",
+      "name": "Presentation Thematic Working Group 2 - March 4, 2021",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-airandwater/standaardenregister/presentations/OSLO Air en Water - Workshop 2.pptx"
     },
     {
-      "name": "Presentation Thematic Working Group 3 - 01 April 2021",
+      "name": "Presentation Thematic Working Group 3 - April 1, 2021",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-airandwater/standaardenregister/presentations/OSLO Air en Water - Workshop 3.pptx"
     },
     {
-      "name": "Presentation Thematic Working Group 4 - 27 April 2021",
+      "name": "Presentation Thematic Working Group 4 - April 27, 2021",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-airandwater/standaardenregister/presentations/OSLO Air en Water - Workshop 4.pptx"
     }
   ],

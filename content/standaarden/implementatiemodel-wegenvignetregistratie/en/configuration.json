@@ -10,7 +10,7 @@
       "resourceReference": "https://data.vlaanderen.be/id/organisatie/OVO002949"
     }
   ],
-  "publicationDate": "2026-10-09",
+  "publicationDate": "2026-12-01",
   "specificationDocuments": [
     {
       "name": "Road vignette registration implementation model",
@@ -24,19 +24,19 @@
   "implementations": [],
   "relevantStandards": [
     {
-      "name": "Vocabulary road vignette registration",
+      "name": "Road vignette registration vocabulary",
       "resourceReference": "https://implementatie.data.vlaanderen.be/ns/magda/wegenvignetregistratie"
     },
     {
-      "name": "Implementation model MAGDA vehicle registration",
+      "name": "Implementation model MAGDA Vehicle Registration",
       "resourceReference": "https://implementatie.data.vlaanderen.be/doc/implementatiemodel/magda/voertuigregistratie"
     },
     {
-      "name": "Vocabulary OSLO Vehicle Registration",
+      "name": "OSLO Vehicle Registration Vocabulary",
       "resourceReference": "https://data.vlaanderen.be/ns/voertuigregistratie"
     },
     {
-      "name": "Vocabulary OSLO Generic",
+      "name": "OSLO Vocabulary Generic",
       "resourceReference": "https://data.vlaanderen.be/ns/generiek"
     },
     {
@@ -52,7 +52,12 @@
       "resourceReference": "https://www.w3.org/TR/skos-reference/"
     }
   ],
-  "dataExamples": [],
+  "dataExamples": [
+    {
+      "name": "Sample answer MAGDA REST service road vignette registrations",
+      "resourceReference": "https://github.com/Informatievlaanderen/OSLOthema-wegenvignetregistratie/blob/v0.2.0/resources/OSLO-wegenvignetregistratie-IM/artefacts/datavoorbeelden/wegenvignetregistratie_envelope_1.jsonld"
+    }
+  ],
   "dateOfRegistration": "2026-11-03",
   "dateOfAcknowledgementByWorkingGroup": "",
   "dateOfAcknowledgementBySteeringCommittee": "",

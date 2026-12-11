@@ -6,7 +6,7 @@
   "descriptionFileName": "voc-percelen.md",
   "responsibleOrganisation": [
     {
-      "name": "Flanders Innovation and Entrepreneurship",
+      "name": "Agency for Innovation and Entrepreneurship",
       "resourceReference": "https://data.vlaanderen.be/id/organisatie/OVO000039"
     }
   ],
@@ -20,23 +20,23 @@
   "documentation": [],
   "reports": [
     {
-      "name": "Report Business working group - Lot 2019-03-25",
+      "name": "Report Business Working Group - Plot 2019-03-25",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-perceel/standaardenregister/reports/Verslag BW1 - OSLO-Percelen- 20190325.docx"
     },
     {
-      "name": "Report Thematic Working Group 1 - Lot 2019-04-05",
+      "name": "Report Thematic Working Group 1 - Plot 2019-04-05",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-perceel/standaardenregister/reports/Verslag Thematische werkgroep 1 - OSLO-Percelen- 20190405.docx"
     },
     {
-      "name": "Report Thematic Working Group 2 - Lot 2019-05-06",
+      "name": "Report Thematic Working Group 2 - Plot 2019-05-06",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-perceel/standaardenregister/reports/Verslag Thematische werkgroep 2 - OSLO-Percelen- 20190506.docx"
     },
     {
-      "name": "Report Thematic Working Group 3 - Lot 2019-06-12",
+      "name": "Report Thematic Working Group 3 - Plot 2019-06-12",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-perceel/standaardenregister/reports/Verslag Thematische werkgroep 3 - OSLO-Percelen- 20190612.docx"
     },
     {
-      "name": "Report Thematic Working Group 4 - Lot 2019-06-26",
+      "name": "Report Thematic Working Group 4 - Plot 2019-06-26",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-perceel/standaardenregister/reports/Verslag Thematische werkgroep 4 - OSLO-Perceel- 20190626.docx"
     }
   ],
@@ -46,27 +46,27 @@
   },
   "presentations": [
     {
-      "name": "Presentation Business working group - Lot 2019-03-25",
+      "name": "Presentation Business Working Group - Plot 2019-03-25",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-perceel/standaardenregister/presentations/OSLO-Presentatie-Percelen_businessworkshop_v1.2.pptx"
     },
     {
-      "name": "Presentation Thematic Working Group 1 - Lot 2019-04-05",
+      "name": "Presentation Thematic Working Group 1 - Plot 2019-04-05",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-perceel/standaardenregister/presentations/Thematische werkgroep 1 - OSLO Percelen 20190405.pptx"
     },
     {
-      "name": "Presentation Thematic Working Group 2 - Lot 2019-05-06",
+      "name": "Presentation Thematic Working Group 2 - Plot 2019-05-06",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-perceel/standaardenregister/presentations/Thematische werkgroep 2 - OSLO Percelen 20190506.pptx"
     },
     {
-      "name": "Presentation Thematic Working Group 3 - Lot 2019-06-12",
+      "name": "Presentation Thematic Working Group 3 - Plot 2019-06-12",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-perceel/standaardenregister/presentations/Thematische werkgroep 3 - OSLO Percelen 20190612 v1.pptx"
     },
     {
-      "name": "Presentation Thematic Working Group 4 OSLO Lots 2019-06-26",
+      "name": "Presentation Thematic Working Group 4 OSLO Plots 2019-06-26",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-perceel/standaardenregister/presentations/Thematische werkgroep 4 - OSLO Percelen 20190626.pptx"
     },
     {
-      "name": "Presentation Data Standards Working Group 2020-04-23",
+      "name": "Presentation of the Data Standards Working Group 2020-04-23",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-perceel/standaardenregister/presentations/wg-datastandaarden-23april2020.pptx"
     },
     {

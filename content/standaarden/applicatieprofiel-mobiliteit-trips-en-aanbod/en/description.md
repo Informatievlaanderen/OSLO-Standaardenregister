@@ -1,4 +1,4 @@
-The OSLO Mobility: Trips and Offerings application profile shows how to use terms from the underlying vocabulary 
-exchange data on (1) journeys made by individuals and (2) the mobility services they provide for this purpose. 
-available. 
+The application profile OSLO-Mobility: Trips and Supply shows how terms from the underlying vocabularies should be used 
+are used to exchange data on (1) journeys carried out by persons and (2) the mobility services they provide for that purpose 
+have available.  
 The concrete reason for this application profile was the Basic Accessibility Decree.

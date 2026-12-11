@@ -1,5 +1,5 @@
 {
-  "title": "Vocabulary Governance",
+  "title": "Vocabulary Management",
   "category": "https://data.vlaanderen.be/id/concept/StandaardType/Vocabularium",
   "usage": "https://data.vlaanderen.be/id/concept/StandaardGebruik/Verplicht",
   "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/ErkendeStandaard",
@@ -13,7 +13,7 @@
   "publicationDate": "2018-06-26",
   "specificationDocuments": [
     {
-      "name": "Vocabulary Governance",
+      "name": "Vocabulary Management",
       "resourceReference": "https://data.vlaanderen.be/ns/bestuur"
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "title": "Vocabulary Consent",
+  "title": "Vocabulary Permission",
   "category": "https://data.vlaanderen.be/id/concept/StandaardType/Vocabularium",
   "usage": "https://data.vlaanderen.be/id/concept/StandaardGebruik/Aanbevolen",
   "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/ErkendeStandaard",
@@ -13,7 +13,7 @@
   "publicationDate": "2019-02-07",
   "specificationDocuments": [
     {
-      "name": "Vocabulary Consent",
+      "name": "Vocabulary Permission",
       "resourceReference": "https://data.vlaanderen.be/ns/toestemming"
     }
   ],

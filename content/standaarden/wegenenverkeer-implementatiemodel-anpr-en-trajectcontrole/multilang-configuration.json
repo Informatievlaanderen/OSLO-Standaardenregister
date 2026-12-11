@@ -1,7 +1,7 @@
 {
   "title": {
     "nl": "wegenenverkeer implementatiemodel ANPR en trajectcontrole",
-    "en": "road and traffic implementation model ANPR and section control"
+    "en": "road traffic implementation model ANPR and average speed check"
   },
   "category": {
     "nl": "https://data.vlaanderen.be/id/concept/StandaardType/Implementatiemodel",

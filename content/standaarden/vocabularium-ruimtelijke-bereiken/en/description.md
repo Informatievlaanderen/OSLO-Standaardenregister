@@ -1,1 +1,1 @@
-This vocabulary contains new terminology for the application profile [SpatialAreas](https://data.vlaanderen.be/ns/ruimtelijke-bereiken).
+This vocabulary contains new terminology for the application profile [SpatialRanges](https://data.vlaanderen.be/ns/ruimtelijke-bereiken).

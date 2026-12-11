@@ -1,5 +1,5 @@
 {
-  "title": "Application profile Road register",
+  "title": "Application profile Road Register",
   "category": "https://data.vlaanderen.be/id/concept/StandaardType/Applicatieprofiel",
   "usage": "https://data.vlaanderen.be/id/concept/StandaardGebruik/Aanbevolen",
   "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/KandidaatStandaard",
@@ -13,31 +13,31 @@
   "publicationDate": "2019-12-10",
   "specificationDocuments": [
     {
-      "name": "Application profile Road register",
+      "name": "Application profile Road Register",
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/wegenregister/"
     }
   ],
   "documentation": [],
   "reports": [
     {
-      "name": "Report of the first consultation of the Road Register 2017-09-26",
+      "name": "Report of the first meeting Road Register 2017-09-26",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-weg/standaardenregister/reports/Verslag eerste overleg Wegenregister dd26092017.docx"
     },
     {
-      "name": "Report of the second consultation of the Road Register 2017-11-07",
+      "name": "Report of the second meeting Road Register 2017-11-07",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-weg/standaardenregister/reports/Verslag tweede overleg Wegenregister dd07112017.docx"
     },
     {
-      "name": "Report third consultation Road Register 2017-11-21",
+      "name": "Report of the third meeting Road Register 2017-11-21",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-weg/standaardenregister/reports/Verslag derde overleg Wegenregister dd21112017.docx"
     },
     {
-      "name": "Report of the Wegenregister meeting 2017-12-15",
+      "name": "Report of the fourth meeting on the Road Register 2017-12-15",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-weg/standaardenregister/reports/Verslag vierde overleg Wegenregister dd15122017.docx"
     }
   ],
   "charter": {
-    "name": "Working Group Charter OSLO Road",
+    "name": "OSLO Road Charter Working Group",
     "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-weg/standaardenregister/charter/WerkgroepcharterOSLOWegen.pdf"
   },
   "presentations": [

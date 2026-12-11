@@ -1,1 +1,1 @@
-Provides an overview of the objects associated with a zone 30 installation.
+Provides an overview of the objects associated with a zone-30 installation.

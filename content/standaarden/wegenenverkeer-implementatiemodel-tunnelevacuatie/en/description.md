@@ -1,1 +1,1 @@
-Describes evacuation systems of tunnels and associated buildings.
+Describes evacuation systems of tunnels and the associated buildings.

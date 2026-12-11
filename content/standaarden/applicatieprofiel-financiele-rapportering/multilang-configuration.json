@@ -1,7 +1,7 @@
 {
   "title": {
     "nl": "Applicatieprofiel Financiële Rapportering",
-    "en": "Application profile Financial Reporting"
+    "en": "Application Profile Financial Reporting"
   },
   "category": {
     "nl": "https://data.vlaanderen.be/id/concept/StandaardType/Applicatieprofiel",
@@ -39,7 +39,7 @@
     {
       "name": {
         "nl": "Financiële Rapportering taxonomie-dcjm vocabularium",
-        "en": "Financial Reporting Taxonomy-DCJM Vocabulary"
+        "en": "Financial Reporting taxonomy-dcjm vocabulary"
       },
       "resourceReference": "https://data.vlaanderen.be/ns/financiele-rapportering/taxonomie-dcjm"
     }
@@ -48,28 +48,28 @@
     {
       "name": {
         "nl": "Verslag business werkgroep -  24 februari 2022",
-        "en": "Report business working group - 24 February 2022"
+        "en": "Report of the business working group - February 24, 2022"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-FinancieleData/standaardenregister/reports/220224_Verslag_business_werkgroep_OSLO_FinancieleData.pdf"
     },
     {
       "name": {
         "nl": "Verslag thematische werkgroep 1 - 24 maart 2022",
-        "en": "Report thematic working group 1 - 24 March 2022"
+        "en": "Report of thematic working group 1 - March 24, 2022"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-FinancieleData/standaardenregister/reports/220324_Verslag_thematische_werkgroep_1_OSLO_FinancieleData.pdf"
     },
     {
       "name": {
         "nl": "Verslag thematische werkgroep 2 - 21 april 2022",
-        "en": "Report thematic working group 2 - 21 April 2022"
+        "en": "Report of thematic working group 2 - April 21, 2022"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-FinancieleData/standaardenregister/reports/220421_Verslag_thematische_werkgroep_2_OSLO_FinancieleData.pdf"
     },
     {
       "name": {
         "nl": "Verslag thematische werkgroep 3 - 19 mei 2022",
-        "en": "Report thematic working group 3 - 19 May 2022"
+        "en": "Report of thematic working group 3 - May 19, 2022"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-FinancieleData/standaardenregister/reports/220519_Verslag_thematische_werkgroep_3_OSLO_FinancieleData.pdf"
     }
@@ -85,28 +85,28 @@
     {
       "name": {
         "nl": "Presentatie business werkgroep -  24 februari 2022",
-        "en": "Presentation business working group - 24 February 2022"
+        "en": "Business working group presentation - February 24, 2022"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-FinancieleData/standaardenregister/presentations/220224_Presentatie_Business_werkgroep_OSLO_FinancieleData.pdf"
     },
     {
       "name": {
         "nl": "Presentatie thematische werkgroep 1 - 24 maart 2022",
-        "en": "Presentation thematic working group 1 - 24 March 2022"
+        "en": "Presentation of thematic working group 1 - March 24, 2022"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-FinancieleData/standaardenregister/presentations/220324_Presentatie_thematische_werkgroep_1_OSLO_FinancieleData.pdf"
     },
     {
       "name": {
         "nl": "Presentatie thematische werkgroep 2 - 21 april 2022",
-        "en": "Presentation thematic working group 2 - 21 April 2022"
+        "en": "Presentation of thematic working group 2 - April 21, 2022"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-FinancieleData/standaardenregister/presentations/220421_Presentatie_thematische_werkgroep_2_OSLO_FinancieleData.pdf"
     },
     {
       "name": {
         "nl": "Presentatie thematische werkgroep 3 - 19 mei 2022",
-        "en": "Presentation thematic working group 3 - 19 May 2022"
+        "en": "Presentation of thematic working group 3 - May 19, 2022"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-FinancieleData/standaardenregister/presentations/220519_Presentatie_thematische_werkgroep_3_OSLO_FinancieleData.pdf"
     }

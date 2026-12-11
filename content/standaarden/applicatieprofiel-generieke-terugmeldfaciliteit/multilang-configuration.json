@@ -1,7 +1,7 @@
 {
   "title": {
     "nl": "Applicatieprofiel Generieke Terugmeldfaciliteit",
-    "en": "Application profile Generic Feedback Facility"
+    "en": "Application profile Generic feedback facility"
   },
   "category": {
     "nl": "https://data.vlaanderen.be/id/concept/StandaardType/Applicatieprofiel",
@@ -30,7 +30,7 @@
     {
       "name": {
         "nl": "Generieke Terugmeldfaciliteit",
-        "en": "Generic Feedback Facility"
+        "en": "Generic feedback facility"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/generieke-terugmeldfaciliteit/"
     }

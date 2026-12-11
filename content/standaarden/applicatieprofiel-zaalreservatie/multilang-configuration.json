@@ -39,7 +39,7 @@
     {
       "name": {
         "nl": "Vocabularium Zaalreservatie",
-        "en": "Vocabulary Room Reservation"
+        "en": "Vocabulary Room reservation"
       },
       "resourceReference": "https://data.vlaanderen.be/ns/zaalreservatie/"
     }
@@ -55,14 +55,14 @@
     {
       "name": {
         "nl": "Verslag Business Werkgroep - 14 januari 2025",
-        "en": "Report Business Working Group - 14 January 2025"
+        "en": "Report Business Working Group - January 14, 2025"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-zaalreservatie/standaardenregister/reports/Verslag%20BW%20OSLO%20Zaalreservatie.pdf"
     },
     {
       "name": {
         "nl": "Verslag Thematische Werkgroep 1 - 18 februari 2025",
-        "en": "Report Thematic Working Group 1 - 18 February 2025"
+        "en": "Report of Thematic Working Group 1 - 18 February 2025"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-zaalreservatie/standaardenregister/reports/Verslag%20TW1%20OSLO%20Zaalreservatie.pdf"
     },
@@ -76,7 +76,7 @@
     {
       "name": {
         "nl": "Verslag Thematische Werkgroep 3 - 22 april 2025",
-        "en": "Report Thematic Working Group 3 - 22 April 2025"
+        "en": "Report of Thematic Working Group 3 - April 22, 2025"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-zaalreservatie/standaardenregister/reports/Verslag%20TW3%20OSLO%20Zaalreservatie.pdf"
     },
@@ -92,35 +92,35 @@
     {
       "name": {
         "nl": "Presentatie Business Werkgroep -  14 januari 2025",
-        "en": "Presentation Business Working Group - 14 January 2025"
+        "en": "Business Working Group Presentation - January 14, 2025"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-zaalreservatie/standaardenregister/presentations/Business%20Werkgroep%20Zaalreservatie.pdf"
     },
     {
       "name": {
         "nl": "Presentatie Thematische Werkgroep 1 - 18 februari 2025",
-        "en": "Presentation Thematic Working Group 1 - 18 February 2025"
+        "en": "Presentation Thematic Working Group 1 - February 18, 2025"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-zaalreservatie/standaardenregister/presentations/Thematische%20werkgroep%201%20OSLO%20Zaalreservatie.pdf"
     },
     {
       "name": {
         "nl": "Presentatie Thematische Werkgroep 2 - 18 maart 2025",
-        "en": "Presentation Thematic Working Group 2 - 18 March 2025"
+        "en": "Presentation Thematic Working Group 2 - March 18, 2025"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-zaalreservatie/standaardenregister/presentations/Thematische%20werkgroep%202%20OSLO%20Zaalreservatie.pdf"
     },
     {
       "name": {
         "nl": "Presentatie Thematische Werkgroep 3 - 22 april 2025",
-        "en": "Presentation Thematic Working Group 3 - 22 April 2025"
+        "en": "Presentation Thematic Working Group 3 - April 22, 2025"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-zaalreservatie/standaardenregister/presentations/Thematische%20werkgroep%203%20OSLO%20Zaalreservatie.pdf"
     },
     {
       "name": {
         "nl": "Presentatie Thematische Werkgroep 4 - 20 mei 2025",
-        "en": "Presentation Thematic Working Group 4 - 20 May 2025"
+        "en": "Presentation Thematic Working Group 4 - May 20, 2025"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-zaalreservatie/standaardenregister/presentations/Thematische%20werkgroep%204%20OSLO%20Zaalreservatie.pdf"
     }
@@ -137,7 +137,7 @@
   },
   "functionalScope": {
     "nl": "Uniform beschrijven en uitwisselen van zaal- en infrastructuurreservaties binnen en buiten de publieke dienstverlening.",
-    "en": "Uniform description and exchange of room and infrastructure reservations within and outside the public service."
+    "en": "Uniformly describing and exchanging room and infrastructure reservations within and outside public services."
   },
   "repository": "OSLOthema-zaalreservatie"
 }

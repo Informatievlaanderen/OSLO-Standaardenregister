@@ -1,27 +1,27 @@
-The digital water meters will be rolled out in Flanders by 2030. Consumption is a
-important element in the data flow. This knowledge is useful for the drinking water company in question,
+Digital water meters will be rolled out in Flanders by 2030. In this context, consumption is a
+important element in the data stream. This knowledge is useful for the relevant drinking water company, 
 but also for other stakeholders such as cities and municipalities or research institutions. The
-However, data flow is not clearly defined for the various drinking water companies, and
-no account of the GDPR yet. In this context, the data flow must be semantically modelled
-with a standardized structure.
+However, data flow is not clearly defined for the different drinking water companies, and
+does not yet take GDPR into account. In this context, the data flow must be semantically modeled
+with a standardized structure. 
 
-The objective is to unlock the data as Linked (Open) Data and standard interfaces (APIs)
-to facilitate collaboration and integration of the various services and tools.
-. It is also an objective to make the data easily reusable for scientific purposes.
-research.
+The goal is to unlock the data as Linked (Open) Data and standard interfaces (APIs)
+to define collaboration and integration of the various services and tools more easily
+create. It is also an objective to make the data easily reusable for scientific purposes
+research. 
 
 Rather than providing ad-hoc data, De Watergroep, in collaboration with Farys, PIDPA and
-Water-link to go several steps further by anonymizing data according to a linked data
-model in the water data space. Standardised anonymisation should be
-comply with GDPR regulations.
+Water-link goes a few steps further by anonymizing data according to linked data
+model to be made available in the Water Data Space. Standardized anonymization must
+comply with GDPR regulations. 
 
-A proof-of-concept is being developed for the use of the data from the data space in a PIO
-Waterdata route. The provided application uses aggregated, anonymized
-consumption data, together with additional available information to monitor water consumption in the near
-future and subsequently to be able to tailor the offer. A linked data
+A proof-of-concept is being developed for using data from the data space in a PIO
+Water data trajectory. The intended application uses aggregated, anonymized
+consumption data, along with additional available information to monitor water usage in the nearby
+predict the future and subsequently also be able to tailor the offerings. A linked data
 model makes the combined use of different data sources easier and
-transferable. In this water data project, there are three important pillars:
+transferable. In this water data project, there are therefore three main pillars: 
 
-1. The PIP process, in which a consumption forecast model is developed.
-2. The OSLO trajectory, in which a data model is defined.
+1. The PIO pathway, in which a consumption forecasting model is developed. 
+2. The OSLO trajectory, where a data model is defined. 
 3. The onboarding process of digital water meter data on the Flemish Smart Data Space.

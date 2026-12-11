@@ -1,7 +1,7 @@
 {
   "title": {
     "nl": "wegenenverkeer vocabularium implementatieelementen",
-    "en": "Road and traffic vocabulary implementation elements"
+    "en": "road traffic vocabulary implementation elements"
   },
   "category": {
     "nl": "https://data.vlaanderen.be/id/concept/StandaardType/Vocabularium",
@@ -30,7 +30,7 @@
     {
       "name": {
         "nl": "implementatieelementen",
-        "en": "Implementation elements"
+        "en": "implementation elements"
       },
       "resourceReference": "https://wegenenverkeer.data.vlaanderen.be/ns/implementatieelement/"
     }

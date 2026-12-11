@@ -1,5 +1,5 @@
 {
-  "title": "Application Profile Learning Resources and Goals",
+  "title": "Application Profile Learning Resources and Objectives",
   "category": "https://data.vlaanderen.be/id/concept/StandaardType/Applicatieprofiel",
   "usage": "https://data.vlaanderen.be/id/concept/StandaardGebruik/Aanbevolen",
   "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/ErkendeStandaard",
@@ -13,18 +13,18 @@
   "descriptionFileName": "ap-leermiddelen-config.md",
   "specificationDocuments": [
     {
-      "name": "Application Profile Learning Resources and Goals",
+      "name": "Application Profile Learning Resources and Objectives",
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/leermiddelen"
     }
   ],
   "documentation": [],
   "charter": {
-    "name": "Charter OSLO Teaching Resources and Goals",
+    "name": "OSLO Charter Learning Resources and Objectives",
     "resourceReference": "https://github.com/Informatievlaanderen/OSLOthema-leermiddelen/blob/standaardenregister/charter/Charter_OSLO_Onderwijsdoelen.pdf"
   },
   "reports": [
     {
-      "name": "Report Business working group - 30-09-2024",
+      "name": "Report Business Working Group - 30-09-2024",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-leermiddelen/standaardenregister/reports/Verslag Business Werkgroep Leermiddelen.pdf"
     },
     {
@@ -40,29 +40,29 @@
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-leermiddelen/standaardenregister/reports/Verslag Thematische Werkgroep 3 - OSLO Leermiddelen.pdf"
     },
     {
-      "name": "Report Thematic Working Group 4 - 26-03-2025",
+      "name": "Report of Thematic Working Group 4 - 26-03-2025",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-leermiddelen/standaardenregister/reports/Verslag Thematische Werkgroep 4 - OSLO Leermiddelen.pdf"
     }
   ],
   "presentations": [
     {
-      "name": "Presentation Business working group - 30-09-2024",
+      "name": "Business Working Group Presentation - 30-09-2024",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-leermiddelen/standaardenregister/presentations/Presentatie Business Werkgroep Leermiddelen.pdf"
     },
     {
-      "name": "Presentation Thematic Working Group 1 - 04-11-2024",
+      "name": "Presentation of Thematic Working Group 1 - 04-11-2024",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-leermiddelen/standaardenregister/presentations/Presentatie Thematische werkgroep 1 - Leermiddelen.pdf"
     },
     {
-      "name": "Presentation Thematic Working Group 2 - 19-12-2024",
+      "name": "Presentation of Thematic Working Group 2 - 19-12-2024",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-leermiddelen/standaardenregister/presentations/Presentatie - Thematische werkgroep 2 - Leermiddelen.pdf"
     },
     {
-      "name": "Presentation Thematic Working Group 3 - 17-01-2025",
+      "name": "Presentation of Thematic Working Group 3 - 17-01-2025",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-leermiddelen/standaardenregister/presentations/Presentatie thematische werkgroep 3 - Leermiddelen.pdf"
     },
     {
-      "name": "Presentation Thematic Working Group 4 - 26-03-2025",
+      "name": "Presentation of Thematic Working Group 4 - 26-03-2025",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-leermiddelen/standaardenregister/presentations/Presentatie thematische werkgroep 4 - Leermiddelen.pdf"
     }
   ],

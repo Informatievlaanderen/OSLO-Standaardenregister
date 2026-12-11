@@ -1,5 +1,5 @@
 {
-  "title": "Application profile Generic Feedback Facility",
+  "title": "Application profile Generic feedback facility",
   "category": "https://data.vlaanderen.be/id/concept/StandaardType/Applicatieprofiel",
   "usage": "https://data.vlaanderen.be/id/concept/StandaardGebruik/Aanbevolen",
   "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/ErkendeStandaard",
@@ -13,7 +13,7 @@
   "publicationDate": "2019-02-07",
   "specificationDocuments": [
     {
-      "name": "Generic Feedback Facility",
+      "name": "Generic feedback facility",
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/generieke-terugmeldfaciliteit/"
     }
   ],

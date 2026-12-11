@@ -1,5 +1,5 @@
 {
-  "title": "Traffic Notification Deployment Model",
+  "title": "Traffic Alerts Implementation Model",
   "category": "https://data.vlaanderen.be/id/concept/StandaardType/Implementatiemodel",
   "usage": "https://data.vlaanderen.be/id/concept/StandaardGebruik/Aanbevolen",
   "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/ErkendeStandaard",
@@ -13,20 +13,20 @@
   "descriptionFileName": "SIF-description.md",
   "specificationDocuments": [
     {
-      "name": "Traffic Notification Deployment Model",
+      "name": "Traffic Alerts Implementation Model",
       "resourceReference": "https://data.vlaanderen.be/doc/implementatiemodel/verkeersmeldingen/"
     }
   ],
   "documentation": [],
   "charter": [
     {
-      "name": "Charter Traffic Reports",
+      "name": "Charter Traffic Alerts",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-SmartInnovationFactory/standaardenregister/charter/Charter_OSLO_SIF.pdf"
     }
   ],
   "reports": [
     {
-      "name": "Report Business Working Group - 25 March 2025",
+      "name": "Report Business Working Group - March 25, 2025",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-SmartInnovationFactory/standaardenregister/reports/Verslag%20BW%20OSLO%20SIF.pdf"
     },
     {
@@ -34,29 +34,29 @@
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-SmartInnovationFactory/standaardenregister/reports/Verslag%20TW1%20OSLO%20SIF.pdf"
     },
     {
-      "name": "Report Thematic Working Group 2 - 10 June 2025",
+      "name": "Report of Thematic Working Group 2 - 10 June 2025",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-SmartInnovationFactory/standaardenregister/reports/20250610_OSLOSIF_VerslagThematischeWerkgroep2.pdf"
     },
     {
-      "name": "Report Thematic Working Group 3 - 24 June 2025",
+      "name": "Report of Thematic Working Group 3 - 24 June 2025",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-SmartInnovationFactory/standaardenregister/reports/20250624_OSLOVerkeersmeldingen_VerslagThematischeWerkgroep3.pdf"
     }
   ],
   "presentations": [
     {
-      "name": "Presentation Business Working Group - 25 March 2025",
+      "name": "Business Working Group Presentation - March 25, 2025",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-SmartInnovationFactory/standaardenregister/presentations/BW%20Presentatie%20SIF.pdf"
     },
     {
-      "name": "Presentation Thematic Working Group 1 - 29 April 2025",
+      "name": "Presentation Thematic Working Group 1 - April 29, 2025",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-SmartInnovationFactory/standaardenregister/presentations/20250429_OSLOSIF_PresentatieThematischeWerkgroep1.pdf"
     },
     {
-      "name": "Presentation Thematic Working Group 2 - 10 June 2025",
+      "name": "Presentation Thematic Working Group 2 - June 10, 2025",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-SmartInnovationFactory/standaardenregister/presentations/20250610_OSLOSIF_PresentatieThematischeWerkgroep2.pdf"
     },
     {
-      "name": "Presentation Thematic Working Group 3 - 24 June 2025",
+      "name": "Presentation Thematic Working Group 3 - June 24, 2025",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-SmartInnovationFactory/standaardenregister/presentations/20250624_OSLOSIF_PresentatieThematischeWerkgroep3.pdf"
     }
   ],
@@ -67,6 +67,6 @@
   "datePublicReviewEnd": "2025-10-31",
   "endOfPublicationDate": " ",
   "domain": "https://data.vlaanderen.be/id/concept/Domein/Mobiliteit",
-  "functionalScope": "Uniform modelling and exchange of traffic reports and measurements with the Observation class as the central link (about traffic objects, situations and mobility nuisance).",
+  "functionalScope": "Uniform modeling and exchange of traffic reports and measurements with the Observation class as the central link (about traffic objects, situations, and mobility nuisance).",
   "repository": "OSLOthema-SmartInnovationFactory"
 }

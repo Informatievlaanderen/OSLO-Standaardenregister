@@ -1,7 +1,7 @@
 {
   "title": {
     "nl": "Vocabularium Bestuur",
-    "en": "Vocabulary Governance"
+    "en": "Vocabulary Management"
   },
   "category": {
     "nl": "https://data.vlaanderen.be/id/concept/StandaardType/Vocabularium",
@@ -30,7 +30,7 @@
     {
       "name": {
         "nl": "Vocabularium Bestuur",
-        "en": "Vocabulary Governance"
+        "en": "Vocabulary Management"
       },
       "resourceReference": "https://data.vlaanderen.be/ns/bestuur"
     }

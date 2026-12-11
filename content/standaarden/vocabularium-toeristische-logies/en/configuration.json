@@ -6,47 +6,47 @@
   "descriptionFileName": "voc-logies.md",
   "responsibleOrganisation": [
     {
-      "name": "Visit Flanders",
+      "name": "Tourism Flanders",
       "resourceReference": "https://data.vlaanderen.be/id/organisatie/OVO000034"
     }
   ],
   "publicationDate": "2019-12-05",
   "specificationDocuments": [
     {
-      "name": "Vocabularium Logies",
+      "name": "Vocabulary Logically",
       "resourceReference": "https://data.vlaanderen.be/ns/logies"
     }
   ],
   "documentation": [],
   "reports": [
     {
-      "name": "Report thematic working group 1 OSLO Lodging - 20180928",
+      "name": "Report of thematic working group 1 OSLO Accommodation - 20180928",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-logies/standaardenregister/reports/OSLO logies - WG sessie 1.pdf"
     },
     {
-      "name": "Report thematic working group 2 OSLO Lodgings - 20181015",
+      "name": "Report of thematic working group 2 OSLO Logies - 20181015",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-logies/standaardenregister/reports/OSLO logies - WG sessie 2.pdf"
     },
     {
-      "name": "Report thematic working group 3 OSLO Accommodation - 20181026",
+      "name": "Report of thematic working group 3 OSLO Logies - 20181026",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-logies/standaardenregister/reports/OSLO logies - WG sessie 3.pdf"
     },
     {
-      "name": "Report thematic working group 4 OSLO Lodgings - 20181109",
+      "name": "Report of thematic working group 4 OSLO Logies - 20181109",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-logies/standaardenregister/reports/OSLO logies - WG sessie 4.pdf"
     },
     {
-      "name": "Report thematic working group 5 OSLO Logies - 20181123",
+      "name": "Report of thematic working group 5 OSLO Lodging - 20181123",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-logies/standaardenregister/reports/OSLO logies - WG sessie 5.pdf"
     }
   ],
   "charter": {
-    "name": "Working Group Charter OSLO Logies",
+    "name": "OSLO Charter Working Group Logies",
     "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-logies/standaardenregister/charter/Werkgroep charter OSLO Logies.pdf"
   },
   "presentations": [
     {
-      "name": "Webcast OSLO Logies - 20190212",
+      "name": "OSLO Accommodation Webcast - 20190212",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-logies/standaardenregister/presentations/OSLO Logies webcast - 12 februari_Finaal.pptx"
     }
   ],

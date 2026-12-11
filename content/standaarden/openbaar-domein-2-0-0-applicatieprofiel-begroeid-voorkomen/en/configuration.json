@@ -1,5 +1,5 @@
 {
-  "title": "Public Domain 2.0.0 - Application profile Prevent vegetated",
+  "title": "Public Domain 2.0.0 - Application Profile Prevent Overgrown",
   "category": "https://data.vlaanderen.be/id/concept/StandaardType/Applicatieprofiel",
   "usage": "https://data.vlaanderen.be/id/concept/StandaardGebruik/Aanbevolen",
   "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/ErkendeStandaard",
@@ -13,22 +13,22 @@
   "publicationDate": "2021-09-30",
   "specificationDocuments": [
     {
-      "name": "Application profile Appearance of vegetation",
+      "name": "Application profile Preventing vegetation",
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/begroeid-voorkomen"
     }
   ],
   "documentation": [],
   "reports": [
     {
-      "name": "Plenary public working group session 8 October 2019",
+      "name": "Plenary public working group session October 8, 2019",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-openbaardomein/standaardenregister/reports/OSLO Openbaar Domein - Presentatie + verslag WG20191008.pdf"
     },
     {
-      "name": "In-depth meeting 5 December 2019",
+      "name": "In-depth discussion December 5, 2019",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-openbaardomein/standaardenregister/reports/OSLO Openbaar Domein - Presentatie + verslag DO20191205.pdf"
     },
     {
-      "name": "In-depth meeting 20 February 2020",
+      "name": "In-depth discussion February 20, 2020",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-openbaardomein/standaardenregister/reports/OSLO Openbaar Domein - Presentatie + verslag DO20200220.pdf"
     }
   ],
@@ -37,11 +37,11 @@
   },
   "presentations": [
     {
-      "name": "Presentation Knowledge Sharing Moment 2 July 2020",
+      "name": "Presentation Knowledge Sharing Moment July 2, 2020",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-openbaardomein/standaardenregister/presentations/OSLO Openbaar Domein - Presentatie Kennisdelingsmoment 20200702.pdf"
     },
     {
-      "name": "Webcast Knowledge Sharing Moment 2 July 2020",
+      "name": "Webcast Knowledge Sharing Moment July 2, 2020",
       "resourceReference": "https://youtu.be/fjf2getDFBo"
     }
   ],

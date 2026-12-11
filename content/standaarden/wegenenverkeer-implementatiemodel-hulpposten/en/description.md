@@ -1,1 +1,1 @@
-Describes the objects associated with emergency rooms and firefighting in tunnels for use in the Standard Specifications 270.
+Describes the objects associated with emergency posts and firefighting in tunnels for use in Standard Specifications 270.

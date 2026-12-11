@@ -1,7 +1,7 @@
 {
   "title": {
     "nl": "Applicatieprofiel Thermografische Gebouwanalyse",
-    "en": "Application profile Thermographic Building Analysis"
+    "en": "Application Profile Thermographic Building Analysis"
   },
   "category": {
     "nl": "https://data.vlaanderen.be/id/concept/StandaardType/Applicatieprofiel",
@@ -30,7 +30,7 @@
     {
       "name": {
         "nl": "Applicatieprofiel Thermografische Gebouwanalyse",
-        "en": "Application profile Thermographic Building Analysis"
+        "en": "Application Profile Thermographic Building Analysis"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/thermografische-gebouwanalyse"
     }
@@ -62,28 +62,28 @@
     {
       "name": {
         "nl": "Verslag Business werkgroep - 18-02-2025",
-        "en": "Report Business working group - 18-02-2025"
+        "en": "Report Business Working Group - 18-02-2025"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-thermAI/standaardenregister/reports/Business%20werkgroep%20CoT%20ThermAI%202025-02-18.pdf"
     },
     {
       "name": {
         "nl": "Verslag Thematische Werkgroep 1 - 18-03-2025",
-        "en": "Report Thematic Working Group 1 - 18-03-2025"
+        "en": "Report of Thematic Working Group 1 - 18-03-2025"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-thermAI/standaardenregister/reports/Thematische%20werkgroep%201%20-%20CoT%20ThermAI%202025-03-18.pdf"
     },
     {
       "name": {
         "nl": "Verslag Thematische Werkgroep 2 - 15-04-2025",
-        "en": "Report Thematic Working Group 2 - 15-04-2025"
+        "en": "Report of Thematic Working Group 2 - 15-04-2025"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-thermAI/standaardenregister/reports/Thematische%20werkgroep%202%20-%20CoT%20ThermAI%202025-04-15.pdf"
     },
     {
       "name": {
         "nl": "Verslag Thematische Werkgroep 3 - 15-05-2025",
-        "en": "Report Thematic Working Group 3 - 15-05-2025"
+        "en": "Report of Thematic Working Group 3 - 15-05-2025"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-thermAI/standaardenregister/reports/Verslag%20Thematische%20werkgroep%203%20-%20CoT%20ThermAI%202025-04-15.docx.pdf"
     }
@@ -92,14 +92,14 @@
     {
       "name": {
         "nl": "Presentatie Business Werkgroep - 18-02-2025",
-        "en": "Presentation Business Working Group - 18-02-2025"
+        "en": "Business Working Group Presentation - 18-02-2025"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-thermAI/standaardenregister/presentations/ThermAI%20Business%20Werkgroep%20(1).pdf"
     },
     {
       "name": {
         "nl": "Presentatie Thematische Werkgroep 1 - 18-03-2025",
-        "en": "Presentation Thematic Working Group 1 - 18-03-2025"
+        "en": "Presentation of Thematic Working Group 1 - 18-03-2025"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-thermAI/standaardenregister/presentations/Thematische%20werkgroep%201%20-%20ThermAI.pdf"
     },

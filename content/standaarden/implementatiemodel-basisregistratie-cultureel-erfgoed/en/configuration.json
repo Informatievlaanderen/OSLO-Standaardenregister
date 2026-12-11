@@ -1,5 +1,5 @@
 {
-  "title": "Implementation model for the Basic Register of Cultural Heritage",
+  "title": "Implementation model Basic Registration of Cultural Heritage",
   "category": "https://data.vlaanderen.be/id/concept/StandaardType/Implementatiemodel",
   "usage": "https://data.vlaanderen.be/id/concept/StandaardGebruik/Aanbevolen",
   "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/KandidaatStandaard",
@@ -13,7 +13,7 @@
   "publicationDate": "2024-10-02",
   "specificationDocuments": [
     {
-      "name": "Implementation model for the Basic Register of Cultural Heritage",
+      "name": "Implementation model Basic Registration of Cultural Heritage",
       "resourceReference": "https://data.vlaanderen.be/doc/implementatiemodel/cultureel-erfgoed-basisregistratie"
     }
   ],
@@ -33,7 +33,7 @@
   ],
   "reports": [
     {
-      "name": "Report Business Working Group - 24 September 2024",
+      "name": "Report Business Working Group - September 24, 2024",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-cultureelErfgoed/standaardenregister/reports/20240924_BusinessWorkshop_Verslag_OSLOiteratieCE.pdf"
     },
     {
@@ -49,7 +49,7 @@
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-cultureelErfgoed/standaardenregister/reports/20241219_ThematicWorkshop3_Verslag_OSLOiteratieCE.pdf"
     },
     {
-      "name": "Report Thematic Working Group 4 - 21 January 2025",
+      "name": "Report of Thematic Working Group 4 - 21 January 2025",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-cultureelErfgoed/standaardenregister/reports/20250121_ThematicWorkshop4_Verslag_OSLOiteratieCE.pdf"
     }
   ],
@@ -59,23 +59,23 @@
   },
   "presentations": [
     {
-      "name": "Presentation Business Working Group - 24 September 2024",
+      "name": "Business Working Group Presentation - September 24, 2024",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-cultureelErfgoed/standaardenregister/presentations/20240924_BusinessWorkshop_Slides_OSLOiteratieCE.pdf"
     },
     {
-      "name": "Presentation Thematic Working Group 1 - 22 October 2024",
+      "name": "Presentation Thematic Working Group 1 - October 22, 2024",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-cultureelErfgoed/standaardenregister/presentations/20241022_ThematicWorkshop1_Slides_OSLOiteratieCE.pdf"
     },
     {
-      "name": "Presentation Thematic Working Group 2 - 19 November 2024",
+      "name": "Presentation Thematic Working Group 2 - November 19, 2024",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-cultureelErfgoed/standaardenregister/presentations/20241119_ThematicWorkshop2_Slides_OSLOiteratieCE.pdf"
     },
     {
-      "name": "Presentation Thematic Working Group 3 - 19 December 2024",
+      "name": "Presentation Thematic Working Group 3 - December 19, 2024",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-cultureelErfgoed/standaardenregister/presentations/20241219_ThematicWorkshop3_Slides_OSLOiteratieCE.pdf"
     },
     {
-      "name": "Presentation Thematic Working Group 4 - 21 January 2025",
+      "name": "Presentation of Thematic Working Group 4 - January 21, 2025",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-cultureelErfgoed/standaardenregister/presentations/20250121_ThematicWorkshop4_Slides_OSLOiteratieCE.pdf"
     }
   ],

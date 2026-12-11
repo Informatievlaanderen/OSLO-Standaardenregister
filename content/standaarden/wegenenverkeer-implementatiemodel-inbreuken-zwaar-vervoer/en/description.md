@@ -1,1 +1,1 @@
-Gives an overview of the objects associated with a set-up to determine violations of the legislation on heavy transport.
+Provides an overview of the objects associated with a setup to detect violations of heavy transport legislation.

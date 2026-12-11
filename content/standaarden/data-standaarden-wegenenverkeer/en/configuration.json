@@ -1,5 +1,5 @@
 {
-  "title": "Data standards for road and traffic",
+  "title": "Dates for road traffic standards",
   "category": "https://data.vlaanderen.be/id/concept/StandaardType/Vocabularium",
   "usage": "https://data.vlaanderen.be/id/concept/StandaardGebruik/Aanbevolen",
   "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/ErkendeStandaard",
@@ -17,37 +17,37 @@
       "resourceReference": "https://wegenenverkeer.data.vlaanderen.be/ns/abstracten/"
     },
     {
-      "name": "Implementation elements",
+      "name": "implementation elements",
       "resourceReference": "https://wegenenverkeer.data.vlaanderen.be/ns/implementatieelement/"
     },
     {
-      "name": "Installation",
+      "name": "installation",
       "resourceReference": "https://wegenenverkeer.data.vlaanderen.be/ns/installatie/"
     },
     {
-      "name": "Life cycle",
+      "name": "life cycle",
       "resourceReference": "https://wegenenverkeer.data.vlaanderen.be/ns/levenscyclus/"
     },
     {
-      "name": "Part",
+      "name": "part",
       "resourceReference": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel/"
     },
     {
-      "name": "Trial measurement",
+      "name": "sample measurement",
       "resourceReference": "https://wegenenverkeer.data.vlaanderen.be/ns/proefenmeting/"
     },
     {
-      "name": "Trial measurement",
+      "name": "sample measurement",
       "resourceReference": "https://wegenenverkeer.data.vlaanderen.be/doc/implementatiemodel/master/"
     }
   ],
   "documentation": [
     {
-      "name": "Master implementation model",
+      "name": "Master Implementation Model",
       "resourceReference": "https://wegenenverkeer.data.vlaanderen.be/doc/implementatiemodel/master/"
     },
     {
-      "name": "List of all deployment models",
+      "name": "List of all implementation models",
       "resourceReference": "https://wegenenverkeer.data.vlaanderen.be"
     }
   ],

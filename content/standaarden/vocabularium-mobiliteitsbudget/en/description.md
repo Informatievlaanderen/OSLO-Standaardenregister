@@ -1,1 +1,1 @@
-The aim of this process is to standardise the information regarding mobility budget. This involves maximum reuse of standards such as OSLO Person, OSLO Generic and OSLO Mobility: Trips & Offer.
+The purpose of this process is to standardize information regarding mobility budgets. Maximum reuse is made from standards such as OSLO Person, OSLO Generic, and OSLO Mobility: Trips & Offer.

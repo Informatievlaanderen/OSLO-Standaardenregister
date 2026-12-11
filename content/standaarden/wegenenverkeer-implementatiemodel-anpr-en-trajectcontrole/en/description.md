@@ -1,1 +1,1 @@
-Provides an overview of the objects associated with an ANPR installation or a section control.
+Provides an overview of the objects associated with an ANPR installation or a Average Speed Control.

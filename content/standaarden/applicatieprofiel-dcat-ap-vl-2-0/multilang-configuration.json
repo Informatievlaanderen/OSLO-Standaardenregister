@@ -76,7 +76,7 @@
     {
       "name": {
         "nl": "Verslag Webinar 1 – 4 juni 2021",
-        "en": "Report Webinar 1 – 4 June 2021"
+        "en": "Report Webinar 1 – June 4, 2021"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-DCATAPVlaanderen/standaardenregister/reports/Verslag-DCAT-AP-VL-2.0-Webinar-1.pdf"
     }
@@ -84,7 +84,7 @@
   "charter": {
     "name": {
       "nl": "Werkgroep Charter DCAT-AP VL",
-      "en": "Working Group Charter DCAT-AP VL"
+      "en": "DCAT-AP Charter Working Group VL"
     },
     "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-DCATAPVlaanderen/standaardenregister/charter/Werkgroep-charter-DCAT-AP-VL-2.0.pdf"
   },
@@ -92,7 +92,7 @@
     {
       "name": {
         "nl": "Presentatie Webinar 1 – 4 juni 2021",
-        "en": "Presentation Webinar 1 – 4 June 2021"
+        "en": "Webinar Presentation 1 – June 4, 2021"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-DCATAPVlaanderen/standaardenregister/presentations/Presentatie Webinar 1.pdf"
     },
@@ -106,7 +106,7 @@
     {
       "name": {
         "nl": "Presentatie Webinar 2 – 1 juli 2021",
-        "en": "Presentation Webinar 2 – 1 July 2021"
+        "en": "Presentation Webinar 2 – July 1, 2021"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-DCATAPVlaanderen/standaardenregister/presentations/Presentatie webinar 2 OSLO DCAT-AP VL 2.0.pdf"
     },

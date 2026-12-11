@@ -1,7 +1,7 @@
 {
   "title": {
     "nl": "Data standaarden wegenenverkeer",
-    "en": "Data standards for road and traffic"
+    "en": "Dates for road traffic standards"
   },
   "category": {
     "nl": "https://data.vlaanderen.be/id/concept/StandaardType/Vocabularium",
@@ -37,42 +37,42 @@
     {
       "name": {
         "nl": "implementatieelementen",
-        "en": "Implementation elements"
+        "en": "implementation elements"
       },
       "resourceReference": "https://wegenenverkeer.data.vlaanderen.be/ns/implementatieelement/"
     },
     {
       "name": {
         "nl": "installatie",
-        "en": "Installation"
+        "en": "installation"
       },
       "resourceReference": "https://wegenenverkeer.data.vlaanderen.be/ns/installatie/"
     },
     {
       "name": {
         "nl": "levenscyclus",
-        "en": "Life cycle"
+        "en": "life cycle"
       },
       "resourceReference": "https://wegenenverkeer.data.vlaanderen.be/ns/levenscyclus/"
     },
     {
       "name": {
         "nl": "onderdeel",
-        "en": "Part"
+        "en": "part"
       },
       "resourceReference": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel/"
     },
     {
       "name": {
         "nl": "proefenmeting",
-        "en": "Trial measurement"
+        "en": "sample measurement"
       },
       "resourceReference": "https://wegenenverkeer.data.vlaanderen.be/ns/proefenmeting/"
     },
     {
       "name": {
         "nl": "proefenmeting",
-        "en": "Trial measurement"
+        "en": "sample measurement"
       },
       "resourceReference": "https://wegenenverkeer.data.vlaanderen.be/doc/implementatiemodel/master/"
     }
@@ -81,14 +81,14 @@
     {
       "name": {
         "nl": "master implementatiemodel",
-        "en": "Master implementation model"
+        "en": "Master Implementation Model"
       },
       "resourceReference": "https://wegenenverkeer.data.vlaanderen.be/doc/implementatiemodel/master/"
     },
     {
       "name": {
         "nl": "lijst van alle implementatiemodellen",
-        "en": "List of all deployment models"
+        "en": "List of all implementation models"
       },
       "resourceReference": "https://wegenenverkeer.data.vlaanderen.be"
     }

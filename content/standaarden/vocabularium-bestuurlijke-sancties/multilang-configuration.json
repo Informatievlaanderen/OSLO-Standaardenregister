@@ -39,7 +39,7 @@
     {
       "name": {
         "nl": "Applicatieprofiel Bestuurlijke Sancties",
-        "en": "Application profile Administrative Sanctions"
+        "en": "Application profile Administrative sanctions"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/bestuurlijk-sanctieregister"
     }
@@ -48,7 +48,7 @@
     {
       "name": {
         "nl": "Verslag Business workshop - 30 juli 2020",
-        "en": "Report Business workshop - 30 July 2020"
+        "en": "Report Business workshop - July 30, 2020"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-bestuurlijkSanctieregister/standaardenregister/reports/Verslag Business Werkgroep - Bestuurlijk Sanctieregister 2020-07-30.docx"
     },
@@ -62,7 +62,7 @@
     {
       "name": {
         "nl": "Verslag Thematische werkgroep 2 - 21 januari 2021",
-        "en": "Report Thematic Working Group 2 - 21 January 2021"
+        "en": "Report of Thematic Working Group 2 - 21 January 2021"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-bestuurlijkSanctieregister/standaardenregister/reports/Verslag Thematische Werkgroep 2 - Bestuurlijk Sanctieregister 2021-01-21.docx"
     }
@@ -70,7 +70,7 @@
   "charter": {
     "name": {
       "nl": "Charter OSLO Bestuurlijk Sanctieregister",
-      "en": "Charter OSLO Administrative Sanctions Register"
+      "en": "OSLO Charter Administrative Sanctions Register"
     },
     "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-bestuurlijkSanctieregister/standaardenregister/charter/Werkgroep Charter OSLO Bestuurlijk Sanctieregister.docx"
   },
@@ -78,21 +78,21 @@
     {
       "name": {
         "nl": "Presentatie Business workshop - 30 juli 2020",
-        "en": "Presentation Business workshop - 30 July 2020"
+        "en": "Business Workshop Presentation - July 30, 2020"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-bestuurlijkSanctieregister/standaardenregister/presentations/Presentatie Business Werkgroep - Bestuurlijk Sanctieregister 2020-07-30.pdf"
     },
     {
       "name": {
         "nl": "Presentatie Thematische werkgroep 1 - 15 september 2020",
-        "en": "Presentation Thematic Working Group 1 - 15 September 2020"
+        "en": "Presentation Thematic Working Group 1 - September 15, 2020"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-bestuurlijkSanctieregister/standaardenregister/presentations/Presentatie Thematische werkgroep 1 - Bestuurlijk Sanctieregister 2020-09-15.pptx.pdf"
     },
     {
       "name": {
         "nl": "Presentatie Thematische werkgroep 2 - 21 januari 2021",
-        "en": "Presentation Thematic Working Group 2 - 21 January 2021"
+        "en": "Presentation Thematic Working Group 2 - January 21, 2021"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-bestuurlijkSanctieregister/standaardenregister/presentations/Presentatie Thematische Werkgroep 2 - Bestuurlijk Sanctieregister 2021-01-21.pptx.pdf"
     }

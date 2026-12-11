@@ -6,7 +6,7 @@
   "descriptionFileName": "template-description.md",
   "responsibleOrganisation": [
     {
-      "name": "city of Roeselare",
+      "name": "City of Roeselare",
       "resourceReference": "https://data.vlaanderen.be/id/organisatie/OVO002220"
     }
   ],
@@ -20,15 +20,15 @@
   "documentation": [],
   "reports": [
     {
-      "name": "Report thematic working group 1 - 28 April 2023",
+      "name": "Report of thematic working group 1 - April 28, 2023",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-wegenEnWegmarkeringen/standaardenregister/reports/Verslag Thematische Werkgroep 1 - OSLO MLaaS.pdf"
     },
     {
-      "name": "Report thematic working group 2 - 12 May 2023",
+      "name": "Report of thematic working group 2 - May 12, 2023",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-wegenEnWegmarkeringen/standaardenregister/reports/Verslag Thematische Werkgroep 2 - OSLO MLaaS.pdf"
     },
     {
-      "name": "Report thematic working group 3 - 28 June 2023",
+      "name": "Report of thematic working group 3 - June 28, 2023",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-wegenEnWegmarkeringen/standaardenregister/reports/Verslag Thematische Werkgroep 3 - OSLO MLaaS.pdf"
     }
   ],
@@ -38,19 +38,19 @@
   },
   "presentations": [
     {
-      "name": "Presentation thematic working group 1 - 28 April 2023",
+      "name": "Presentation of thematic working group 1 - April 28, 2023",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-wegenEnWegmarkeringen/standaardenregister/presentations/Presentatie thematische werkgroep 1 - MLaaS -  28 april 2023.pdf"
     },
     {
-      "name": "Presentation thematic working group 2 - 12 May 2023",
+      "name": "Presentation of thematic working group 2 - May 12, 2023",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-wegenEnWegmarkeringen/standaardenregister/presentations/Presentatie thematische werkgroep 2 - MLaaS - 12 mei 2023.pdf"
     },
     {
-      "name": "Presentation thematic working group 3 - 28 June 2023",
+      "name": "Presentation of thematic working group 3 - June 28, 2023",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-wegenEnWegmarkeringen/standaardenregister/presentations/Presentatie thematische werkgroep 3 - MLaaS - 28 juni 2023.pdf"
     },
     {
-      "name": "JSONld data sample",
+      "name": "JSONld data example",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-wegenEnWegmarkeringen/standaardenregister/presentations/JSONld-datavoorbeeld.json"
     }
   ],

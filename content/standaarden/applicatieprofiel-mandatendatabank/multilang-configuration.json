@@ -1,7 +1,7 @@
 {
   "title": {
     "nl": "Applicatieprofiel Mandatendatabank",
-    "en": "Application profile Mandate database"
+    "en": "Application Profile Mandate Database"
   },
   "category": {
     "nl": "https://data.vlaanderen.be/id/concept/StandaardType/Applicatieprofiel",
@@ -30,7 +30,7 @@
     {
       "name": {
         "nl": "Mandatendatabank AP",
-        "en": "Mandate database AP"
+        "en": "AP Mandate Database"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/mandatendatabank/"
     }
@@ -62,7 +62,7 @@
     {
       "name": {
         "nl": "Verslag Procesworkshop 3 Generiek en Mandaten (PDF)",
-        "en": "Report Process Workshop 3 Generics and Mandates (PDF)"
+        "en": "Report of Process Workshop 3 Generic and Mandates (PDF)"
       },
       "resourceReference": "https://lokaalbestuur.vlaanderen.be/sites/default/files/public/in_de_kijker/lblod/LBLOD_WS3_procesGeneriekMandaten_verslag.pdf"
     }

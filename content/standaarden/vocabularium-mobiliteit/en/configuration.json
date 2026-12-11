@@ -1,5 +1,5 @@
 {
-  "title": "Vocabulary Mobility",
+  "title": "Vocabulary: Mobility",
   "category": "https://data.vlaanderen.be/id/concept/StandaardType/Vocabularium",
   "usage": "https://data.vlaanderen.be/id/concept/StandaardGebruik/Aanbevolen",
   "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/KandidaatStandaard",
@@ -17,14 +17,14 @@
   "publicationDate": "2018-06-01",
   "specificationDocuments": [
     {
-      "name": "Vocabulary Mobility",
+      "name": "Vocabulary: Mobility",
       "resourceReference": "https://data.vlaanderen.be/ns/mobiliteit"
     }
   ],
   "documentation": [],
   "reports": [],
   "charter": {
-    "name": "Working Group Charter OSLO Mobility",
+    "name": "OSLO Mobility Charter Working Group",
     "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-mobiliteit/standaardenregister/charter/Werkgroep charter OSLO Mobiliteit.pdf"
   },
   "presentations": [

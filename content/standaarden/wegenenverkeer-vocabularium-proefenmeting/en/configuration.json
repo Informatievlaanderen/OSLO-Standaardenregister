@@ -1,5 +1,5 @@
 {
-  "title": "Road and traffic vocabulary test measurement",
+  "title": "road traffic vocabulary test measurement",
   "category": "https://data.vlaanderen.be/id/concept/StandaardType/Vocabularium",
   "usage": "https://data.vlaanderen.be/id/concept/StandaardGebruik/Aanbevolen",
   "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/ErkendeStandaard",
@@ -13,7 +13,7 @@
   "publicationDate": "2020-12-02",
   "specificationDocuments": [
     {
-      "name": "Trial measurement",
+      "name": "sample measurement",
       "resourceReference": "https://wegenenverkeer.data.vlaanderen.be/ns/proefenmeting/"
     }
   ],

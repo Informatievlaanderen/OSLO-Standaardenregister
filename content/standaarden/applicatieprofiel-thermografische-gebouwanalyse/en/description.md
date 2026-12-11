@@ -1,1 +1,1 @@
-This standard serves as a representation of the step-by-step process of creating, processing and interpreting thermographic scans of buildings.
+This standard serves as a representation of the step-by-step process involved in creating, processing, and interpreting thermographic scans of buildings.

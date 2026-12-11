@@ -1,1 +1,1 @@
-Describes the objects associated with barriers and (calamity) crossings for use in the Standard Specifications 270.
+Describes the objects associated with barriers and (emergencies) for use in Standard Specifications 270.

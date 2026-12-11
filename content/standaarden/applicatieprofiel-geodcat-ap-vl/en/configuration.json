@@ -39,27 +39,27 @@
       "resourceReference": "https://w3c.github.io/dxwg/dcat/"
     },
     {
-      "name": "GeoDCAT-AP ",
+      "name": "GeoDCAT-AP",
       "resourceReference": "https://semiceu.github.io/GeoDCAT-AP/releases/2.0.0"
     }
   ],
   "reports": [
     {
-      "name": "Report webinar 1 - 17 September 2025",
+      "name": "Report webinar 1 - September 17, 2025",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-metadataVoorServices/standaardenregister/reports/Verslag%20webinar%20één%20-%2017%20september%202025.pdf"
     },
     {
-      "name": "Report webinar 2 - 21 October 2025",
+      "name": "Report webinar 2 - October 21, 2025",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-metadataVoorServices/standaardenregister/reports/Verslag_Webinar_2_DCAT-AP.3.0.pdf"
     }
   ],
   "charter": {
-    "name": "Working Group Charter GeoDCAT-AP VL",
+    "name": "Charter GeoDCAT-AP Working Group VL",
     "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-GEODCATAPVlaanderen/standaardenregister/charter/Werkgroep-charter-GeoDCAT-AP-VL-2.0.pdf"
   },
   "presentations": [
     {
-      "name": "Presentation webinar 1 – 21 October 2021",
+      "name": "Presentation webinar 1 – October 21, 2021",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-GEODCATAPVlaanderen/standaardenregister/presentations/Webinar-1-OSLO-GeoDCAT-AP-VL.pdf"
     },
     {
@@ -67,7 +67,7 @@
       "resourceReference": "https://digitaalvlaanderen.wetransfer.com/downloads/5b80c7ac1979e0beb5637592e1ed930020211108110608/2ceeff"
     },
     {
-      "name": "Presentation webinar 2 – 19 November 2021",
+      "name": "Webinar presentation 2 – November 19, 2021",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-GEODCATAPVlaanderen/standaardenregister/presentations/Webinar-2-OSLO-GeoDCAT-AP-VL.pdf"
     },
     {
@@ -75,7 +75,7 @@
       "resourceReference": "https://digitaalvlaanderen.wetransfer.com/downloads/ac1916783a3855481d9e952d6dd2ffd820211215113009/2207db"
     },
     {
-      "name": "Presentation webinar 3 – 19 December 2021",
+      "name": "Webinar presentation 3 – December 19, 2021",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-GEODCATAPVlaanderen/standaardenregister/presentations/Webinar-3-OSLO-GeoDCAT-AP-VL-2.pptx"
     },
     {
@@ -83,11 +83,11 @@
       "resourceReference": "https://digitaalvlaanderen.wetransfer.com/downloads/f4fc2e8cbc367b294ba505bd61f7978a20220118122319/e139ac"
     },
     {
-      "name": "Presentation webinar 1 - 17 September 2025",
+      "name": "Webinar Presentation 1 - September 17, 2025",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-metadataVoorServices/standaardenregister/presentations/Presentatie%20webinar%20één%20-%2017%20september%202025.pdf"
     },
     {
-      "name": "Presentation webinar 2 - 21 October 2025",
+      "name": "Webinar presentation 2 - October 21, 2025",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-metadataVoorServices/standaardenregister/presentations/Presentatie_webinar_2_OLSO_DCAT-AP3.0.pdf"
     }
   ],

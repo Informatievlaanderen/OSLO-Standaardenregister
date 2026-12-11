@@ -25,15 +25,15 @@
   ],
   "reports": [
     {
-      "name": "Working group session 2 March 2018",
+      "name": "Working Group Session 2 March 2018",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-VlaamseCodex/standaardenregister/reports/Vlaamse Codex - Klankbordgroep sessie 2 maart 2018.pdf"
     },
     {
-      "name": "Working group session 25 September 2018",
+      "name": "Working Group Session 25 September 2018",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-VlaamseCodex/standaardenregister/reports/Verslag (Klankbordgroep) - Implementatie van de Vlaamse Codex - 25-09-2018.pdf"
     },
     {
-      "name": "Webcast 27 November 2018",
+      "name": "Webcast November 27, 2018",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-VlaamseCodex/standaardenregister/reports/Verslag (Webcast) - Implementatie van de Vlaamse Codex - 27-11-2018.pdf"
     }
   ],
@@ -42,7 +42,7 @@
   },
   "presentations": [
     {
-      "name": "Presentation Inspiration Afternoon OSLO (Flemish Codex Liège) - 19 February 2019",
+      "name": "Presentation Inspiration Afternoon OSLO (Flemish Codex Liège) - February 19, 2019",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-VlaamseCodex/standaardenregister/presentations/Inspiratienamiddag 19 Feb 2019.pptx"
     }
   ],

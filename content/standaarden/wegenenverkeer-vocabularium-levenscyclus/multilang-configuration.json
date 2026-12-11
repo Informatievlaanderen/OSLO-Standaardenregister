@@ -1,7 +1,7 @@
 {
   "title": {
     "nl": "wegenenverkeer vocabularium levenscyclus",
-    "en": "road and traffic vocabulary life cycle"
+    "en": "road traffic vocabulary life cycle"
   },
   "category": {
     "nl": "https://data.vlaanderen.be/id/concept/StandaardType/Vocabularium",
@@ -30,7 +30,7 @@
     {
       "name": {
         "nl": "levenscyclus",
-        "en": "Life cycle"
+        "en": "life cycle"
       },
       "resourceReference": "https://wegenenverkeer.data.vlaanderen.be/ns/levenscyclus/"
     }
@@ -39,14 +39,14 @@
     {
       "name": {
         "nl": "master implementatiemodel",
-        "en": "Master implementation model"
+        "en": "Master Implementation Model"
       },
       "resourceReference": "https://wegenenverkeer.data.vlaanderen.be/doc/implementatiemodel/master/"
     },
     {
       "name": {
         "nl": "lijst van alle implementatiemodellen",
-        "en": "List of all deployment models"
+        "en": "List of all implementation models"
       },
       "resourceReference": "https://wegenenverkeer.data.vlaanderen.be"
     }

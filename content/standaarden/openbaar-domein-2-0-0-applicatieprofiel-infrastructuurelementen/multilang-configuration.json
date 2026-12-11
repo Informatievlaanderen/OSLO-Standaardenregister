@@ -30,7 +30,7 @@
     {
       "name": {
         "nl": "Applicatieprofiel Infrastructuurelementen",
-        "en": "Infrastructure Elements Application Profile"
+        "en": "Application profile Infrastructure elements"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/infrastructuurelementen"
     }
@@ -40,21 +40,21 @@
     {
       "name": {
         "nl": "Plenaire publieke werkgroepsessie 8 oktober 2019",
-        "en": "Plenary public working group session 8 October 2019"
+        "en": "Plenary public working group session October 8, 2019"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-openbaardomein/standaardenregister/reports/OSLO Openbaar Domein - Presentatie + verslag WG20191008.pdf"
     },
     {
       "name": {
         "nl": "Diepte-overleg 5 december 2019",
-        "en": "In-depth meeting 5 December 2019"
+        "en": "In-depth discussion December 5, 2019"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-openbaardomein/standaardenregister/reports/OSLO Openbaar Domein - Presentatie + verslag DO20191205.pdf"
     },
     {
       "name": {
         "nl": "Diepte-overleg 20 februari 2020",
-        "en": "In-depth meeting 20 February 2020"
+        "en": "In-depth discussion February 20, 2020"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-openbaardomein/standaardenregister/reports/OSLO Openbaar Domein - Presentatie + verslag DO20200220.pdf"
     }
@@ -66,14 +66,14 @@
     {
       "name": {
         "nl": "Presentatie Kennisdelingsmoment 2 juli 2020",
-        "en": "Presentation Knowledge Sharing Moment 2 July 2020"
+        "en": "Presentation Knowledge Sharing Moment July 2, 2020"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-openbaardomein/standaardenregister/presentations/OSLO Openbaar Domein - Presentatie Kennisdelingsmoment 20200702.pdf"
     },
     {
       "name": {
         "nl": "Webcast Kennisdelingsmoment 2 juli 2020",
-        "en": "Webcast Knowledge Sharing Moment 2 July 2020"
+        "en": "Webcast Knowledge Sharing Moment July 2, 2020"
       },
       "resourceReference": "https://youtu.be/fjf2getDFBo"
     }

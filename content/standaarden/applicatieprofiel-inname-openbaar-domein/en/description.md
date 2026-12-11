@@ -1,2 +1,2 @@
-The application profile has been developed within the GIPOD project as Linked Open Data and allows to make intakes, 
-To draw up and make accessible mobility measures and nuisance in the public domain.
+The application profile was developed within the GIPOD project as Linked Open Data and allows for ingestion,  
+mobility measures and nuisance on the public domain linked and to make accessible.

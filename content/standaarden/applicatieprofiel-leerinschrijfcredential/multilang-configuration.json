@@ -1,7 +1,7 @@
 {
   "title": {
     "nl": "Applicatieprofiel Leerinschrijfcredential",
-    "en": "Application Profile Learning Enrollment Credential"
+    "en": "Application profile Learning enrollment credential"
   },
   "category": {
     "nl": "https://data.vlaanderen.be/id/concept/StandaardType/Applicatieprofiel",
@@ -30,7 +30,7 @@
     {
       "name": {
         "nl": "Applicatieprofiel Leerinschrijfcredential",
-        "en": "Application Profile Learning Enrollment Credential"
+        "en": "Application profile Learning enrollment credential"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/leerinschrijfcredential/"
     }
@@ -46,7 +46,7 @@
     {
       "name": {
         "nl": "Applicatieprofiel Leerprestatiecredential",
-        "en": "Application Profile Learning Performance Credential"
+        "en": "Application profile Learning achievement credential"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/leerprestatiecredential/"
     },
@@ -60,7 +60,7 @@
     {
       "name": {
         "nl": "Applicatieprofiel Leercredential (Archief)",
-        "en": "Learning Credential Application Profile (Archive)"
+        "en": "Application Profile Learning Credential (Archive)"
       },
       "resourceReference": "https://data.test-vlaanderen.be/doc/applicatieprofiel/leercredential/ontwerpstandaard/2023-02-21/"
     }
@@ -76,14 +76,14 @@
     {
       "name": {
         "nl": "Verslag Thematische Werkgroep Studentenattesten 1 - 18/03/2024",
-        "en": "Report Thematic Working Group on Student Certificates 1 - 18/03/2024"
+        "en": "Report of the Thematic Working Group on Student Certificates 1 - 18/03/2024"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-Leercredential/standaardenregister/reports/20240318_ThematicWorkshop1_Report_OSLOStudentenattesten.pdf"
     },
     {
       "name": {
         "nl": "Verslag Thematische Werkgroep Studentenattesten 2 - 16/04/2024",
-        "en": "Report Thematic Working Group on Student Certificates 2 - 16/04/2024"
+        "en": "Report of the Thematic Working Group on Student Certificates 2 - 16/04/2024"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-Leercredential/standaardenregister/reports/20240416_ThematicWorkshop2_Report_OSLOStudentenattesten.pdf"
     }

@@ -1,5 +1,5 @@
 {
-  "title": "Application Profile Contact Preferences",
+  "title": "Application profile Contact preferences",
   "category": "https://data.vlaanderen.be/id/concept/StandaardType/Applicatieprofiel",
   "usage": "https://data.vlaanderen.be/id/concept/StandaardGebruik/Aanbevolen",
   "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/ErkendeStandaard",
@@ -13,7 +13,7 @@
   "publicationDate": "2019-02-07",
   "specificationDocuments": [
     {
-      "name": "Application Profile Contact Preferences",
+      "name": "Application profile Contact preferences",
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/contactvoorkeuren/"
     }
   ],

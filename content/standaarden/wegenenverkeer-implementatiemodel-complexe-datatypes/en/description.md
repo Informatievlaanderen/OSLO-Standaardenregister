@@ -1,1 +1,1 @@
-Provides an overview of the complex data types used in the different vocabularies.
+Provides an overview of the complex data types used in the various vocabularies.

@@ -1,1 +1,1 @@
-Describes the fire control system of tunnels and the associated buildings.
+Describes the fire pipeline system of tunnels and the associated buildings.

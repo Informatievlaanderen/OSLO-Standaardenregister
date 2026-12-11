@@ -39,7 +39,7 @@
     {
       "name": {
         "nl": "Applicatieprofiel Mobiliteit: Intelligente Toegang",
-        "en": "Application profile Mobility: Intelligent access"
+        "en": "Application Profile Mobility: Intelligent Access"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/mobiliteit-intelligente-toegang"
     }
@@ -55,28 +55,28 @@
     {
       "name": {
         "nl": "Verslag business werkgroep - 27 februari 2024",
-        "en": "Report business working group - 27 February 2024"
+        "en": "Report of the business working group - February 27, 2024"
       },
       "resourceReference": "https://github.com/Informatievlaanderen/OSLOthema-citerra/blob/standaardenregister/reports/20240227_BW_Verslag_CoTCiterra.pdf"
     },
     {
       "name": {
         "nl": "Verslag thematische werkgroep 1 - 5 juni 2024",
-        "en": "Report thematic working group 1 - 5 June 2024"
+        "en": "Report of thematic working group 1 - June 5, 2024"
       },
       "resourceReference": "https://github.com/Informatievlaanderen/OSLOthema-citerra/blob/standaardenregister/reports/20240905_ThematischeWerkgroep1_Verslag_OSLOCiterra.pdf"
     },
     {
       "name": {
         "nl": "Verslag thematische werkgroep 2 -  3 oktober 2024",
-        "en": "Report thematic working group 2 - 3 October 2024"
+        "en": "Report of the thematic working group 2 - October 3, 2024"
       },
       "resourceReference": "https://github.com/Informatievlaanderen/OSLOthema-citerra/blob/standaardenregister/reports/20241003_ThematischeWerkgroep2_Verslag_OSLOCiterra.pdf"
     },
     {
       "name": {
         "nl": "Verslag thematische werkgroep 3 -  14 november 2024",
-        "en": "Report thematic working group 3 - 14 November 2024"
+        "en": "Report of thematic working group 3 - November 14, 2024"
       },
       "resourceReference": "https://github.com/Informatievlaanderen/OSLOthema-citerra/blob/standaardenregister/reports/20241114_ThematischeWerkgroep3_Verslag_OSLOCiterra.pdf"
     }
@@ -85,21 +85,21 @@
     {
       "name": {
         "nl": "Presentatie thematische werkgroep 1 - 5 juni 2024",
-        "en": "Presentation thematic working group 1 - 5 June 2024"
+        "en": "Presentation of thematic working group 1 - June 5, 2024"
       },
       "resourceReference": "https://github.com/Informatievlaanderen/OSLOthema-citerra/blob/standaardenregister/presentations/20240905_ThematicWorkshop1_Powerpoint_OSLOCiterra.pptx"
     },
     {
       "name": {
         "nl": "Presentatie thematische werkgroep 2 - 3 oktober 2024",
-        "en": "Presentation thematic working group 2 - 3 October 2024"
+        "en": "Presentation of thematic working group 2 - October 3, 2024"
       },
       "resourceReference": "https://github.com/Informatievlaanderen/OSLOthema-citerra/blob/standaardenregister/presentations/20241003_ThematicWorkshop2_Powerpoint_OSLOCiterra.pptx"
     },
     {
       "name": {
         "nl": "Presentatie thematische werkgroep 3 - 14 november 2024",
-        "en": "Presentation thematic working group 3 - 14 November 2024"
+        "en": "Presentation of thematic working group 3 - November 14, 2024"
       },
       "resourceReference": "https://github.com/Informatievlaanderen/OSLOthema-citerra/blob/standaardenregister/presentations/20241114_ThematicWorkshop3_Powerpoint_OSLOCiterra.pptx"
     }

@@ -31,22 +31,22 @@
   ],
   "documentation": [
     {
-      "name": "Client side NodeJS demo deployment",
+      "name": "Client-side NodeJS demo implementation",
       "resourceReference": "https://github.com/Informatievlaanderen/generic-hypermedia-api-client"
     },
     {
-      "name": "Server side NodeJS demo deployment",
+      "name": "Server-side NodeJS demo implementation",
       "resourceReference": "https://github.com/Informatievlaanderen/generic-hypermedia-api-client-testserver"
     }
   ],
   "reports": [
     {
-      "name": "OSLO Hypermedia Standard - Public Workgroup Session 2018-05-30",
+      "name": "OSLO Hypermedia Standard - Public Working Group Session 2018-05-30",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-GeneriekeHypermediaAPI/standaardenregister/reports/OSLO Hypermedia Standaard - Publieke Werkgroepsessie 1 - 20180530.docx"
     }
   ],
   "charter": {
-    "name": "Working Group Charter - OSLO Generic Hypermedia Standard",
+    "name": "Charter Working Group - OSLO Generic Hypermedia Standard",
     "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-GeneriekeHypermediaAPI/standaardenregister/charter/Werkgroep Charter - OSLO Generic Hypermedia Standard.docx"
   },
   "presentations": [

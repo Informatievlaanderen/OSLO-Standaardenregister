@@ -1,7 +1,7 @@
 {
   "title": {
     "nl": "Applicatieprofiel Contactvoorkeuren",
-    "en": "Application Profile Contact Preferences"
+    "en": "Application profile Contact preferences"
   },
   "category": {
     "nl": "https://data.vlaanderen.be/id/concept/StandaardType/Applicatieprofiel",
@@ -30,7 +30,7 @@
     {
       "name": {
         "nl": "Applicatieprofiel Contactvoorkeuren",
-        "en": "Application Profile Contact Preferences"
+        "en": "Application profile Contact preferences"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/contactvoorkeuren/"
     }

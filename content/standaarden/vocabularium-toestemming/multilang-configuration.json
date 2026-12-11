@@ -1,7 +1,7 @@
 {
   "title": {
     "nl": "Vocabularium Toestemming",
-    "en": "Vocabulary Consent"
+    "en": "Vocabulary Permission"
   },
   "category": {
     "nl": "https://data.vlaanderen.be/id/concept/StandaardType/Vocabularium",
@@ -30,7 +30,7 @@
     {
       "name": {
         "nl": "Vocabularium Toestemming",
-        "en": "Vocabulary Consent"
+        "en": "Vocabulary Permission"
       },
       "resourceReference": "https://data.vlaanderen.be/ns/toestemming"
     }

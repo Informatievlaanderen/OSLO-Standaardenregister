@@ -1,7 +1,7 @@
 {
   "title": {
     "nl": "Applicatieprofiel Openbare Nutsvoorzieningkasten",
-    "en": "Public utility box application profile"
+    "en": "Application profile of public utility cabinets"
   },
   "category": {
     "nl": "https://data.vlaanderen.be/id/concept/StandaardType/Applicatieprofiel",
@@ -30,7 +30,7 @@
     {
       "name": {
         "nl": "Applicatieprofiel Openbare Nutsvoorzieningkasten",
-        "en": "Public utility box application profile"
+        "en": "Application profile of public utility cabinets"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/openbare-nutsvoorzieningkasten/"
     }
@@ -39,7 +39,7 @@
   "charter": {
     "name": {
       "nl": "Charter OSLO Openbare Nutsvoorzieningkasten",
-      "en": "Charter OSLO Public Utility Boxes"
+      "en": "Charter OSLO Public Utility Cabinets"
     },
     "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-SHOK/standaardenregister/charter/Charter_OSLO_SHOK.pdf"
   },
@@ -54,7 +54,7 @@
     {
       "name": {
         "nl": "Verslag Thematische Werkgroep 1 OSLO SHOK",
-        "en": "Report Thematic Working Group 1 OSLO SHOK"
+        "en": "Report of Thematic Working Group 1 OSLO SHOK"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-SHOK/standaardenregister/reports/Verslag Thematische Werkgroep 1 - OSLO SHOK.pdf"
     },
@@ -91,7 +91,7 @@
     {
       "name": {
         "nl": "Presentatie Thematische Werkgroep 2 OSLO SHOK",
-        "en": "Presentation Thematic Working Group 2 OSLO SHOK"
+        "en": "Presentation of Thematic Working Group 2 OSLO SHOK"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-SHOK/standaardenregister/presentations/Presentatie thematische werkgroep 2 OSLO SHOK.pdf"
     },

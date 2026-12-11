@@ -1,7 +1,7 @@
 {
   "title": {
     "nl": "Applicatieprofiel Cultuur- en Jeugdinfrastructuur",
-    "en": "Application profile Culture and Youth Infrastructure"
+    "en": "Application Profile Culture and Youth Infrastructure"
   },
   "category": {
     "nl": "https://data.vlaanderen.be/id/concept/StandaardType/Applicatieprofiel",
@@ -30,7 +30,7 @@
     {
       "name": {
         "nl": "Applicatieprofiel Cultuur- & Jeugdinfrastructuur",
-        "en": "Application profile Culture & Youth Infrastructure"
+        "en": "Application Profile Culture & Youth Infrastructure"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/cultuur-en-jeugd/infrastructuur"
     }
@@ -48,28 +48,28 @@
     {
       "name": {
         "nl": "Verslag Business Werkgroep - 7 december 2021",
-        "en": "Report Business Working Group - 7 December 2021"
+        "en": "Report Business Working Group - December 7, 2021"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-cultuurandjeugdinfrastructuur/standaardenregister/reports/20211207_BusinessWorkshop_MeetingMinutes_OSLOCultuurenJeugdinfrastructuur.docx"
     },
     {
       "name": {
         "nl": "Verslag Thematische Werkgroep I - 26 januari 2022",
-        "en": "Report Thematic Working Group I - 26 January 2022"
+        "en": "Report of Thematic Working Group I - 26 January 2022"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-cultuurandjeugdinfrastructuur/standaardenregister/reports/20220126_ThematicWorkshop1_MeetingMinutes_OSLOCultuurenJeugdinfrastructuur.docx"
     },
     {
       "name": {
         "nl": "Verslag Thematische Werkgroep II - 22 februari 2022",
-        "en": "Report Thematic Working Group II - 22 February 2022"
+        "en": "Report of Thematic Working Group II - 22 February 2022"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-cultuurandjeugdinfrastructuur/standaardenregister/reports/20220222_ThematicWorkshop2_MeetingMinutes_OSLOCultuurenJeugdinfrastructuur.docx"
     },
     {
       "name": {
         "nl": "Verslag Thematische Werkgroep III - 22 maart 2022",
-        "en": "Report Thematic Working Group III - 22 March 2022"
+        "en": "Report Thematic Working Group III - March 22, 2022"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-cultuurandjeugdinfrastructuur/standaardenregister/reports/20220322_MeetingMinutes_ThematicWorkshop3_OSLOCultuurenJeugdInfrastructuur.docx"
     },
@@ -92,14 +92,14 @@
     {
       "name": {
         "nl": "Presentatie Business Werkgroep - 7 december 2021",
-        "en": "Presentation Business Working Group - 7 December 2021"
+        "en": "Business Working Group Presentation - December 7, 2021"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-cultuurandjeugdinfrastructuur/standaardenregister/presentations/20211207 _BusinessWorkshop_Powerpoint_OSLOCultuurenJeugdinfrastructuur.pptx"
     },
     {
       "name": {
         "nl": "Presentatie Thematische Werkgroep I - 26 januari 2022",
-        "en": "Presentation Thematic Working Group I - 26 January 2022"
+        "en": "Presentation of Thematic Working Group I - January 26, 2022"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-cultuurandjeugdinfrastructuur/standaardenregister/presentations/20220126_ThematicWorkshop1_Powerpoint_OSLOCultuurenJeugdinfrastructuur.pptx"
     },
@@ -113,14 +113,14 @@
     {
       "name": {
         "nl": "Presentatie Thematische Werkgroep III - 22 maart 2022",
-        "en": "Presentation Thematic Working Group III - 22 March 2022"
+        "en": "Presentation of Thematic Working Group III - March 22, 2022"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-cultuurandjeugdinfrastructuur/standaardenregister/presentations/20220322_ThematicWorkshop3_Powerpoint_OSLOCultuurenJeugdInfrastructuur.pptx"
     },
     {
       "name": {
         "nl": "Presentatie Thematische Werkgroep IV - 10 mei 2022",
-        "en": "Presentation Thematic Working Group IV - 10 May 2022"
+        "en": "Presentation of Thematic Working Group IV - May 10, 2022"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-cultuurandjeugdinfrastructuur/standaardenregister/presentations/20220510_ThematicWorkshop4_Powerpoint_OSLOCultuurenJeugdInfrastructuur.pptx"
     }

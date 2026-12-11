@@ -19,13 +19,13 @@
   ],
   "documentation": [
     {
-      "name": "Application profile Cultural participation",
+      "name": "Application Profile Cultural Participation",
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/cultuurparticipatie"
     }
   ],
   "reports": [
     {
-      "name": "Report Business Working Group - 16 November 2021",
+      "name": "Report Business Working Group - November 16, 2021",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-DoelgerichtDigitaalTransformeren/standaardenregister/reports/20211116_BusinessWorkshop_MeetingMinutes_OSLODoelgerichtDigitaalTransformeren.docx"
     },
     {
@@ -33,57 +33,57 @@
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-DoelgerichtDigitaalTransformeren/standaardenregister/reports/20211214_ThematicWorkshop1_MeetingMinutes_OSLODoelgerichtDigitaalTransformeren.docx"
     },
     {
-      "name": "Report Thematic Working Group II - 18 January 2022",
+      "name": "Report of Thematic Working Group II - 18 January 2022",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-DoelgerichtDigitaalTransformeren/standaardenregister/reports/20220118_ThematicWorkshop2_MeetingMinutes_OSLODoelgerichtDigitaalTransformeren.docx"
     },
     {
-      "name": "Report Thematic Working Group III - 8 February 2022",
+      "name": "Report of Thematic Working Group III - 8 February 2022",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-DoelgerichtDigitaalTransformeren/standaardenregister/reports/20220208_ThematicWorkshop3_MeetingMinutes_OSLODoelgerichtDigitaalTransformeren.docx"
     },
     {
-      "name": "Report Thematic Working Group IV - 8 March 2022",
+      "name": "Report Thematic Working Group IV - March 8, 2022",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-DoelgerichtDigitaalTransformeren/standaardenregister/reports/20220308_ThematicWorkshop4_MeetingMinutes_OSLODoelgerichtDigitaalTransformeren.docx"
     },
     {
-      "name": "Report Thematic Working Group V - 29 March 2022",
+      "name": "Report of Thematic Working Group V - 29 March 2022",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-DoelgerichtDigitaalTransformeren/standaardenregister/reports/20220329_ThematicWorkshop5_MeetingMinutes_OSLODoelgerichtDigitaalTransformeren.docx"
     },
     {
-      "name": "Report Thematic Working Group VI - 6 February 2023",
+      "name": "Report of Thematic Working Group VI - 6 February 2023",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-DoelgerichtDigitaalTransformeren/standaardenregister/reports/20230206_ThematicWorkshop6_MeetingMinutes_OSLODoelgerichtDigitaalTransformeren.docx"
     }
   ],
   "charter": {
-    "name": "Working Group Charter Targeted Digital Transformation",
+    "name": "Charter Working Group Purposeful Digital Transformation",
     "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-DoelgerichtDigitaalTransformeren/standaardenregister/charter/Werkgroep Charter OSLO Doelgericht Digitaal Transformeren.docx"
   },
   "presentations": [
     {
-      "name": "Presentation Business Working Group - 16 November 2021",
+      "name": "Business Working Group Presentation - November 16, 2021",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-DoelgerichtDigitaalTransformeren/standaardenregister/presentations/20211116_BusinessWorkshop_Powerpoint_OSLODoelgerichtDigitaalTransformeren.pptx"
     },
     {
-      "name": "Presentation Thematic Working Group I - 14 December 2021",
+      "name": "Presentation Thematic Working Group I - December 14, 2021",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-DoelgerichtDigitaalTransformeren/standaardenregister/presentations/20211214_ThematicWorkshop1_Powerpoint_OSLODoelgerichtDigitaalTransformeren.pptx"
     },
     {
-      "name": "Presentation Thematic Working Group II - 18 January 2022",
+      "name": "Presentation Thematic Working Group II - January 18, 2022",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-DoelgerichtDigitaalTransformeren/standaardenregister/presentations/20220118_ThematicWorkshop2_Powerpoint_OSLODoelgerichtDigitaalTransformeren.pptx"
     },
     {
-      "name": "Presentation Thematic Working Group III - 8 February 2022",
+      "name": "Presentation Thematic Working Group III - February 8, 2022",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-DoelgerichtDigitaalTransformeren/standaardenregister/presentations/20220208_ThematicWorkshop3_Powerpoint_OSLODoelgerichtDigitaalTransformeren.pptx"
     },
     {
-      "name": "Presentation Thematic Working Group IV - 8 March 2022",
+      "name": "Presentation Thematic Working Group IV - March 8, 2022",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-DoelgerichtDigitaalTransformeren/standaardenregister/presentations/20220308_ThematicWorkshop4_Powerpoint_OSLODoelgerichtDigitaalTransformeren.pptx"
     },
     {
-      "name": "Presentation Thematic Working Group V - 29 March 2022",
+      "name": "Presentation Thematic Working Group V - March 29, 2022",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-DoelgerichtDigitaalTransformeren/standaardenregister/presentations/20220328_ThematicWorkshop5_Powerpoint_OSLODoelgerichtDigitaalTransformeren.pptx"
     },
     {
-      "name": "Presentation Thematic Working Group VI - 6 February 2023",
+      "name": "Presentation Thematic Working Group VI - February 6, 2023",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-DoelgerichtDigitaalTransformeren/standaardenregister/presentations/20230206_ThematicWorkshop6_Powerpoint_OSLODoelgerichtDigitaalTransformeren.pptx"
     }
   ],

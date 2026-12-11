@@ -1,5 +1,5 @@
 {
-  "title": "Noise Notifications and Measurement Deployment Model",
+  "title": "Implementation model Sound notifications and measurements",
   "category": "https://data.vlaanderen.be/id/concept/StandaardType/Implementatiemodel",
   "usage": "https://data.vlaanderen.be/id/concept/StandaardGebruik/Aanbevolen",
   "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/KandidaatStandaard",
@@ -13,7 +13,7 @@
   "descriptionFileName": "NDNN-description.md",
   "specificationDocuments": [
     {
-      "name": "Implementation model Nudging Down Night Noise",
+      "name": "Nudging Down Night Noise Implementation Model",
       "resourceReference": "https://data.vlaanderen.be/doc/implementatiemodel/geluidsmeldingen-en-geluidsmetingen/"
     }
   ],
@@ -24,33 +24,33 @@
   },
   "reports": [
     {
-      "name": "Report Business Working Group - 5 March 2026",
+      "name": "Report Business Working Group - March 5, 2026",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-NDNN/standaardenregister/reports/Verslag%20Nuding%20Down%20Night%20Noise%20business%20werkgroep%2005-03-2026%20(1).pdf"
     },
     {
-      "name": "Report Thematic Working Group 1 - 2 April 2026",
+      "name": "Report of Thematic Working Group 1 - April 2, 2026",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-NDNN/standaardenregister/reports/Verslag%20TW1%20OSLO%20NDNN%2014-04%20.pdf"
     },
     {
-      "name": "Report Thematic Working Group 2 - 6 May 2026",
+      "name": "Report Thematic Working Group 2 - May 6, 2026",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-NDNN/standaardenregister/reports/Verslag%20TW2%20OSLO%20NDNN%2006.05.2026%20.pdf"
     }
   ],
   "presentations": [
     {
-      "name": "Presentation Business Working Group - 5 March 2026",
+      "name": "Business Working Group Presentation - March 5, 2026",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-NDNN/standaardenregister/presentations/Presentatie%20Business%20Werkgroep%20NDNN%2005-03-2026.pdf"
     },
     {
-      "name": "Presentation Thematic Working Group - 2 April 2026",
+      "name": "Presentation of the Thematic Working Group - April 2, 2026",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-NDNN/standaardenregister/presentations/Presentatie%20Thematische%20werkgroep%201%20NDNN%2002-04-2026.pdf"
     },
     {
-      "name": "Presentation Thematic Working Group 2 - 5 May 2026",
+      "name": "Presentation Thematic Working Group 2 - May 5, 2026",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-NDNN/standaardenregister/presentations/Presentatie%20NDNN%20Thematische%20werkgroep%202.pdf"
     },
     {
-      "name": "Presentation Thematic Working Group 3 - 12 June 2026",
+      "name": "Presentation Thematic Working Group 3 - June 12, 2026",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-NDNN/standaardenregister/presentations/Presentatie%20NDNN%20Thematische%20werkgroep%203.pdf"
     }
   ],
@@ -61,11 +61,11 @@
       "resourceReference": "https://data.vlaanderen.be/standaarden/oslo-ssn-sosa-vl"
     },
     {
-      "name": "OSLO Notification",
+      "name": "OSLO Message",
       "resourceReference": "https://data.vlaanderen.be/ns/melding/"
     },
     {
-      "name": "OSLO Traffic Reports",
+      "name": "OSLO Traffic Alerts",
       "resourceReference": "https://data.vlaanderen.be/doc/implementatiemodel/verkeersmeldingen/"
     },
     {
@@ -73,7 +73,7 @@
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/omgevingsvergunning/"
     },
     {
-      "name": "OSLO File",
+      "name": "OSLO file",
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/dossier/"
     },
     {

@@ -1,7 +1,7 @@
 {
   "title": {
     "nl": "wegenenverkeer vocabularium onderdeel",
-    "en": "Road and traffic vocabulary part"
+    "en": "road traffic vocabulary part"
   },
   "category": {
     "nl": "https://data.vlaanderen.be/id/concept/StandaardType/Vocabularium",
@@ -30,7 +30,7 @@
     {
       "name": {
         "nl": "onderdeel",
-        "en": "Part"
+        "en": "part"
       },
       "resourceReference": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel/"
     }

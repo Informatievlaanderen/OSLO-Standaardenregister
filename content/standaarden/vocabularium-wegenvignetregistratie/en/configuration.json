@@ -1,5 +1,5 @@
 {
-  "title": "Vocabulary road vignette registration",
+  "title": "Road vignette registration vocabulary",
   "category": "https://data.vlaanderen.be/id/concept/StandaardType/Vocabularium",
   "usage": "https://data.vlaanderen.be/id/concept/StandaardGebruik/Aanbevolen",
   "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/ZonderStatus",
@@ -10,10 +10,10 @@
       "resourceReference": "https://data.vlaanderen.be/id/organisatie/OVO002949"
     }
   ],
-  "publicationDate": "2026-10-09",
+  "publicationDate": "2026-12-01",
   "specificationDocuments": [
     {
-      "name": "Vocabulary road vignette registration",
+      "name": "Road vignette registration vocabulary",
       "resourceReference": "https://implementatie.data.vlaanderen.be/ns/magda/wegenvignetregistratie"
     }
   ],
@@ -28,15 +28,15 @@
       "resourceReference": "https://implementatie.data.vlaanderen.be/doc/implementatiemodel/magda/wegenvignetregistratie"
     },
     {
-      "name": "Implementation model MAGDA vehicle registration",
+      "name": "Implementation model MAGDA Vehicle Registration",
       "resourceReference": "https://implementatie.data.vlaanderen.be/doc/implementatiemodel/magda/voertuigregistratie"
     },
     {
-      "name": "Vocabulary OSLO Vehicle Registration",
+      "name": "OSLO Vehicle Registration Vocabulary",
       "resourceReference": "https://data.vlaanderen.be/ns/voertuigregistratie"
     },
     {
-      "name": "Vocabulary OSLO Generic",
+      "name": "OSLO Vocabulary Generic",
       "resourceReference": "https://data.vlaanderen.be/ns/generiek"
     },
     {

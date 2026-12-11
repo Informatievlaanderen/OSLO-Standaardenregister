@@ -1,6 +1,6 @@
-This OSLO programme focuses on assistance and services to detainees and the questions that can be asked about this. 
-It is important to have information about the various activities and 
-the prisons and detention houses where they take place. 
-How these activities are achieved is also important. 
-To this end, we also keep information about which organizations organize the activities and 
-what funding these organisations receive.
+This OSLO program focuses on providing assistance and services to detainees and addressing the questions that may arise in this context.  
+Information about the various activities and 
+the prisons and detention centers where these take place.  
+How these activities are organized is also important.  
+For this, we also keep information about which organizations organize the activities and 
+what funding these organizations receive.

@@ -1,1 +1,1 @@
-The purpose of this process is to standardize the information with regard to Traffic measurements.
+The purpose of this process is to standardize the information related to Traffic Measurements.

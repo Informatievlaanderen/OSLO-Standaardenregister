@@ -1,7 +1,7 @@
 {
   "title": {
     "nl": "Applicatieprofiel Inname openbaar domein",
-    "en": "Application profile Occupation of public domain"
+    "en": "Application profile Public domain occupation"
   },
   "category": {
     "nl": "https://data.vlaanderen.be/id/concept/StandaardType/Applicatieprofiel",
@@ -30,7 +30,7 @@
     {
       "name": {
         "nl": "Applicatieprofiel Inname openbaar domein",
-        "en": "Application profile Occupation of public domain"
+        "en": "Application profile Public domain occupation"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/inname-openbaar-domein/"
     }
@@ -40,21 +40,21 @@
     {
       "name": {
         "nl": "Verslag semantische werkgroep 1 Inname openbaar domein - 22 mei 2018",
-        "en": "Report semantic working group 1 Occupation of public domain - 22 May 2018"
+        "en": "Report of semantic working group 1 Occupation of public domain - May 22, 2018"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-innameOpenbaarDomein/standaardenregister/reports/LBLOD_MOB_GIPOD_Workshop1_20180522_v20180522.docx.pdf"
     },
     {
       "name": {
         "nl": "Verslag semantische werkgroep 2 Inname openbaar domein - 5 juni 2018",
-        "en": "Report semantic working group 2 Occupation of public domain - 5 June 2018"
+        "en": "Report of semantic working group 2 Occupation of public domain - June 5, 2018"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-innameOpenbaarDomein/standaardenregister/reports/GIPOD_Workshop2_Semantiek_20180605_v20180605.docx.pdf"
     },
     {
       "name": {
         "nl": "Verslag semantische werkgroep 3 Inname openbaar domein - 19 juni 2018",
-        "en": "Report semantic working group 3 Occupation of public domain - 19 June 2018"
+        "en": "Report of semantic working group 3 Occupation of public domain - June 19, 2018"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-innameOpenbaarDomein/standaardenregister/reports/Project LBLOD - GIPOD Workshop 3 - Semantiek.pdf"
     }
@@ -66,21 +66,21 @@
     {
       "name": {
         "nl": "Presentatie semantische werkgroep 1 - 22 mei 2018",
-        "en": "Presentation semantic working group 1 - 22 May 2018"
+        "en": "Presentation semantic working group 1 - May 22, 2018"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-innameOpenbaarDomein/standaardenregister/presentations/GIPOD WS 1.pdf"
     },
     {
       "name": {
         "nl": "Presentatie semantische werkgroep 2 - 5 juni 2018",
-        "en": "Presentation semantic working group 2 - 5 June 2018"
+        "en": "Presentation semantic working group 2 - June 5, 2018"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-innameOpenbaarDomein/standaardenregister/presentations/GIPOD WS 2.pdf"
     },
     {
       "name": {
         "nl": "Presentatie semantische werkgroep 3 - 19 juni 2018",
-        "en": "Presentation semantic working group 3 - 19 June 2018"
+        "en": "Presentation of semantic working group 3 - June 19, 2018"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-innameOpenbaarDomein/standaardenregister/presentations/GIPOD WS 3.pdf"
     }

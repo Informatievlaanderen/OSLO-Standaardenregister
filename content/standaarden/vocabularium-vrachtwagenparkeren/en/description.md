@@ -1,2 +1,2 @@
-Within this OSLO Truck Parking process, the intention is to draw up an application profile that will provide the basis to facilitate a general approach to offering, reserving and parking trucks.
-This standard is built up on the basis of international standards and enriched with its own specialized terms.
+Within this OSLO Truck Parking program, the intention is to develop an application profile that will provide the basis for facilitating a general approach regarding the offering, reservation, and parking of trucks. 
+Based on international standards, this standard is developed and enriched with its own specialized terms.

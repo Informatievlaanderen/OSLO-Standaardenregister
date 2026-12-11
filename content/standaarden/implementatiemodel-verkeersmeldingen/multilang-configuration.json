@@ -1,7 +1,7 @@
 {
   "title": {
     "nl": "Implementatiemodel Verkeersmeldingen",
-    "en": "Traffic Notification Deployment Model"
+    "en": "Traffic Alerts Implementation Model"
   },
   "category": {
     "nl": "https://data.vlaanderen.be/id/concept/StandaardType/Implementatiemodel",
@@ -30,7 +30,7 @@
     {
       "name": {
         "nl": "Implementatiemodel Verkeersmeldingen",
-        "en": "Traffic Notification Deployment Model"
+        "en": "Traffic Alerts Implementation Model"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/implementatiemodel/verkeersmeldingen/"
     }
@@ -40,7 +40,7 @@
     {
       "name": {
         "nl": "Charter Verkeersmeldingen",
-        "en": "Charter Traffic Reports"
+        "en": "Charter Traffic Alerts"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-SmartInnovationFactory/standaardenregister/charter/Charter_OSLO_SIF.pdf"
     }
@@ -49,7 +49,7 @@
     {
       "name": {
         "nl": "Verslag Business Werkgroep - 25 maart 2025",
-        "en": "Report Business Working Group - 25 March 2025"
+        "en": "Report Business Working Group - March 25, 2025"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-SmartInnovationFactory/standaardenregister/reports/Verslag%20BW%20OSLO%20SIF.pdf"
     },
@@ -63,14 +63,14 @@
     {
       "name": {
         "nl": "Verslag Thematische Werkgroep 2 - 10 juni 2025",
-        "en": "Report Thematic Working Group 2 - 10 June 2025"
+        "en": "Report of Thematic Working Group 2 - 10 June 2025"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-SmartInnovationFactory/standaardenregister/reports/20250610_OSLOSIF_VerslagThematischeWerkgroep2.pdf"
     },
     {
       "name": {
         "nl": "Verslag Thematische Werkgroep 3 - 24 juni 2025",
-        "en": "Report Thematic Working Group 3 - 24 June 2025"
+        "en": "Report of Thematic Working Group 3 - 24 June 2025"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-SmartInnovationFactory/standaardenregister/reports/20250624_OSLOVerkeersmeldingen_VerslagThematischeWerkgroep3.pdf"
     }
@@ -79,28 +79,28 @@
     {
       "name": {
         "nl": "Presentatie Business Werkgroep -  25 maart 2025",
-        "en": "Presentation Business Working Group - 25 March 2025"
+        "en": "Business Working Group Presentation - March 25, 2025"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-SmartInnovationFactory/standaardenregister/presentations/BW%20Presentatie%20SIF.pdf"
     },
     {
       "name": {
         "nl": "Presentatie Thematische Werkgroep 1 - 29 april 2025",
-        "en": "Presentation Thematic Working Group 1 - 29 April 2025"
+        "en": "Presentation Thematic Working Group 1 - April 29, 2025"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-SmartInnovationFactory/standaardenregister/presentations/20250429_OSLOSIF_PresentatieThematischeWerkgroep1.pdf"
     },
     {
       "name": {
         "nl": "Presentatie Thematische Werkgroep 2 - 10 juni 2025",
-        "en": "Presentation Thematic Working Group 2 - 10 June 2025"
+        "en": "Presentation Thematic Working Group 2 - June 10, 2025"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-SmartInnovationFactory/standaardenregister/presentations/20250610_OSLOSIF_PresentatieThematischeWerkgroep2.pdf"
     },
     {
       "name": {
         "nl": "Presentatie Thematische Werkgroep 3 - 24 juni 2025",
-        "en": "Presentation Thematic Working Group 3 - 24 June 2025"
+        "en": "Presentation Thematic Working Group 3 - June 24, 2025"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-SmartInnovationFactory/standaardenregister/presentations/20250624_OSLOSIF_PresentatieThematischeWerkgroep3.pdf"
     }
@@ -117,7 +117,7 @@
   },
   "functionalScope": {
     "nl": "Uniform modelleren en uitwisselen van verkeersmeldingen en -metingen met de klasse Observatie als centrale schakel (over verkeersobjecten, situaties en mobiliteitshinder).",
-    "en": "Uniform modelling and exchange of traffic reports and measurements with the Observation class as the central link (about traffic objects, situations and mobility nuisance)."
+    "en": "Uniform modeling and exchange of traffic reports and measurements with the Observation class as the central link (about traffic objects, situations, and mobility nuisance)."
   },
   "repository": "OSLOthema-SmartInnovationFactory"
 }

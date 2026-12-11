@@ -37,70 +37,70 @@
     {
       "name": {
         "nl": "Uitbreiding Gebied",
-        "en": "Expansion Area"
+        "en": "Expansion of the area"
       },
       "resourceReference": "https://data.vlaanderen.be/ns/openbaardomein/gebied"
     },
     {
       "name": {
         "nl": "Uitbreiding Infrastructuur",
-        "en": "Expansion of infrastructure"
+        "en": "Infrastructure expansion"
       },
       "resourceReference": "https://data.vlaanderen.be/ns/openbaardomein/infrastructuur"
     },
     {
       "name": {
         "nl": "Uitbreiding Vegetatie",
-        "en": "Expansion of vegetation"
+        "en": "Vegetation expansion"
       },
       "resourceReference": "https://data.vlaanderen.be/ns/openbaardomein/vegetatie"
     },
     {
       "name": {
         "nl": "Uitbreiding Terreindeel",
-        "en": "Expansion of the site"
+        "en": "Expansion of the site section"
       },
       "resourceReference": "https://data.vlaanderen.be/ns/openbaardomein/terreindeel"
     },
     {
       "name": {
         "nl": "Uitbreiding Begroeid Voorkomen",
-        "en": "Expansion of vegetated appearance"
+        "en": "Prevent expansion of vegetation"
       },
       "resourceReference": "https://data.vlaanderen.be/ns/openbaardomein/begroeidvoorkomen"
     },
     {
       "name": {
         "nl": "Uitbreiding Onbegroeid Voorkomen",
-        "en": "Expansion of unvegetated occurrence"
+        "en": "Expansion of vegetation prevention"
       },
       "resourceReference": "https://data.vlaanderen.be/ns/openbaardomein/onbegroeidvoorkomen"
     },
     {
       "name": {
         "nl": "Uitbreiding Waterdeel",
-        "en": "Expansion of the water section"
+        "en": "Expansion of Watercourse"
       },
       "resourceReference": "https://data.vlaanderen.be/ns/openbaardomein/waterdeel"
     },
     {
       "name": {
         "nl": "Uitbreiding Watervoorkomen",
-        "en": "Expansion of water prevention"
+        "en": "Expansion of water resources"
       },
       "resourceReference": "https://data.vlaanderen.be/ns/openbaardomein/watervoorkomen"
     },
     {
       "name": {
         "nl": "Uitbreiding Begraafplaats",
-        "en": "Expansion of the cemetery"
+        "en": "Cemetery Expansion"
       },
       "resourceReference": "https://data.vlaanderen.be/ns/openbaardomein/begraafplaats"
     },
     {
       "name": {
         "nl": "Basisprofiel Openbaar Domein",
-        "en": "Public Domain Master Profile"
+        "en": "Basic Public Domain Profile"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/openbaar-domein"
     },
@@ -114,7 +114,7 @@
     {
       "name": {
         "nl": "Applicatieprofiel Infrastructuurelementen",
-        "en": "Infrastructure Elements Application Profile"
+        "en": "Application profile Infrastructure elements"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/infrastructuurelementen"
     },
@@ -128,49 +128,49 @@
     {
       "name": {
         "nl": "Applicatieprofiel Terreindelen",
-        "en": "Application profile for parts of the site"
+        "en": "Application profile Terrain Shares"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/terreindelen"
     },
     {
       "name": {
         "nl": "Applicatieprofiel Begroeid Voorkomen",
-        "en": "Application profile Appearance of vegetation"
+        "en": "Application profile Preventing vegetation"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/begroeid-voorkomen"
     },
     {
       "name": {
         "nl": "Applicatieprofiel Onbegroeid Voorkomen",
-        "en": "Application profile Bare vegetation"
+        "en": "Application profile Prevent vegetation"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/onbegroeid-voorkomen"
     },
     {
       "name": {
         "nl": "Applicatieprofiel Waterdelen",
-        "en": "Application profile Water parts"
+        "en": "Application profile Waterparts"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/waterdelen"
     },
     {
       "name": {
         "nl": "Applicatieprofiel Watervoorkomen",
-        "en": "Application profile Water occurrence"
+        "en": "Application profile Water prevention"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/watervoorkomen"
     },
     {
       "name": {
         "nl": "Applicatieprofiel Begraafplaatsen",
-        "en": "Application Profile Cemeteries"
+        "en": "Cemetery Application Profile"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/begraafplaatsen"
     },
     {
       "name": {
         "nl": "Applicatieprofiel Begraafplaatsenbeheer",
-        "en": "Application profile Cemetery management"
+        "en": "Cemetery Management Application Profile"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/begraafplaatsenbeheer"
     }
@@ -180,21 +180,21 @@
     {
       "name": {
         "nl": "Plenaire publieke werkgroepsessie 8 oktober 2019",
-        "en": "Plenary public working group session 8 October 2019"
+        "en": "Plenary public working group session October 8, 2019"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-openbaardomein/standaardenregister/reports/OSLO Openbaar Domein - Presentatie + verslag WG20191008.pdf"
     },
     {
       "name": {
         "nl": "Diepte-overleg 5 december 2019",
-        "en": "In-depth meeting 5 December 2019"
+        "en": "In-depth discussion December 5, 2019"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-openbaardomein/standaardenregister/reports/OSLO Openbaar Domein - Presentatie + verslag DO20191205.pdf"
     },
     {
       "name": {
         "nl": "Diepte-overleg 20 februari 2020",
-        "en": "In-depth meeting 20 February 2020"
+        "en": "In-depth discussion February 20, 2020"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-openbaardomein/standaardenregister/reports/OSLO Openbaar Domein - Presentatie + verslag DO20200220.pdf"
     }
@@ -206,14 +206,14 @@
     {
       "name": {
         "nl": "Presentatie Kennisdelingsmoment 2 juli 2020",
-        "en": "Presentation Knowledge Sharing Moment 2 July 2020"
+        "en": "Presentation Knowledge Sharing Moment July 2, 2020"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-openbaardomein/standaardenregister/presentations/OSLO Openbaar Domein - Presentatie Kennisdelingsmoment 20200702.pdf"
     },
     {
       "name": {
         "nl": "Webcast Kennisdelingsmoment 2 juli 2020",
-        "en": "Webcast Knowledge Sharing Moment 2 July 2020"
+        "en": "Webcast Knowledge Sharing Moment July 2, 2020"
       },
       "resourceReference": "https://youtu.be/fjf2getDFBo"
     }

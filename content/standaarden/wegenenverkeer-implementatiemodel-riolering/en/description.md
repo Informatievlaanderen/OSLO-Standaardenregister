@@ -1,1 +1,1 @@
-Gives an overview of the objects associated with sewerage as specified in chapters 7 and 9 of Standard Specifications 250.
+Provides an overview of the objects related to sewer systems as specified in chapters 7 and 9 of Standard Specifications 250.

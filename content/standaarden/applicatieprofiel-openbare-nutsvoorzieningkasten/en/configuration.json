@@ -1,5 +1,5 @@
 {
-  "title": "Public utility box application profile",
+  "title": "Application profile of public utility cabinets",
   "category": "https://data.vlaanderen.be/id/concept/StandaardType/Applicatieprofiel",
   "usage": "https://data.vlaanderen.be/id/concept/StandaardGebruik/Aanbevolen",
   "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/ErkendeStandaard",
@@ -13,13 +13,13 @@
   "descriptionFileName": "shok-description.md",
   "specificationDocuments": [
     {
-      "name": "Public utility box application profile",
+      "name": "Application profile of public utility cabinets",
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/openbare-nutsvoorzieningkasten/"
     }
   ],
   "documentation": [],
   "charter": {
-    "name": "Charter OSLO Public Utility Boxes",
+    "name": "Charter OSLO Public Utility Cabinets",
     "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-SHOK/standaardenregister/charter/Charter_OSLO_SHOK.pdf"
   },
   "reports": [
@@ -28,7 +28,7 @@
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-SHOK/standaardenregister/reports/Verslag Business werkgroep OSLO SHOK.pdf"
     },
     {
-      "name": "Report Thematic Working Group 1 OSLO SHOK",
+      "name": "Report of Thematic Working Group 1 OSLO SHOK",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-SHOK/standaardenregister/reports/Verslag Thematische Werkgroep 1 - OSLO SHOK.pdf"
     },
     {
@@ -50,7 +50,7 @@
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-SHOK/standaardenregister/presentations/Presentatie thematische werkgroep 1 - OSLO SHOK.pdf"
     },
     {
-      "name": "Presentation Thematic Working Group 2 OSLO SHOK",
+      "name": "Presentation of Thematic Working Group 2 OSLO SHOK",
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-SHOK/standaardenregister/presentations/Presentatie thematische werkgroep 2 OSLO SHOK.pdf"
     },
     {

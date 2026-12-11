@@ -1,7 +1,7 @@
 {
   "title": {
     "nl": "OSLO Voorwaarden Dienstverlening",
-    "en": "OSLO Terms and Conditions Services"
+    "en": "OSLO Terms of Service"
   },
   "category": {
     "nl": "https://data.vlaanderen.be/id/concept/StandaardType/Applicatieprofiel",
@@ -30,7 +30,7 @@
     {
       "name": {
         "nl": "Applicatieprofiel Voorwaarden Dienstverlening",
-        "en": "Application profile Terms and Conditions of Services"
+        "en": "Application profile Terms of Service"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/voorwaarden-dienstverlening/"
     }
@@ -40,35 +40,35 @@
     {
       "name": {
         "nl": "Verslag business werkgroep - 6 april 2023",
-        "en": "Report business working group - 6 April 2023"
+        "en": "Report of the business working group - April 6, 2023"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-voorwaarden-dienstverlening/standaardenregister/reports/Verslag Business Workshop Voorwaarden Dienstverlening.pdf"
     },
     {
       "name": {
         "nl": "Verslag thematische werkgroep 1 - 4 mei 2023",
-        "en": "Report thematic working group 1 - 4 May 2023"
+        "en": "Report of thematic working group 1 - May 4, 2023"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-voorwaarden-dienstverlening/standaardenregister/reports/Verslag OSLO voorwaarden dienstverlening - thematische werkgroep 1.pdf"
     },
     {
       "name": {
         "nl": "Verslag thematische werkgroep 2 - 15 juni 2023",
-        "en": "Report thematic working group 2 - 15 June 2023"
+        "en": "Report of thematic working group 2 - June 15, 2023"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-voorwaarden-dienstverlening/standaardenregister/reports/Verslag OSLO voorwaarden dienstverlening - thematische werkgroep 2.pdf"
     },
     {
       "name": {
         "nl": "Verslag thematische werkgroep 3 - 27 juli 2023",
-        "en": "Report thematic working group 3 - 27 July 2023"
+        "en": "Report of thematic working group 3 - July 27, 2023"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-voorwaarden-dienstverlening/standaardenregister/reports/Verslag OSLO voorwaarden dienstverlening - thematische werkgroep 3.pdf"
     },
     {
       "name": {
         "nl": "Verslag thematische werkgroep 4 - 13 oktober 2023",
-        "en": "Report thematic working group 4 - 13 October 2023"
+        "en": "Report of thematic working group 4 - October 13, 2023"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-voorwaarden-dienstverlening/standaardenregister/reports/Verslag OSLO voorwaarden dienstverlening - thematische werkgroep 4.pdf"
     }
@@ -84,35 +84,35 @@
     {
       "name": {
         "nl": "Presentatie business werkgroep - 6 april 2023",
-        "en": "Presentation business working group - 6 April 2023"
+        "en": "Business working group presentation - April 6, 2023"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-voorwaarden-dienstverlening/standaardenregister/presentations/Business Werkgroep presentatie - Voorwaarden Dienstverlening.pdf"
     },
     {
       "name": {
         "nl": "Presentatie thematische werkgroep 1 - 4 mei 2023",
-        "en": "Presentation thematic working group 1 - 4 May 2023"
+        "en": "Presentation of thematic working group 1 - May 4, 2023"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-voorwaarden-dienstverlening/standaardenregister/presentations/Presentatie eerste thematische werkgroep - Voorwaarden Dienstverlening-  4 mei 2023.pdf"
     },
     {
       "name": {
         "nl": "Presentatie thematische werkgroep 2 - 15 juni 2023",
-        "en": "Presentation thematic working group 2 - 15 June 2023"
+        "en": "Presentation of thematic working group 2 - June 15, 2023"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-voorwaarden-dienstverlening/standaardenregister/presentations/Presentatie tweede thematische werkgroep - Voorwaarden Dienstverlening- 15 juni 2023.pdf"
     },
     {
       "name": {
         "nl": "Presentatie thematische werkgroep 3 - 27 juli 2023",
-        "en": "Presentation thematic working group 3 - 27 July 2023"
+        "en": "Presentation of thematic working group 3 - July 27, 2023"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-voorwaarden-dienstverlening/standaardenregister/presentations/Presentatie derde thematische werkgroep - Voorwaarden Dienstverlening- 27 juli 2023.pptx (1).pdf"
     },
     {
       "name": {
         "nl": "Presentatie thematische werkgroep 4 - 13 oktober 2023",
-        "en": "Presentation thematic working group 4 - 13 October 2023"
+        "en": "Presentation of thematic working group 4 - October 13, 2023"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-voorwaarden-dienstverlening/standaardenregister/presentations/Presentatie vierde thematische werkgroep - Voorwaarden Dienstverlening-13oktober  2023.pdf"
     }

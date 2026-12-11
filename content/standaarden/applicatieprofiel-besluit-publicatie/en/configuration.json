@@ -1,5 +1,5 @@
 {
-  "title": "Application profile Publication Decision",
+  "title": "Application profile decision publication",
   "category": "https://data.vlaanderen.be/id/concept/StandaardType/Applicatieprofiel",
   "usage": "https://data.vlaanderen.be/id/concept/StandaardGebruik/Verplicht",
   "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/ErkendeStandaard",
@@ -13,7 +13,7 @@
   "publicationDate": "2018-07-20",
   "specificationDocuments": [
     {
-      "name": "Decree on the publication of the AP",
+      "name": "Decision on AP publication",
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/besluit-publicatie/"
     }
   ],
@@ -33,7 +33,7 @@
       "resourceReference": "https://lokaalbestuur.vlaanderen.be/sites/default/files/public/in_de_kijker/lblod/LBLOD_ProcesGeneriekWS2_verslag.pdf"
     },
     {
-      "name": "Report Process Workshop 3 Generics and Mandates (PDF)",
+      "name": "Report of Process Workshop 3 Generic and Mandates (PDF)",
       "resourceReference": "https://lokaalbestuur.vlaanderen.be/sites/default/files/public/in_de_kijker/lblod/LBLOD_WS3_procesGeneriekMandaten_verslag.pdf"
     }
   ],
@@ -42,7 +42,7 @@
   },
   "presentations": [
     {
-      "name": "Webinar Decision",
+      "name": "Webinar Conclusion",
       "resourceReference": "https://www.youtube.com/watch?v=A7YDqh36hzY"
     }
   ],

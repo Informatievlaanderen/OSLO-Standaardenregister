@@ -39,7 +39,7 @@
     {
       "name": {
         "nl": "Applicatieprofiel Mobiliteitsbudget",
-        "en": "Application profile Mobility budget"
+        "en": "Application Profile Mobility Budget"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/mobiliteitsbudget/"
     }
@@ -48,14 +48,14 @@
     {
       "name": {
         "nl": "Verslag business werkgroep - 7 december 2022 ",
-        "en": "Report business working group - 7 December 2022 "
+        "en": "Report of the business working group - December 7, 2022"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-moBurgers/standaardenregister/reports/Verslag Business Workshop Mobiliteitsbudget.docx.pdf"
     },
     {
       "name": {
         "nl": "Verslag Thematische Werkgroep 1 - 11 januari 2023",
-        "en": "Report Thematic Working Group 1 - 11 January 2023"
+        "en": "Report Thematic Working Group 1 - January 11, 2023"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-moBurgers/standaardenregister/reports/11012023_OSLO Mobiliteitsbudget_Thematische Werkgroep 1_Verslag.pdf"
     },
@@ -70,7 +70,7 @@
   "charter": {
     "name": {
       "nl": "Charter Mobiliteitsbudget",
-      "en": "Charter Mobility Budget"
+      "en": "Mobility Budget Charter"
     },
     "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-moBurgers/standaardenregister/charter/charter-OSLO-Mobiliteitsbudget.pdf"
   },
@@ -78,21 +78,21 @@
     {
       "name": {
         "nl": "Presentatie business werkgroep - 7 december 2022",
-        "en": "Presentation business working group - 7 December 2022"
+        "en": "Business working group presentation - December 7, 2022"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-moBurgers/standaardenregister/presentations/07122022-Business Werkgroep presentatie - MOBURGER.pptx.pdf"
     },
     {
       "name": {
         "nl": "Presentatie thematische werkgroep 1 - 11 januari 2023 ",
-        "en": "Presentation thematic working group 1 - 11 January 2023 "
+        "en": "Presentation of thematic working group 1 - January 11, 2023"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-moBurgers/standaardenregister/presentations/11012023_OSLO Mobiliteitsbudget_Thematische Werkgroep 1_Verslag.pdf"
     },
     {
       "name": {
         "nl": "Presentatie thematische werkgroep 2 - 8 februari 2023",
-        "en": "Presentation thematic working group 2 - 8 February 2023"
+        "en": "Presentation of thematic working group 2 - February 8, 2023"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-moBurgers/standaardenregister/presentations/09022023-Thematische-Werkgroep-2-OSLO-Mobiliteitsbudget.pdf"
     }

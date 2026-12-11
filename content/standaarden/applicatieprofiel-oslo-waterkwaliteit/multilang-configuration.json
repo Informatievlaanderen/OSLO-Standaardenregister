@@ -1,7 +1,7 @@
 {
   "title": {
     "nl": "Applicatieprofiel OSLO Waterkwaliteit",
-    "en": "Application profile OSLO Water quality"
+    "en": "OSLO Water Quality Application Profile"
   },
   "category": {
     "nl": "https://data.vlaanderen.be/id/concept/StandaardType/Applicatieprofiel",
@@ -30,7 +30,7 @@
     {
       "name": {
         "nl": "Applicatieprofiel Waterkwaliteit",
-        "en": "Water Quality Application Profile"
+        "en": "Application Profile Water Quality"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/waterkwaliteit"
     }
@@ -39,7 +39,7 @@
     {
       "name": {
         "nl": "OSLO Omgeving - codelijsten - Technische documentatie",
-        "en": "OSLO Environment - Code Lists - Technical Documentation"
+        "en": "OSLO Environment - code lists - Technical documentation"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-Waterkwaliteit/standaardenregister/documents/OSLO Omgeving - codelijsten - Technische documentatie.pdf"
     }
@@ -48,35 +48,35 @@
     {
       "name": {
         "nl": "Verslag Business werkgroep - 9 november 2021",
-        "en": "Report Business working group - 9 November 2021"
+        "en": "Report Business Working Group - November 9, 2021"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-Waterkwaliteit/standaardenregister/reports/Verslag Business werkgroep - 9 november 2021.docx"
     },
     {
       "name": {
         "nl": "Verslag thematische werkgroep 1 - 9 december 2021",
-        "en": "Report thematic working group 1 - 9 December 2021"
+        "en": "Report of thematic working group 1 - 9 December 2021"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-Waterkwaliteit/standaardenregister/reports/Verslag Thematische werkgroep 1 - 9 november 2021.docx"
     },
     {
       "name": {
         "nl": "Verslag thematische werkgroep 2 - 1 februari 2022",
-        "en": "Report thematic working group 2 - 1 February 2022"
+        "en": "Report of thematic working group 2 - February 1, 2022"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-Waterkwaliteit/standaardenregister/reports/Verslag thematische werkgroep 2 - 1 februari 2022.docx"
     },
     {
       "name": {
         "nl": "OSLO Omgeving codelijsten - Verslag thematische werkgroep 1 - 22 juni 2022",
-        "en": "OSLO Environment Code Lists - Report Thematic Working Group 1 - 22 June 2022"
+        "en": "OSLO Environment Code Lists - Report of Thematic Working Group 1 - June 22, 2022"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-Waterkwaliteit/standaardenregister/reports/OSLO Omgeving codelijsten - Verslag thematische werkgroep 1 - 22 juni 2022.docx"
     },
     {
       "name": {
         "nl": "OSLO Omgeving codelijsten - Verslag thematische werkgroep 2 - 14 juli 2022",
-        "en": "OSLO Environment Code Lists - Report Thematic Working Group 2 - 14 July 2022"
+        "en": "OSLO Environment Code Lists - Report of Thematic Working Group 2 - July 14, 2022"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-Waterkwaliteit/standaardenregister/reports/OSLO Omgeving codelijsten - Verslag thematische werkgroep 2 - 14 juli 2022.docx"
     }
@@ -88,35 +88,35 @@
     {
       "name": {
         "nl": "Presentatie Business werkgroep  - 9 november 2021",
-        "en": "Presentation Business working group - 9 November 2021"
+        "en": "Business Working Group Presentation - November 9, 2021"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-Waterkwaliteit/standaardenregister/presentations/Presentatie Business werkgroep - 9 november 2021.pdf"
     },
     {
       "name": {
         "nl": "Presentatie Thematische werkgroep 1 - 9 december 2021",
-        "en": "Presentation Thematic Working Group 1 - 9 December 2021"
+        "en": "Presentation Thematic Working Group 1 - December 9, 2021"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-Waterkwaliteit/standaardenregister/presentations/Presentatie Thematische werkgroep 1 - 9 december 2021.pdf"
     },
     {
       "name": {
         "nl": "Presentatie thematische werkgroep 2 - 1 februari 2022",
-        "en": "Presentation thematic working group 2 - 1 February 2022"
+        "en": "Presentation of thematic working group 2 - February 1, 2022"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-Waterkwaliteit/standaardenregister/presentations/Presentatie thematische werkgroep 2 - 1 februari 2022.pdf"
     },
     {
       "name": {
         "nl": "OSLO Omgeving codelijsten - Presentatie thematische werkgroep 1 - 22 juni 2022",
-        "en": "OSLO Environment Code Lists - Presentation Thematic Working Group 1 - 22 June 2022"
+        "en": "OSLO Environment Code Lists - Presentation of Thematic Working Group 1 - June 22, 2022"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-Waterkwaliteit/standaardenregister/presentations/OSLO Omgeving codelijsten-Presentatie Thematische werkgroep 1 - 22 juni 2022.pdf"
     },
     {
       "name": {
         "nl": "OSLO Omgeving codelijsten - Presentatie thematische werkgroep 2 - 14 juli 2022",
-        "en": "OSLO Environment Code Lists - Presentation Thematic Working Group 2 - 14 July 2022"
+        "en": "OSLO Environment Code Lists - Presentation of Thematic Working Group 2 - July 14, 2022"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-Waterkwaliteit/standaardenregister/presentations/OSLO Omgeving codelijsten-Presentatie Thematische werkgroep 2 - 14 juli 2022.pdf"
     }

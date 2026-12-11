@@ -9,7 +9,7 @@
   },
   "usage": {
     "nl": "Aanbevolgen (vrijwillig)",
-    "en": "Recommend (voluntary)"
+    "en": "Participation (voluntary)"
   },
   "status": {
     "nl": "https://data.vlaanderen.be/id/concept/StandaardStatus/KandidaatStandaard",
@@ -55,7 +55,7 @@
   "charter": {
     "name": {
       "nl": "Werkgroep Charter OSLO Persoon",
-      "en": "Working Group Charter OSLO Person"
+      "en": "OSLO Charter Working Group Person"
     },
     "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-persoon/standaardenregister/charter/Werkgroep Charter - OSLO Persoon.docx"
   },
@@ -63,14 +63,14 @@
     {
       "name": {
         "nl": "Publieke Werkgroep OSLO-Persoon 2017-01-12",
-        "en": "Public Working Group OSLO-Person 2017-01-12"
+        "en": "Public Working Group OSLO Person 2017-01-12"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-persoon/standaardenregister/presentations/OsloPersoonPubliekeWerkgroep20170112.pptx"
     },
     {
       "name": {
         "nl": "Publieke Werkgroep OSLO-Persoon 2017-03-15",
-        "en": "Public Working Group OSLO-Person 2017-03-15"
+        "en": "Public Working Group OSLO Person 2017-03-15"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-persoon/standaardenregister/presentations/OsloPersoonPubliekeWerkgroep20170315.pptx"
     },

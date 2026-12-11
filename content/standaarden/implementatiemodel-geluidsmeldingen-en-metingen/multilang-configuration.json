@@ -1,7 +1,7 @@
 {
   "title": {
     "nl": "Implementatiemodel Geluidsmeldingen en -metingen",
-    "en": "Noise Notifications and Measurement Deployment Model"
+    "en": "Implementation model Sound notifications and measurements"
   },
   "category": {
     "nl": "https://data.vlaanderen.be/id/concept/StandaardType/Implementatiemodel",
@@ -30,7 +30,7 @@
     {
       "name": {
         "nl": "Implementatiemodel Nudging Down Night Noise",
-        "en": "Implementation model Nudging Down Night Noise"
+        "en": "Nudging Down Night Noise Implementation Model"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/implementatiemodel/geluidsmeldingen-en-geluidsmetingen/"
     }
@@ -47,21 +47,21 @@
     {
       "name": {
         "nl": "Verslag Business Werkgroep - 5 maart 2026",
-        "en": "Report Business Working Group - 5 March 2026"
+        "en": "Report Business Working Group - March 5, 2026"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-NDNN/standaardenregister/reports/Verslag%20Nuding%20Down%20Night%20Noise%20business%20werkgroep%2005-03-2026%20(1).pdf"
     },
     {
       "name": {
         "nl": "Verslag Thematische Werkgroep 1 - 2 april 2026",
-        "en": "Report Thematic Working Group 1 - 2 April 2026"
+        "en": "Report of Thematic Working Group 1 - April 2, 2026"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-NDNN/standaardenregister/reports/Verslag%20TW1%20OSLO%20NDNN%2014-04%20.pdf"
     },
     {
       "name": {
         "nl": "Verslag Thematische Werkgroep 2 - 6 mei 2026",
-        "en": "Report Thematic Working Group 2 - 6 May 2026"
+        "en": "Report Thematic Working Group 2 - May 6, 2026"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-NDNN/standaardenregister/reports/Verslag%20TW2%20OSLO%20NDNN%2006.05.2026%20.pdf"
     }
@@ -70,28 +70,28 @@
     {
       "name": {
         "nl": "Presentatie Business Werkgroep -  5 maart 2026",
-        "en": "Presentation Business Working Group - 5 March 2026"
+        "en": "Business Working Group Presentation - March 5, 2026"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-NDNN/standaardenregister/presentations/Presentatie%20Business%20Werkgroep%20NDNN%2005-03-2026.pdf"
     },
     {
       "name": {
         "nl": "Presentatie Thematische Werkgroep - 2 april 2026",
-        "en": "Presentation Thematic Working Group - 2 April 2026"
+        "en": "Presentation of the Thematic Working Group - April 2, 2026"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-NDNN/standaardenregister/presentations/Presentatie%20Thematische%20werkgroep%201%20NDNN%2002-04-2026.pdf"
     },
     {
       "name": {
         "nl": "Presentatie Thematische Werkgroep 2 - 5 mei 2026",
-        "en": "Presentation Thematic Working Group 2 - 5 May 2026"
+        "en": "Presentation Thematic Working Group 2 - May 5, 2026"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-NDNN/standaardenregister/presentations/Presentatie%20NDNN%20Thematische%20werkgroep%202.pdf"
     },
     {
       "name": {
         "nl": "Presentatie Thematische Werkgroep 3 - 12 juni 2026",
-        "en": "Presentation Thematic Working Group 3 - 12 June 2026"
+        "en": "Presentation Thematic Working Group 3 - June 12, 2026"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-NDNN/standaardenregister/presentations/Presentatie%20NDNN%20Thematische%20werkgroep%203.pdf"
     }
@@ -108,14 +108,14 @@
     {
       "name": {
         "nl": "OSLO Melding",
-        "en": "OSLO Notification"
+        "en": "OSLO Message"
       },
       "resourceReference": "https://data.vlaanderen.be/ns/melding/"
     },
     {
       "name": {
         "nl": "OSLO Verkeersmeldingen",
-        "en": "OSLO Traffic Reports"
+        "en": "OSLO Traffic Alerts"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/implementatiemodel/verkeersmeldingen/"
     },
@@ -129,7 +129,7 @@
     {
       "name": {
         "nl": "OSLO Dossier",
-        "en": "OSLO File"
+        "en": "OSLO file"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/dossier/"
     },

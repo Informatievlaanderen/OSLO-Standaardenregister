@@ -30,7 +30,7 @@
     {
       "name": {
         "nl": "Energiehuis Vocabularium",
-        "en": "Energy House Vocabularium"
+        "en": "Energy House Vocabulary"
       },
       "resourceReference": "https://data.vlaanderen.be/ns/energiehuis"
     }
@@ -46,28 +46,28 @@
     {
       "name": {
         "nl": "Applicatieprofiel Energiehuis",
-        "en": "Application profile Energiehuis"
+        "en": "Application profile Energy House"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/energiehuis"
     },
     {
       "name": {
         "nl": "Codelijst informatievoorziening thema's",
-        "en": "Code list information provision themes"
+        "en": "Code list of information provision themes"
       },
       "resourceReference": "https://data.vlaanderen.be/id/conceptscheme/InformatievoorzieningThema"
     },
     {
       "name": {
         "nl": "Codelijst adviesverlening types",
-        "en": "Code list of advice types"
+        "en": "Code list of advisory types"
       },
       "resourceReference": "https://data.vlaanderen.be/id/conceptscheme/AdviesverleningType"
     },
     {
       "name": {
         "nl": "Codelijst begeleiding types",
-        "en": "Code list guidance types"
+        "en": "Code list of guidance types"
       },
       "resourceReference": "https://data.vlaanderen.be/id/conceptscheme/BegeleidingType"
     }
@@ -76,35 +76,35 @@
     {
       "name": {
         "nl": "Verslag business werkgroep - 11-09-2024",
-        "en": "Report business working group - 11-09-2024"
+        "en": "Report of the business working group - 11-09-2024"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-energiehuis/standaardenregister/reports/Verslag%20-%20Business Werkgroep%20-%20Energiehuis%20-%2020240911.pdf"
     },
     {
       "name": {
         "nl": "Verslag thematische werkgroep 1 - 16-10-2024",
-        "en": "Report thematic working group 1 - 16-10-2024"
+        "en": "Report of thematic working group 1 - 16-10-2024"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-energiehuis/standaardenregister/reports/Verslag%20-%20Thematische%20Werkgroep%201%20-%20Energiehuis%20-%2020241016.pdf"
     },
     {
       "name": {
         "nl": "Verslag thematische werkgroep 2 - 14-11-2024",
-        "en": "Report thematic working group 2 - 14-11-2024"
+        "en": "Report of thematic working group 2 - 14-11-2024"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-energiehuis/standaardenregister/reports/Verslag%20-%20Thematische%20Werkgroep%202%20-%20Energiehuis%20-%2020241114.pdf"
     },
     {
       "name": {
         "nl": "Verslag thematische werkgroep 3 - 09-12-2024",
-        "en": "Report thematic working group 3 - 09-12-2024"
+        "en": "Report of thematic working group 3 - 09-12-2024"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-energiehuis/standaardenregister/reports/Verslag%20-%20Thematische%20Werkgroep%203%20-%20Energiehuis%20-%2020241209.pdf"
     },
     {
       "name": {
         "nl": "Verslag thematische werkgroep 4 - 16-01-2025",
-        "en": "Report thematic working group 4 - 16-01-2025"
+        "en": "Report of thematic working group 4 - 16-01-2025"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-energiehuis/standaardenregister/reports/Verslag%20-%20Thematische%20Werkgroep%204%20-%20Energiehuis%20-%2020250116.docx.pdf"
     }
@@ -113,42 +113,42 @@
     {
       "name": {
         "nl": "Presentatie business werkgroep - 11-09-2024",
-        "en": "Presentation business working group - 11-09-2024"
+        "en": "Business working group presentation - 11-09-2024"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-energiehuis/standaardenregister/presentations/Presentatie%20-%20Business Werkgroep%20-%20Energiehuis%20-%2020240911.pdf"
     },
     {
       "name": {
         "nl": "Presentatie thematische werkgroep 1 - 16-10-2024",
-        "en": "Presentation thematic working group 1 - 16-10-2024"
+        "en": "Presentation of thematic working group 1 - 16-10-2024"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-energiehuis/standaardenregister/presentations/Presentatie%20-%20Thematische%20Werkgroep%201%20-%20Energiehuis%20-%2020241016.pdf"
     },
     {
       "name": {
         "nl": "Presentatie thematische werkgroep 2 - 14-11-2024",
-        "en": "Presentation thematic working group 2 - 14-11-2024"
+        "en": "Presentation of thematic working group 2 - 14-11-2024"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-energiehuis/standaardenregister/presentations/Presentatie%20-%20Thematische%20Werkgroep%202%20-%20Energiehuis%20-%2020241114.pdf"
     },
     {
       "name": {
         "nl": "Presentatie thematische werkgroep 3 - 09-12-2024",
-        "en": "Presentation thematic working group 3 - 09-12-2024"
+        "en": "Presentation of thematic working group 3 - 09-12-2024"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-energiehuis/standaardenregister/presentations/Presentatie%20-%20Thematische%20Werkgroep%203%20-%20Energiehuis%20-%2020241209.pdf"
     },
     {
       "name": {
         "nl": "Presentatie thematische werkgroep 4 - 16-01-2025",
-        "en": "Presentation thematic working group 4 - 16-01-2025"
+        "en": "Presentation of thematic working group 4 - 16-01-2025"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-energiehuis/standaardenregister/presentations/Presentatie%20thematische%20werkgroep%204%20-%20Energiehuis%20-%2020250116.pdf"
     },
     {
       "name": {
         "nl": "Presentatie Afsluitend Webinar - 14-05-2025",
-        "en": "Presentation closing webinar - 14-05-2025"
+        "en": "Presentation Closing Webinar - 14-05-2025"
       },
       "resourceReference": "https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-energiehuis/standaardenregister/presentations/Presentatie%20-%20Afsluitend%20webinar%20-%20Energiehuis%20-%2020250514.pdf"
     }
