@@ -10,7 +10,7 @@
       "resourceReference": "https://data.vlaanderen.be/id/organisatie/OVO002949"
     }
   ],
-  "publicationDate": "2026-08-03",
+  "publicationDate": "2026-09-30",
   "specificationDocuments": [
     {
       "name": "Vocabulary Agricultural Use Plot",
@@ -24,27 +24,27 @@
   "implementations": [],
   "relevantStandards": [
     {
-      "name": "Implementation model for agricultural use plot",
+      "name": "Implementation model Agricultural Use Plot",
       "resourceReference": "https://implementatie.data.vlaanderen.be/doc/implementatiemodel/lv/landbouwgebruiksperceel"
     },
     {
-      "name": "Vocabulary of land",
+      "name": "Vocabulary Usage plot",
       "resourceReference": "https://data.vlaanderen.be/ns/gebruiksperceel"
     },
     {
-      "name": "Application profile OSLO Organization",
+      "name": "OSLO Organization Application Profile",
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/organisatie-basis"
     },
     {
-      "name": "Vocabulary OSLO Organization",
+      "name": "OSLO Organization Vocabulary",
       "resourceReference": "https://data.vlaanderen.be/ns/organisatie"
     },
     {
-      "name": "Application profile OSLO Person",
+      "name": "OSLO Application Profile Person",
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/persoon-basis"
     },
     {
-      "name": "Vocabulary OSLO Person",
+      "name": "OSLO Vocabulary Person",
       "resourceReference": "https://data.vlaanderen.be/ns/persoon"
     },
     {
@@ -64,7 +64,12 @@
       "resourceReference": "https://semiceu.github.io/Core-Person-Vocabulary/releases/2.1.2/"
     }
   ],
-  "dataExamples": [],
+  "dataExamples": [
+    {
+      "name": "Data examples",
+      "resourceReference": "https://github.com/Informatievlaanderen/OSLOthema-landbouwgebruiksperceel/tree/main/resources/OSLO-Landbouwgebruiksperceel-IM/artefacts/datavoorbeelden"
+    }
+  ],
   "dateOfRegistration": "2026-06-02",
   "dateOfAcknowledgementByWorkingGroup": "n.v.t.",
   "dateOfAcknowledgementBySteeringCommittee": "n.v.t.",

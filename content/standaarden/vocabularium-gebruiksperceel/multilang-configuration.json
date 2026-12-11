@@ -1,7 +1,7 @@
 {
   "title": {
     "nl": "Vocabularium Gebruiksperceel",
-    "en": "Vocabulary of land"
+    "en": "Vocabulary Usage plot"
   },
   "category": {
     "nl": "https://data.vlaanderen.be/id/concept/StandaardType/Vocabularium",
@@ -25,12 +25,12 @@
       "resourceReference": "https://data.vlaanderen.be/id/organisatie/OVO002949"
     }
   ],
-  "publicationDate": "2026-08-03",
+  "publicationDate": "2026-08-04",
   "specificationDocuments": [
     {
       "name": {
         "nl": "Vocabularium Gebruiksperceel",
-        "en": "Vocabulary of land"
+        "en": "Vocabulary Usage plot"
       },
       "resourceReference": "https://data.vlaanderen.be/ns/gebruiksperceel"
     }
@@ -44,7 +44,7 @@
     {
       "name": {
         "nl": "Implementatiemodel Landbouwgebruiksperceel",
-        "en": "Implementation model for agricultural use plot"
+        "en": "Implementation model Agricultural Use Plot"
       },
       "resourceReference": "https://implementatie.data.vlaanderen.be/doc/implementatiemodel/lv/landbouwgebruiksperceel"
     },

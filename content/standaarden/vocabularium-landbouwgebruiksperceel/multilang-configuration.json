@@ -25,7 +25,7 @@
       "resourceReference": "https://data.vlaanderen.be/id/organisatie/OVO002949"
     }
   ],
-  "publicationDate": "2026-08-03",
+  "publicationDate": "2026-09-30",
   "specificationDocuments": [
     {
       "name": {
@@ -44,42 +44,42 @@
     {
       "name": {
         "nl": "Implementatiemodel Landbouwgebruiksperceel",
-        "en": "Implementation model for agricultural use plot"
+        "en": "Implementation model Agricultural Use Plot"
       },
       "resourceReference": "https://implementatie.data.vlaanderen.be/doc/implementatiemodel/lv/landbouwgebruiksperceel"
     },
     {
       "name": {
         "nl": "Vocabularium Gebruiksperceel",
-        "en": "Vocabulary of land"
+        "en": "Vocabulary Usage plot"
       },
       "resourceReference": "https://data.vlaanderen.be/ns/gebruiksperceel"
     },
     {
       "name": {
         "nl": "Applicatieprofiel OSLO Organisatie",
-        "en": "Application profile OSLO Organization"
+        "en": "OSLO Organization Application Profile"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/organisatie-basis"
     },
     {
       "name": {
         "nl": "Vocabularium OSLO Organisatie",
-        "en": "Vocabulary OSLO Organization"
+        "en": "OSLO Organization Vocabulary"
       },
       "resourceReference": "https://data.vlaanderen.be/ns/organisatie"
     },
     {
       "name": {
         "nl": "Applicatieprofiel OSLO Persoon",
-        "en": "Application profile OSLO Person"
+        "en": "OSLO Application Profile Person"
       },
       "resourceReference": "https://data.vlaanderen.be/doc/applicatieprofiel/persoon-basis"
     },
     {
       "name": {
         "nl": "Vocabularium OSLO Persoon",
-        "en": "Vocabulary OSLO Person"
+        "en": "OSLO Vocabulary Person"
       },
       "resourceReference": "https://data.vlaanderen.be/ns/persoon"
     },
@@ -112,7 +112,15 @@
       "resourceReference": "https://semiceu.github.io/Core-Person-Vocabulary/releases/2.1.2/"
     }
   ],
-  "dataExamples": [],
+  "dataExamples": [
+    {
+      "name": {
+        "nl": "Datavoorbeelden",
+        "en": "Data examples"
+      },
+      "resourceReference": "https://github.com/Informatievlaanderen/OSLOthema-landbouwgebruiksperceel/tree/main/resources/OSLO-Landbouwgebruiksperceel-IM/artefacts/datavoorbeelden"
+    }
+  ],
   "dateOfRegistration": "2026-06-02",
   "dateOfAcknowledgementByWorkingGroup": "n.v.t.",
   "dateOfAcknowledgementBySteeringCommittee": "n.v.t.",

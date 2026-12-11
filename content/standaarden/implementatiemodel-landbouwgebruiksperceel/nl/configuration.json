@@ -10,7 +10,7 @@
       "resourceReference": "https://data.vlaanderen.be/id/organisatie/OVO002949"
     }
   ],
-  "publicationDate": "2026-08-03",
+  "publicationDate": "2026-09-30",
   "specificationDocuments": [
     {
       "name": "Implementatiemodel Landbouwgebruiksperceel",
@@ -64,7 +64,12 @@
       "resourceReference": "https://semiceu.github.io/Core-Person-Vocabulary/releases/2.1.2/"
     }
   ],
-  "dataExamples": [],
+  "dataExamples": [
+    {
+      "name": "Datavoorbeelden",
+      "resourceReference": "https://github.com/Informatievlaanderen/OSLOthema-landbouwgebruiksperceel/tree/main/resources/OSLO-Landbouwgebruiksperceel-IM/artefacts/datavoorbeelden"
+    }
+  ],
   "dateOfRegistration": "2026-06-02",
   "dateOfAcknowledgementByWorkingGroup": "n.v.t.",
   "dateOfAcknowledgementBySteeringCommittee": "n.v.t.",
