@@ -49,6 +49,13 @@
   "presentations": [
     {
       "name": {
+        "nl": "MAGDA persoon.personen info sessie 03/09/2026",
+        "en": "MAGDA person.persons info session 03/09/2026"
+      },
+      "resourceReference": "https://github.com/Informatievlaanderen/OSLOthema-persoon/blob/master/resources/OSLO-Persoon-MAGDA-IM/20260903-MAGDA-OSLO-Persoon-info-sessie.pdf?raw=true"
+    },
+    {
+      "name": {
         "nl": "MAGDA persoon.personen technische sessie 23/11/2026",
         "en": "MAGDA person.persons technical session 23/11/2026"
       },

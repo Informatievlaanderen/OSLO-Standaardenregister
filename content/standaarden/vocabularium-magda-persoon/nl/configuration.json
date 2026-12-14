@@ -27,6 +27,10 @@
   "charter": {},
   "presentations": [
     {
+      "name": "MAGDA persoon.personen info sessie 03/09/2026",
+      "resourceReference": "https://github.com/Informatievlaanderen/OSLOthema-persoon/blob/master/resources/OSLO-Persoon-MAGDA-IM/20260903-MAGDA-OSLO-Persoon-info-sessie.pdf?raw=true"
+    },
+    {
       "name": "MAGDA persoon.personen technische sessie 23/11/2026",
       "resourceReference": "https://github.com/Informatievlaanderen/OSLOthema-persoon/blob/master/resources/OSLO-Persoon-MAGDA-IM/20261123-MAGDA-OSLO-Persoon-technische-sessie.pdf?raw=true"
     }
