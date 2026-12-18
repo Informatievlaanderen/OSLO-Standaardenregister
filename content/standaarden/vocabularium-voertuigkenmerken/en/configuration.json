@@ -1,0 +1,64 @@
+{
+  "title": "Vocabulary vehicle characteristics",
+  "category": "https://data.vlaanderen.be/id/concept/StandaardType/Vocabularium",
+  "usage": "https://data.vlaanderen.be/id/concept/StandaardGebruik/Aanbevolen",
+  "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/ZonderStatus",
+  "descriptionFileName": "voc-magda-voertuigkenmerken.md",
+  "responsibleOrganisation": [
+    {
+      "name": "Digital Flanders Agency",
+      "resourceReference": "https://data.vlaanderen.be/id/organisatie/OVO002949"
+    }
+  ],
+  "publicationDate": "2026-12-10",
+  "specificationDocuments": [
+    {
+      "name": "Vocabulary vehicle characteristics",
+      "resourceReference": "https://implementatie.data.vlaanderen.be/ns/magda/voertuigkenmerken"
+    }
+  ],
+  "documentation": [],
+  "reports": [],
+  "charter": {},
+  "presentations": [],
+  "implementations": [],
+  "relevantStandards": [
+    {
+      "name": "Implementation model vehicle characteristics",
+      "resourceReference": "https://implementatie.data.vlaanderen.be/doc/implementatiemodel/magda/voertuigkenmerken"
+    },
+    {
+      "name": "Implementation model MAGDA Vehicle Registration",
+      "resourceReference": "https://implementatie.data.vlaanderen.be/doc/implementatiemodel/magda/voertuigregistratie"
+    },
+    {
+      "name": "OSLO Vehicle Registration Vocabulary",
+      "resourceReference": "https://data.vlaanderen.be/ns/voertuigregistratie"
+    },
+    {
+      "name": "OSLO Vocabulary Generic",
+      "resourceReference": "https://data.vlaanderen.be/ns/generiek"
+    },
+    {
+      "name": "Schema.org",
+      "resourceReference": "https://schema.org/"
+    },
+    {
+      "name": "W3C Asset Description Metadata Schema (ADMS)",
+      "resourceReference": "https://www.w3.org/TR/vocab-adms/"
+    },
+    {
+      "name": "W3C Simple Knowledge Organization System (SKOS)",
+      "resourceReference": "https://www.w3.org/TR/skos-reference/"
+    }
+  ],
+  "dataExamples": [],
+  "dateOfRegistration": "2026-12-10",
+  "dateOfAcknowledgementByWorkingGroup": "",
+  "dateOfAcknowledgementBySteeringCommittee": "",
+  "datePublicReviewStart": "",
+  "datePublicReviewEnd": "",
+  "endOfPublicationDate": "",
+  "domain": "https://data.vlaanderen.be/id/concept/Domein/Mobiliteit",
+  "repository": "OSLOthema-wegenvignetregistratie"
+}
