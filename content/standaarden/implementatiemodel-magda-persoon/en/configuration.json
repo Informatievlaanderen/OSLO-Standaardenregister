@@ -23,7 +23,12 @@
       "resourceReference": "https://vlaamseoverheid.atlassian.net/wiki/spaces/MG/pages/9056387121/persoon.personen+-+v1"
     }
   ],
-  "reports": [],
+  "reports": [
+    {
+      "name": "OSLO FAQ 18/12/2026",
+      "resourceReference": "https://github.com/Informatievlaanderen/OSLOthema-persoon/blob/master/resources/OSLO-Persoon-MAGDA-IM/20261218-OSLO-FAQ.pdf?raw=true"
+    }
+  ],
   "charter": {},
   "presentations": [
     {
