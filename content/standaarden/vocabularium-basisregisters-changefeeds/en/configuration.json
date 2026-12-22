@@ -1,0 +1,45 @@
+{
+  "title": "Vocabulary Basic Registers Change Feeds",
+  "category": "https://data.vlaanderen.be/id/concept/StandaardType/Vocabularium",
+  "usage": "https://data.vlaanderen.be/id/concept/StandaardGebruik/Aanbevolen",
+  "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/ZonderStatus",
+  "responsibleOrganisation": [
+    {
+      "name": "Digital Flanders Agency",
+      "resourceReference": "https://data.vlaanderen.be/id/organisatie/OVO002949"
+    }
+  ],
+  "publicationDate": "2026-12-22",
+  "descriptionFileName": "voc-basisregisters-changefeeds.md",
+  "specificationDocuments": [
+    {
+      "name": "Vocabulary Basic Registers Change Feeds",
+      "resourceReference": "https://implementatie.data.vlaanderen.be/doc/vocabularium/basisregisters/changefeeds"
+    }
+  ],
+  "documentation": [],
+  "charter": {},
+  "reports": [],
+  "presentations": [],
+  "implementations": [],
+  "relevantStandards": [
+    {
+      "name": "Implementation model Basic registers Changefeeds",
+      "resourceReference": "https://implementatie.data.vlaanderen.be/doc/implementatiemodel/basisregisters/changefeeds"
+    },
+    {
+      "name": "CloudEventsLD",
+      "resourceReference": "https://implementatie.data.vlaanderen.be/doc/implementatiemodel/cloudeventsld"
+    }
+  ],
+  "dataExamples": [],
+  "dateOfRegistration": "2026-12-22",
+  "dateOfAcknowledgementByWorkingGroup": "n.v.t.",
+  "dateOfAcknowledgementBySteeringCommittee": "n.v.t.",
+  "datePublicReviewStart": "n.v.t.",
+  "datePublicReviewEnd": "n.v.t.",
+  "endOfPublicationDate": "n.v.t.",
+  "domain": "https://data.vlaanderen.be/id/concept/Domein/Omgeving",
+  "functionalScope": "",
+  "repository": "OSLOthema-basisregisters-changefeeds"
+}

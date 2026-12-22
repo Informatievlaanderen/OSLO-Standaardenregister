@@ -1,0 +1,1 @@
+The CloudEvents implementation model is a translation of the original CloudEvents vocabulary, where all terms were reused so that CloudEvents data can also be read interoperably.

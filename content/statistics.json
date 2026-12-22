@@ -1,8 +1,8 @@
 {
   "numberOfTerms": 0,
-  "numberOfStandardsConfigured": 264,
+  "numberOfStandardsConfigured": 267,
   "reportErrors": 0,
-  "reportsMissing": 271,
+  "reportsMissing": 274,
   "uniqueContributors": 3594,
   "uniqueAffiliations": 638,
   "standards": [
@@ -1850,6 +1850,27 @@
     {
       "standard": "Vocabularium voertuigkenmerken",
       "publicationDate": "2026-12-10",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/ZonderStatus",
+      "totalPeople": 0,
+      "contributors": []
+    },
+    {
+      "standard": "Implementatiemodel Basisregisters Changefeeds",
+      "publicationDate": "2026-12-22",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/ZonderStatus",
+      "totalPeople": 0,
+      "contributors": []
+    },
+    {
+      "standard": "Vocabularium Basisregisters Changefeeds",
+      "publicationDate": "2026-12-22",
+      "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/ZonderStatus",
+      "totalPeople": 0,
+      "contributors": []
+    },
+    {
+      "standard": "Implementatiemodel CloudEventsLD",
+      "publicationDate": "2026-12-22",
       "status": "https://data.vlaanderen.be/id/concept/StandaardStatus/ZonderStatus",
       "totalPeople": 0,
       "contributors": []
